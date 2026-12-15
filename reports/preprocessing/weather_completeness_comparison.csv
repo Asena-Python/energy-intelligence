@@ -1,0 +1,9 @@
+feature,missing_before,missing_after,completeness_before_pct,completeness_after_pct
+airTemperature,128,2298,99.9613,99.3106
+cloudCoverage,170987,173157,48.3682,48.0533
+dewTemperature,328,2498,99.901,99.2506
+precipDepth1HR,133186,135356,59.7827,59.3935
+precipDepth6HR,313004,315174,5.4843,5.4486
+seaLvlPressure,21624,23794,93.4703,92.8619
+windDirection,13005,15175,96.073,95.4475
+windSpeed,574,2744,99.8267,99.1768

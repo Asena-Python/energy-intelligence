@@ -1,0 +1,13 @@
+feature,data_type,missing_count,missing_ratio_pct,unique_values,completeness_pct
+building_id,object,0,0.0,1578,100.0
+site_id,category,0,0.0,19,100.0
+primaryspaceusage,category,0,0.0,17,100.0
+sub_primaryspaceusage,category,0,0.0,105,100.0
+sqm,float64,0,0.0,1518,100.0
+timezone,category,0,0.0,6,100.0
+lat,float64,234,14.83,15,85.17
+lng,float64,234,14.83,15,85.17
+primaryspaceusage_missing_flag,bool,0,0.0,2,100.0
+sub_primaryspaceusage_missing_flag,bool,0,0.0,2,100.0
+coordinate_missing_flag,bool,0,0.0,2,100.0
+coordinate_invalid_flag,bool,0,0.0,1,100.0

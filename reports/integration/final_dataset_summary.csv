@@ -1,0 +1,27 @@
+metric,value
+total_sites,19
+total_buildings,1578
+total_rows,27684432
+total_columns,23
+start_date,2016-01-01 00:00:00
+end_date,2017-12-31 23:00:00
+hours_per_building,17544
+available_electricity_records,26386808
+non_imputed_electricity_records,26372337
+missing_electricity_records,1297624
+imputed_electricity_records,14471
+electricity_completeness_pct,95.31280251659128
+electricity_missing_pct,4.687197483408726
+electricity_imputation_pct,0.05227125483376361
+total_available_energy_kwh,3656319496.81
+total_available_energy_gwh,3656.31949681
+parquet_files,19
+parquet_storage_mib,191.94959926605225
+dataframe_memory_mib,2098.321696281433
+storage_reduction_pct,90.85223206688383
+initial_integration_export_seconds,33.3734381889999
+corrected_weather_partitions,2
+residual_dewpoint_corrections,38
+affected_integrated_records,342
+remaining_physical_violations,0
+final_validation_passed,True

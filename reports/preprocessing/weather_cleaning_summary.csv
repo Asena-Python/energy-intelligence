@@ -1,0 +1,17 @@
+Metric,Value
+Original Weather Records,331166.0
+Final Weather Records,333336.0
+Added Hourly Records,2170.0
+Total Sites,19.0
+Hours per Site,17544.0
+Original Columns,10.0
+Final Columns,12.0
+Selected Meteorological Features,3.0
+Missing Core Readings Before Imputation,7540.0
+Initial Imputed Readings,4085.0
+Reverted Imputed Readings,66.0
+Retained Imputed Readings,4019.0
+Remaining Missing Core Readings,3521.0
+Remaining Significant Temperature Inconsistencies,0.0
+Final Core Feature Completeness (%),99.6479
+Final Memory Usage (MiB),8.9027

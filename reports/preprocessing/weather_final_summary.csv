@@ -1,0 +1,13 @@
+feature,data_type,missing_count,missing_ratio_pct,completeness_pct
+site_id,category,0,0.0,100.0
+timestamp,datetime64[ns],0,0.0,100.0
+airTemperature,float32,1127,0.3381,99.6619
+dewTemperature,float32,1273,0.3819,99.6181
+windSpeed,float32,1121,0.3363,99.6637
+missing_timestamp_flag,bool,0,0.0,100.0
+airTemperature_imputed_flag,bool,0,0.0,100.0
+dewTemperature_imputed_flag,bool,0,0.0,100.0
+windSpeed_imputed_flag,bool,0,0.0,100.0
+dewpoint_inconsistency_flag,bool,0,0.0,100.0
+airTemperature_imputation_reverted_flag,bool,0,0.0,100.0
+dewTemperature_imputation_reverted_flag,bool,0,0.0,100.0

@@ -1,0 +1,9 @@
+validation,passed
+Parquet file integrity,True
+Global data integrity,True
+Global data quality,True
+Building coverage,True
+Expected total rows,True
+Energy preservation,True
+No residual dew point violations,True
+All corrected partitions valid,True

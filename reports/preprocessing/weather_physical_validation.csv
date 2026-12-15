@@ -1,0 +1,6 @@
+feature,lower_bound,upper_bound,observed_min,observed_max,invalid_count
+airTemperature,-60,60,-28.9,48.3,0
+dewTemperature,-80,40,-35.0,26.7,0
+windSpeed,0,100,0.0,24.2,0
+windDirection,0,360,0.0,360.0,0
+seaLvlPressure,850,1100,968.2,1050.1,0

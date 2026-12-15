@@ -1,0 +1,9 @@
+feature,negative_count,minimum,maximum
+airTemperature,24632,-28.9,48.3
+cloudCoverage,0,0.0,9.0
+dewTemperature,61455,-35.0,26.7
+precipDepth1HR,12313,-1.0,597.0
+precipDepth6HR,3582,-1.0,770.0
+seaLvlPressure,0,968.2,1050.1
+windDirection,0,0.0,360.0
+windSpeed,0,0.0,24.2

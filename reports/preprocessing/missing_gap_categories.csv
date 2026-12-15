@@ -1,0 +1,5 @@
+gap_category,gap_count,total_missing_hours,affected_buildings,missing_hours_pct
+Short Gap,11968,15351,1176,1.17
+Medium Gap,3748,55851,737,4.26
+Long Gap,862,63572,372,4.85
+Extended Gap,497,1177321,348,89.73

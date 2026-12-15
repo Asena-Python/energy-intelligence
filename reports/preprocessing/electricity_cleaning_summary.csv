@@ -1,0 +1,15 @@
+Metric,Value
+Total Buildings,1578
+Total Hourly Timestamps,17544
+Total Consumption Readings,27684432
+Missing Readings Before Imputation,1312095
+Missing Readings After Imputation,1297624
+Imputed Readings,14471
+Buildings with Imputed Readings,1176
+Buildings with All-Zero Readings,4
+Buildings Without Valid Readings,2
+Buildings with Prolonged Zero Consumption,297
+Buildings with Extreme Peaks,27
+Preliminary Eligible Buildings,1222
+Buildings Requiring Additional Review,308
+Strict Candidate Buildings,957

@@ -1,0 +1,12 @@
+building_id,Valid Count,Zero Count,Negative Count,Minimum,Maximum,Zero Ratio (%),Negative Ratio (%),all_zero_flag,high_zero_flag,negative_flag,no_valid_readings_flag
+Rat_public_Ulysses,0,0,0,,,,,False,False,False,True
+Gator_assembly_Elliot,15360,15336,0,0.0,0.3333,99.84375,0.0,False,True,False,False
+Bobcat_warehouse_Charlie,16332,15770,0,0.0,17.0,96.55890276757286,0.0,False,True,False,False
+Hog_assembly_Marilynn,17544,17544,0,0.0,0.0,100.0,0.0,True,False,False,False
+Hog_assembly_Annemarie,17544,17290,0,0.0,80.0,98.55221158230734,0.0,False,True,False,False
+Hog_parking_Joan,17512,17510,0,0.0,1.06,99.98857925993605,0.0,False,True,False,False
+Hog_assembly_Una,17544,17544,0,0.0,0.0,100.0,0.0,True,False,False,False
+Hog_assembly_Arlie,17544,17544,0,0.0,0.0,100.0,0.0,True,False,False,False
+Eagle_assembly_Noel,17544,17544,0,0.0,0.0,100.0,0.0,True,False,False,False
+Eagle_lodging_Garland,0,0,0,,,,,False,False,False,True
+Cockatoo_assembly_Britt,14811,14199,0,0.0,93.125,95.86793599351832,0.0,False,True,False,False

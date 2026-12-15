@@ -1,0 +1,24 @@
+column,dtype,role,missing_count,missing_pct
+timestamp,datetime64[ns],Temporal key,0,0.0
+building_id,category,Building identifier,0,0.0
+electricity_kwh,float64,Target variable,1297624,4.6872
+site_id,category,Site identifier,0,0.0
+electricity_imputed_flag,bool,Data quality indicator,0,0.0
+primaryspaceusage,category,Building feature,0,0.0
+sub_primaryspaceusage,category,Building feature,0,0.0
+sqm,float64,Building feature,0,0.0
+timezone,category,Temporal context,0,0.0
+primaryspaceusage_missing_flag,bool,Data quality indicator,0,0.0
+sub_primaryspaceusage_missing_flag,bool,Data quality indicator,0,0.0
+airTemperature,float64,Core weather feature,37414,0.1351
+dewTemperature,float64,Core weather feature,47812,0.1727
+windSpeed,float64,Core weather feature,37426,0.1352
+windDirection,float64,Optional weather feature,1463182,5.2852
+seaLvlPressure,float64,Optional weather feature,3101909,11.2045
+missing_timestamp_flag,bool,Data quality indicator,0,0.0
+airTemperature_imputed_flag,bool,Data quality indicator,0,0.0
+dewTemperature_imputed_flag,bool,Data quality indicator,0,0.0
+windSpeed_imputed_flag,bool,Data quality indicator,0,0.0
+dewpoint_inconsistency_flag,bool,Data quality indicator,0,0.0
+airTemperature_imputation_reverted_flag,bool,Data quality indicator,0,0.0
+dewTemperature_imputation_reverted_flag,bool,Data quality indicator,0,0.0

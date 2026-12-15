@@ -1,0 +1,20 @@
+site_id,file_exists,expected_rows,actual_rows,columns,row_groups,file_size_mib,row_count_valid,column_count_valid,column_names_valid,schema_valid,report_stage
+Rat,True,5350920,5350920,23,6,,True,True,True,True,Final schema reference - pre-correction files not generated
+Hog,True,2666688,2666688,23,3,,True,True,True,True,Final schema reference - pre-correction files not generated
+Lamb,True,2561424,2561424,23,3,,True,True,True,True,Final schema reference - pre-correction files not generated
+Fox,True,2403528,2403528,23,3,,True,True,True,True,Final schema reference - pre-correction files not generated
+Bull,True,2157912,2157912,23,3,,True,True,True,True,Final schema reference - pre-correction files not generated
+Cockatoo,True,2052648,2052648,23,2,,True,True,True,True,Final schema reference - pre-correction files not generated
+Eagle,True,1859664,1859664,23,2,,True,True,True,True,Final schema reference - pre-correction files not generated
+Panther,True,1842120,1842120,23,2,,True,True,True,True,Final schema reference - pre-correction files not generated
+Bear,True,1614048,1614048,23,2,,True,True,True,True,Final schema reference - pre-correction files not generated
+Gator,True,1298256,1298256,23,2,,True,True,True,True,Final schema reference - pre-correction files not generated
+Robin,True,912288,912288,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Peacock,True,789480,789480,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Wolf,True,631584,631584,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Bobcat,True,614040,614040,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Swan,True,333336,333336,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Moose,True,228072,228072,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Shrew,True,157896,157896,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Mouse,True,122808,122808,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated
+Crow,True,87720,87720,23,1,,True,True,True,True,Final schema reference - pre-correction files not generated

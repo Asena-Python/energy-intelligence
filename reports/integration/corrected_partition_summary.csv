@@ -1,0 +1,3 @@
+site_id,file_name,rows,columns,file_size_mib,export_seconds,export_validated,dewpoint_missing_before,dewpoint_missing_after,additional_missing,unchanged_values_preserved
+Crow,Crow.parquet,87720,23,0.8578605651855469,0.0,True,2125,2220,95,True
+Moose,Moose.parquet,228072,23,2.4164600372314453,0.0,True,5525,5772,247,True

@@ -1,0 +1,19 @@
+Metric,Value
+Original Metadata Buildings,1636.0
+Retained Electricity Buildings,1578.0
+Excluded Metadata Records,58.0
+Original Features,32.0
+Selected Features,12.0
+Primary Usage Categories,17.0
+Secondary Usage Categories,105.0
+Total Sites,19.0
+Unique Timezones,6.0
+Buildings with Missing Primary Usage,19.0
+Buildings with Missing Secondary Usage,19.0
+Buildings with Missing Coordinates,234.0
+Buildings with Invalid Coordinates,0.0
+Buildings with Invalid Floor Area,0.0
+Buildings with Area Inconsistency,0.0
+Memory Before Optimization (MiB),0.5017
+Memory After Optimization (MiB),0.1658
+Memory Reduction (%),66.95

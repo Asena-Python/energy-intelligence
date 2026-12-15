@@ -1,0 +1,1579 @@
+building_id,zero_readings,zero_gap_count,max_zero_hours,mean_zero_hours,zero_duration_category
+Panther_parking_Lorriane,3371,8,768,421.38,Over 168 Hours
+Panther_lodging_Cora,3340,39,586,85.64,Over 168 Hours
+Panther_office_Hannah,3378,3,2923,1126.0,Over 168 Hours
+Panther_lodging_Hattie,3376,3,1772,1125.33,Over 168 Hours
+Panther_education_Teofila,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Jerome,3376,3,2183,1125.33,Over 168 Hours
+Panther_retail_Felix,3377,2,2923,1688.5,Over 168 Hours
+Panther_parking_Asia,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Misty,3237,138,96,23.46,25-168 Hours
+Panther_retail_Gilbert,4356,2,2923,2178.0,Over 168 Hours
+Panther_office_Catherine,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Tina,3357,22,671,152.59,Over 168 Hours
+Panther_education_Janis,3380,4,1519,845.0,Over 168 Hours
+Panther_office_Patti,3377,2,2923,1688.5,Over 168 Hours
+Panther_retail_Romeo,3376,3,2443,1125.33,Over 168 Hours
+Panther_office_Lauretta,3378,3,2923,1126.0,Over 168 Hours
+Panther_parking_Alaina,3361,18,2243,186.72,Over 168 Hours
+Panther_office_Valarie,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Blaine,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Karla,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Quintin,330,24,33,13.75,25-168 Hours
+Panther_assembly_Pamella,3384,4,2923,846.0,Over 168 Hours
+Panther_office_Graham,3378,3,2923,1126.0,Over 168 Hours
+Panther_office_Larry,3378,3,2923,1126.0,Over 168 Hours
+Panther_lodging_Jorge,3371,8,729,421.38,Over 168 Hours
+Panther_education_Violet,3258,115,190,28.33,Over 168 Hours
+Panther_lodging_Edison,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Ruthie,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Awilda,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Gale,3378,3,2923,1126.0,Over 168 Hours
+Panther_education_Edna,3339,39,594,85.62,Over 168 Hours
+Panther_lodging_Kara,3347,32,602,104.59,Over 168 Hours
+Panther_office_Garth,3377,2,2923,1688.5,Over 168 Hours
+Panther_parking_Mellissa,3332,47,325,70.89,Over 168 Hours
+Panther_assembly_Carrol,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Jana,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Myrtle,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Sophia,3303,76,443,43.46,Over 168 Hours
+Panther_office_Shauna,3378,3,2923,1126.0,Over 168 Hours
+Panther_other_Bethel,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Cornelia,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Hugh,3376,3,2170,1125.33,Over 168 Hours
+Panther_lodging_Marisol,3377,2,2923,1688.5,Over 168 Hours
+Panther_other_Bettie,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Jesus,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Taryn,3378,3,2923,1126.0,Over 168 Hours
+Panther_education_Annetta,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Otto,1585,103,58,15.39,25-168 Hours
+Panther_lodging_Janice,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Ivan,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Alecia,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Christian,3378,3,2923,1126.0,Over 168 Hours
+Panther_education_Rosalie,3373,6,1628,562.17,Over 168 Hours
+Panther_lodging_Else,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Jonathan,4012,12,842,334.33,Over 168 Hours
+Panther_lodging_Dianna,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Clementine,3171,203,84,15.62,25-168 Hours
+Panther_education_Neal,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Danica,3378,3,2923,1126.0,Over 168 Hours
+Panther_education_Mohammad,3336,44,2173,75.82,Over 168 Hours
+Panther_other_Lucina,3380,3,2923,1126.67,Over 168 Hours
+Panther_parking_Charlene,3378,5,2130,675.6,Over 168 Hours
+Panther_lodging_Russell,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Christin,3953,4,2923,988.25,Over 168 Hours
+Panther_education_Enriqueta,3330,168,107,19.82,25-168 Hours
+Panther_assembly_David,3351,3,2923,1117.0,Over 168 Hours
+Panther_education_Shelton,3377,2,2923,1688.5,Over 168 Hours
+Panther_other_Lula,3375,4,2021,843.75,Over 168 Hours
+Panther_lodging_Fausto,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Alita,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Aurora,3376,3,2413,1125.33,Over 168 Hours
+Panther_lodging_Willa,3280,82,619,40.0,Over 168 Hours
+Panther_office_Antonette,3378,3,2923,1126.0,Over 168 Hours
+Panther_office_Kristen,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Brent,3379,4,2923,844.75,Over 168 Hours
+Panther_education_Vincent,3378,3,2923,1126.0,Over 168 Hours
+Panther_parking_Stanley,3389,6,1922,564.83,Over 168 Hours
+Panther_retail_Rachel,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Mattie,3374,5,2719,674.8,Over 168 Hours
+Panther_education_Genevieve,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Floyd,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Diann,3379,4,2923,844.75,Over 168 Hours
+Panther_education_Emily,3321,59,371,56.29,Over 168 Hours
+Panther_education_Scarlett,3292,79,418,41.67,Over 168 Hours
+Panther_education_Zelda,3378,3,2923,1126.0,Over 168 Hours
+Panther_retail_Kristina,3361,20,821,168.05,Over 168 Hours
+Panther_lodging_Sonja,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Jeane,3374,5,1351,674.8,Over 168 Hours
+Panther_lodging_Teresita,3376,3,1833,1125.33,Over 168 Hours
+Panther_office_Lavinia,3377,2,2923,1688.5,Over 168 Hours
+Panther_parking_Adela,3377,2,2923,1688.5,Over 168 Hours
+Panther_office_Lois,3375,4,1919,843.75,Over 168 Hours
+Panther_assembly_Denice,3377,2,2923,1688.5,Over 168 Hours
+Panther_parking_Jody,4188,367,545,11.41,Over 168 Hours
+Panther_lodging_Kirk,3081,279,72,11.04,25-168 Hours
+Panther_education_Gina,3352,27,689,124.15,Over 168 Hours
+Panther_lodging_Kaitlin,3376,3,1693,1125.33,Over 168 Hours
+Panther_assembly_Gwyneth,3377,2,2923,1688.5,Over 168 Hours
+Panther_retail_Lester,1922,2,1468,961.0,Over 168 Hours
+Panther_education_Karri,3305,75,454,44.07,Over 168 Hours
+Panther_lodging_Edmond,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Tracie,3377,2,2923,1688.5,Over 168 Hours
+Panther_lodging_Anastasia,3377,2,2923,1688.5,Over 168 Hours
+Panther_education_Cleopatra,3199,120,139,26.66,25-168 Hours
+Panther_other_Tyrone,1960,4,1044,490.0,Over 168 Hours
+Robin_public_Carolina,0,0,0,0.0,No Zero Readings
+Robin_lodging_Dorthy,0,0,0,0.0,No Zero Readings
+Robin_education_Zenia,0,0,0,0.0,No Zero Readings
+Robin_office_Dina,0,0,0,0.0,No Zero Readings
+Robin_education_Derick,0,0,0,0.0,No Zero Readings
+Robin_education_Della,99,99,1,1.0,1-3 Hours
+Robin_education_Leslie,0,0,0,0.0,No Zero Readings
+Robin_office_Sammie,0,0,0,0.0,No Zero Readings
+Robin_education_Mercedes,0,0,0,0.0,No Zero Readings
+Robin_education_Julius,0,0,0,0.0,No Zero Readings
+Robin_education_Lashandra,0,0,0,0.0,No Zero Readings
+Robin_education_Lizbeth,0,0,0,0.0,No Zero Readings
+Robin_office_Gayle,0,0,0,0.0,No Zero Readings
+Robin_office_Shirlene,0,0,0,0.0,No Zero Readings
+Robin_education_Madeline,0,0,0,0.0,No Zero Readings
+Robin_lodging_Phillip,66,3,22,22.0,4-24 Hours
+Robin_education_Jasper,0,0,0,0.0,No Zero Readings
+Robin_office_Wai,44,2,22,22.0,4-24 Hours
+Robin_education_Terrance,0,0,0,0.0,No Zero Readings
+Robin_lodging_Elmer,0,0,0,0.0,No Zero Readings
+Robin_office_Addie,0,0,0,0.0,No Zero Readings
+Robin_education_Cecilia,0,0,0,0.0,No Zero Readings
+Robin_education_Kiera,0,0,0,0.0,No Zero Readings
+Robin_lodging_Pricilla,2,1,2,2.0,1-3 Hours
+Robin_education_So,0,0,0,0.0,No Zero Readings
+Robin_office_Maryann,0,0,0,0.0,No Zero Readings
+Robin_office_Serena,0,0,0,0.0,No Zero Readings
+Robin_education_Derrick,0,0,0,0.0,No Zero Readings
+Robin_education_Megan,0,0,0,0.0,No Zero Readings
+Robin_office_Adolph,0,0,0,0.0,No Zero Readings
+Robin_office_Lindsay,0,0,0,0.0,No Zero Readings
+Robin_education_Takako,0,0,0,0.0,No Zero Readings
+Robin_lodging_Oliva,0,0,0,0.0,No Zero Readings
+Robin_office_Victor,0,0,0,0.0,No Zero Readings
+Robin_education_Margarito,0,0,0,0.0,No Zero Readings
+Robin_public_Cami,0,0,0,0.0,No Zero Readings
+Robin_education_Kristopher,0,0,0,0.0,No Zero Readings
+Robin_education_Billi,0,0,0,0.0,No Zero Readings
+Robin_lodging_Celia,0,0,0,0.0,No Zero Readings
+Robin_office_Donald,70,2,63,35.0,25-168 Hours
+Robin_assembly_Colleen,0,0,0,0.0,No Zero Readings
+Robin_office_Soledad,0,0,0,0.0,No Zero Readings
+Robin_education_Audrea,0,0,0,0.0,No Zero Readings
+Robin_office_Saul,4,1,4,4.0,4-24 Hours
+Robin_lodging_Donna,0,0,0,0.0,No Zero Readings
+Robin_office_Antonina,0,0,0,0.0,No Zero Readings
+Robin_office_Erma,1320,1,1320,1320.0,Over 168 Hours
+Robin_office_Zelma,0,0,0,0.0,No Zero Readings
+Robin_lodging_Renea,0,0,0,0.0,No Zero Readings
+Robin_lodging_Armand,0,0,0,0.0,No Zero Readings
+Robin_education_Karyl,0,0,0,0.0,No Zero Readings
+Robin_lodging_Janie,0,0,0,0.0,No Zero Readings
+Fox_lodging_Stephen,2,2,1,1.0,1-3 Hours
+Fox_education_Virginia,6,4,3,1.5,1-3 Hours
+Fox_lodging_Stephan,4,2,3,2.0,1-3 Hours
+Fox_office_Israel,3,3,1,1.0,1-3 Hours
+Fox_education_Lilly,97,2,91,48.5,25-168 Hours
+Fox_education_Kris,7,4,3,1.75,1-3 Hours
+Fox_education_Gayla,1221,6,1037,203.5,Over 168 Hours
+Fox_lodging_Warren,8,3,4,2.67,4-24 Hours
+Fox_education_Andre,0,0,0,0.0,No Zero Readings
+Fox_retail_Manie,14,2,7,7.0,4-24 Hours
+Fox_assembly_Emma,10,3,6,3.33,4-24 Hours
+Fox_education_Willis,1,1,1,1.0,1-3 Hours
+Fox_education_Charles,5,3,2,1.67,1-3 Hours
+Fox_office_Gaylord,251,3,204,83.67,Over 168 Hours
+Fox_office_Margarita,170,8,103,21.25,25-168 Hours
+Fox_lodging_Frances,13,3,11,4.33,4-24 Hours
+Fox_office_Clayton,1,1,1,1.0,1-3 Hours
+Fox_office_Demetrius,15,3,11,5.0,4-24 Hours
+Fox_office_Berniece,17,4,11,4.25,4-24 Hours
+Fox_office_Susanne,2,2,1,1.0,1-3 Hours
+Fox_office_Alice,2,2,1,1.0,1-3 Hours
+Fox_education_Leota,5,3,3,1.67,1-3 Hours
+Fox_assembly_Adrianne,23,7,9,3.29,4-24 Hours
+Fox_lodging_Morris,17,5,7,3.4,4-24 Hours
+Fox_education_Theodore,4,4,1,1.0,1-3 Hours
+Fox_assembly_Jerrod,71,67,2,1.06,1-3 Hours
+Fox_assembly_Gary,1,1,1,1.0,1-3 Hours
+Fox_assembly_Bradley,518,5,506,103.6,Over 168 Hours
+Fox_office_Molly,14,4,11,3.5,4-24 Hours
+Fox_education_Dewayne,14,4,7,3.5,4-24 Hours
+Fox_assembly_Johnnie,58,6,13,9.67,4-24 Hours
+Fox_education_Jacqueline,6253,581,117,10.76,25-168 Hours
+Fox_education_Yolande,1,1,1,1.0,1-3 Hours
+Fox_education_Lesley,2,2,1,1.0,1-3 Hours
+Fox_assembly_Renna,1,1,1,1.0,1-3 Hours
+Fox_lodging_Wallace,1,1,1,1.0,1-3 Hours
+Fox_education_Maris,1963,5,776,392.6,Over 168 Hours
+Fox_warehouse_Pearl,16,4,7,4.0,4-24 Hours
+Fox_education_John,320,5,200,64.0,Over 168 Hours
+Fox_food_Scott,15,4,12,3.75,4-24 Hours
+Fox_education_Marcelina,71,69,2,1.03,1-3 Hours
+Fox_utility_Marian,2,2,1,1.0,1-3 Hours
+Fox_education_Sterling,3,3,1,1.0,1-3 Hours
+Fox_education_Elvira,1,1,1,1.0,1-3 Hours
+Fox_lodging_Isabell,1,1,1,1.0,1-3 Hours
+Fox_education_Ollie,1,1,1,1.0,1-3 Hours
+Fox_education_Elois,5,3,3,1.67,1-3 Hours
+Fox_education_Melinda,2,2,1,1.0,1-3 Hours
+Fox_education_Geoffrey,4,2,3,2.0,1-3 Hours
+Fox_education_Vernon,1336,1,1336,1336.0,Over 168 Hours
+Fox_office_Brandy,9,3,7,3.0,4-24 Hours
+Fox_public_Bart,2,2,1,1.0,1-3 Hours
+Fox_lodging_Angla,17,6,9,2.83,4-24 Hours
+Fox_education_Tamika,7,4,3,1.75,1-3 Hours
+Fox_office_Vicki,10,4,7,2.5,4-24 Hours
+Fox_education_Janina,26,14,7,1.86,4-24 Hours
+Fox_education_Burton,6,4,3,1.5,1-3 Hours
+Fox_office_Karima,1,1,1,1.0,1-3 Hours
+Fox_assembly_Lakeisha,11,3,7,3.67,4-24 Hours
+Fox_assembly_Cathy,118,17,92,6.94,25-168 Hours
+Fox_office_Zachary,15,3,11,5.0,4-24 Hours
+Fox_education_Gloria,9,3,5,3.0,4-24 Hours
+Fox_education_Nilda,2,2,1,1.0,1-3 Hours
+Fox_parking_Tommie,8,3,6,2.67,4-24 Hours
+Fox_education_Ashli,2,2,1,1.0,1-3 Hours
+Fox_office_Joy,7,1,7,7.0,4-24 Hours
+Fox_public_Denny,1,1,1,1.0,1-3 Hours
+Fox_health_Lorena,18,2,17,9.0,4-24 Hours
+Fox_lodging_Helen,0,0,0,0.0,No Zero Readings
+Fox_education_Miguelina,5,4,2,1.25,1-3 Hours
+Fox_education_Long,2,2,1,1.0,1-3 Hours
+Fox_education_Louie,2,1,2,2.0,1-3 Hours
+Fox_lodging_Jina,5,3,3,1.67,1-3 Hours
+Fox_education_Shaun,2290,11,1868,208.18,Over 168 Hours
+Fox_education_Kim,5,4,2,1.25,1-3 Hours
+Fox_parking_Lynelle,1,1,1,1.0,1-3 Hours
+Fox_education_Otilia,2,1,2,2.0,1-3 Hours
+Fox_lodging_Alana,1,1,1,1.0,1-3 Hours
+Fox_assembly_Kathie,9,5,3,1.8,1-3 Hours
+Fox_office_Easter,6,3,3,2.0,1-3 Hours
+Fox_education_Tonya,0,0,0,0.0,No Zero Readings
+Fox_assembly_Christie,24,7,9,3.43,4-24 Hours
+Fox_education_Elizabeth,2412,36,2315,67.0,Over 168 Hours
+Fox_office_Juana,2,2,1,1.0,1-3 Hours
+Fox_assembly_Boyce,515,4,506,128.75,Over 168 Hours
+Fox_education_Eddy,1,1,1,1.0,1-3 Hours
+Fox_education_Melvin,97,3,90,32.33,25-168 Hours
+Fox_assembly_Audrey,1,1,1,1.0,1-3 Hours
+Fox_education_Eldon,2,1,2,2.0,1-3 Hours
+Fox_education_Suzan,1,1,1,1.0,1-3 Hours
+Fox_assembly_Cindy,8,2,7,4.0,4-24 Hours
+Fox_education_Shirley,4,3,2,1.33,1-3 Hours
+Fox_lodging_Winifred,1,1,1,1.0,1-3 Hours
+Fox_food_Francesco,2,2,1,1.0,1-3 Hours
+Fox_education_Claude,2,2,1,1.0,1-3 Hours
+Fox_assembly_Sheldon,2,2,1,1.0,1-3 Hours
+Fox_education_Maureen,2,2,1,1.0,1-3 Hours
+Fox_education_Dominique,4,2,3,2.0,1-3 Hours
+Fox_office_Carson,1,1,1,1.0,1-3 Hours
+Fox_assembly_Cecelia,1,1,1,1.0,1-3 Hours
+Fox_office_Sheila,3,3,1,1.0,1-3 Hours
+Fox_education_Stacia,200,64,65,3.12,25-168 Hours
+Fox_education_Ray,1,1,1,1.0,1-3 Hours
+Fox_education_Marlana,98,3,91,32.67,25-168 Hours
+Fox_education_Rudolph,134,24,54,5.58,25-168 Hours
+Fox_office_Thelma,1,1,1,1.0,1-3 Hours
+Fox_education_Leona,2,2,1,1.0,1-3 Hours
+Fox_education_Kendrick,3,2,2,1.5,1-3 Hours
+Fox_public_Lauren,7,1,7,7.0,4-24 Hours
+Fox_education_Heriberto,1,1,1,1.0,1-3 Hours
+Fox_public_Martin,8,2,7,4.0,4-24 Hours
+Fox_assembly_Leeanne,9,3,7,3.0,4-24 Hours
+Fox_assembly_Tony,1,1,1,1.0,1-3 Hours
+Fox_education_Carleen,12,3,7,4.0,4-24 Hours
+Fox_office_Essie,18,5,13,3.6,4-24 Hours
+Fox_parking_Felipa,51,30,10,1.7,4-24 Hours
+Fox_public_Belle,17,4,7,4.25,4-24 Hours
+Fox_office_Rowena,22,10,7,2.2,4-24 Hours
+Fox_education_Cynthia,7,4,3,1.75,1-3 Hours
+Fox_office_Bernard,2,2,1,1.0,1-3 Hours
+Fox_education_Rosie,2,2,1,1.0,1-3 Hours
+Fox_education_Shawanda,3,2,2,1.5,1-3 Hours
+Fox_education_Henrietta,34,3,32,11.33,25-168 Hours
+Fox_education_Virgil,3,1,3,3.0,1-3 Hours
+Fox_assembly_Dixie,1,1,1,1.0,1-3 Hours
+Fox_education_Claire,1,1,1,1.0,1-3 Hours
+Fox_education_Wendell,4,2,3,2.0,1-3 Hours
+Fox_public_Rhonda,4,2,3,2.0,1-3 Hours
+Fox_education_Etta,4,1,4,4.0,4-24 Hours
+Fox_religion_Maurice,1085,161,99,6.74,25-168 Hours
+Fox_warehouse_Lorretta,689,17,444,40.53,Over 168 Hours
+Fox_assembly_Terrell,127,8,113,15.88,25-168 Hours
+Fox_education_Delma,33,4,30,8.25,25-168 Hours
+Fox_office_Edythe,1,1,1,1.0,1-3 Hours
+Fox_assembly_Carlos,3,3,1,1.0,1-3 Hours
+Fox_education_Jaclyn,0,0,0,0.0,No Zero Readings
+Fox_office_Yong,7,2,6,3.5,4-24 Hours
+Rat_public_Emilee,0,0,0,0.0,No Zero Readings
+Rat_public_Nell,0,0,0,0.0,No Zero Readings
+Rat_retail_Jeffrey,0,0,0,0.0,No Zero Readings
+Rat_education_Adrian,0,0,0,0.0,No Zero Readings
+Rat_office_Annis,0,0,0,0.0,No Zero Readings
+Rat_assembly_Suzanne,60,52,4,1.15,4-24 Hours
+Rat_office_Jessica,4,1,4,4.0,4-24 Hours
+Rat_education_Lee,0,0,0,0.0,No Zero Readings
+Rat_education_Alfonso,3,3,1,1.0,1-3 Hours
+Rat_public_Frederick,7,1,7,7.0,4-24 Hours
+Rat_education_Kathryn,0,0,0,0.0,No Zero Readings
+Rat_public_Leta,1,1,1,1.0,1-3 Hours
+Rat_education_Keith,0,0,0,0.0,No Zero Readings
+Rat_education_Morton,0,0,0,0.0,No Zero Readings
+Rat_other_Al,42,6,15,7.0,4-24 Hours
+Rat_education_Willy,2662,128,108,20.8,25-168 Hours
+Rat_education_Davis,0,0,0,0.0,No Zero Readings
+Rat_education_Edmund,13,1,13,13.0,4-24 Hours
+Rat_assembly_Jamie,1,1,1,1.0,1-3 Hours
+Rat_education_Conrad,51,2,50,25.5,25-168 Hours
+Rat_public_Kelly,0,0,0,0.0,No Zero Readings
+Rat_education_Verna,0,0,0,0.0,No Zero Readings
+Rat_public_Sean,0,0,0,0.0,No Zero Readings
+Rat_public_Kathleen,0,0,0,0.0,No Zero Readings
+Rat_education_Kandice,7,2,4,3.5,4-24 Hours
+Rat_warehouse_Maegan,10,1,10,10.0,4-24 Hours
+Rat_assembly_Michel,0,0,0,0.0,No Zero Readings
+Rat_public_Becky,1,1,1,1.0,1-3 Hours
+Rat_office_Colby,0,0,0,0.0,No Zero Readings
+Rat_public_Toya,0,0,0,0.0,No Zero Readings
+Rat_public_Loretta,0,0,0,0.0,No Zero Readings
+Rat_education_Carmela,1,1,1,1.0,1-3 Hours
+Rat_public_Sharron,17,3,9,5.67,4-24 Hours
+Rat_public_Kelle,159,6,152,26.5,25-168 Hours
+Rat_education_Donnell,0,0,0,0.0,No Zero Readings
+Rat_office_Adele,2,2,1,1.0,1-3 Hours
+Rat_public_Johnna,0,0,0,0.0,No Zero Readings
+Rat_public_Bronwyn,0,0,0,0.0,No Zero Readings
+Rat_education_Lincoln,8,5,3,1.6,1-3 Hours
+Rat_education_Alfred,8,3,3,2.67,1-3 Hours
+Rat_assembly_Gwen,12,12,1,1.0,1-3 Hours
+Rat_assembly_Jennie,205,165,4,1.24,4-24 Hours
+Rat_assembly_Adolfo,0,0,0,0.0,No Zero Readings
+Rat_assembly_Alex,0,0,0,0.0,No Zero Readings
+Rat_public_Alanna,0,0,0,0.0,No Zero Readings
+Rat_education_Jesse,0,0,0,0.0,No Zero Readings
+Rat_lodging_Lakisha,4022,260,2421,15.47,Over 168 Hours
+Rat_education_Leonardo,6,2,4,3.0,4-24 Hours
+Rat_public_Lynda,1,1,1,1.0,1-3 Hours
+Rat_assembly_Pauline,430,326,6,1.32,4-24 Hours
+Rat_religion_Kathy,5,5,1,1.0,1-3 Hours
+Rat_education_Moises,6,1,6,6.0,4-24 Hours
+Rat_office_Chris,73,1,73,73.0,25-168 Hours
+Rat_public_Yetta,8,6,2,1.33,1-3 Hours
+Rat_assembly_Jannie,4,4,1,1.0,1-3 Hours
+Rat_office_Jacinta,0,0,0,0.0,No Zero Readings
+Rat_public_Laurie,5,1,5,5.0,4-24 Hours
+Rat_public_Sade,1,1,1,1.0,1-3 Hours
+Rat_other_Daphne,2,1,2,2.0,1-3 Hours
+Rat_assembly_Horace,24,1,24,24.0,4-24 Hours
+Rat_public_Damon,5,2,4,2.5,4-24 Hours
+Rat_education_Imelda,0,0,0,0.0,No Zero Readings
+Rat_warehouse_Doretta,0,0,0,0.0,No Zero Readings
+Rat_education_Roxanne,3,1,3,3.0,1-3 Hours
+Rat_health_Mildred,0,0,0,0.0,No Zero Readings
+Rat_health_Ann,1,1,1,1.0,1-3 Hours
+Rat_education_Lynn,0,0,0,0.0,No Zero Readings
+Rat_public_Vickie,5,2,3,2.5,1-3 Hours
+Rat_public_Chrissy,4,3,2,1.33,1-3 Hours
+Rat_public_Allyson,4,2,3,2.0,1-3 Hours
+Rat_other_Lan,185,2,184,92.5,Over 168 Hours
+Rat_public_Johnny,0,0,0,0.0,No Zero Readings
+Rat_education_Marvin,17,1,17,17.0,4-24 Hours
+Rat_education_Beverly,0,0,0,0.0,No Zero Readings
+Rat_education_Matt,0,0,0,0.0,No Zero Readings
+Rat_public_Isabel,0,0,0,0.0,No Zero Readings
+Rat_public_Yessenia,0,0,0,0.0,No Zero Readings
+Rat_assembly_Trent,4,2,2,2.0,1-3 Hours
+Rat_public_Joann,0,0,0,0.0,No Zero Readings
+Rat_education_Penny,0,0,0,0.0,No Zero Readings
+Rat_assembly_Ida,1,1,1,1.0,1-3 Hours
+Rat_health_Gaye,1,1,1,1.0,1-3 Hours
+Rat_education_Terese,0,0,0,0.0,No Zero Readings
+Rat_education_Irma,1,1,1,1.0,1-3 Hours
+Rat_office_Olivia,0,0,0,0.0,No Zero Readings
+Rat_public_Stella,0,0,0,0.0,No Zero Readings
+Rat_public_Hortencia,0,0,0,0.0,No Zero Readings
+Rat_education_Calvin,15,5,8,3.0,4-24 Hours
+Rat_assembly_Teodoro,134,12,17,11.17,4-24 Hours
+Rat_education_Earnest,0,0,0,0.0,No Zero Readings
+Rat_public_Roma,2,1,2,2.0,1-3 Hours
+Rat_warehouse_Shari,0,0,0,0.0,No Zero Readings
+Rat_education_Earl,5,3,3,1.67,1-3 Hours
+Rat_public_Fredrick,0,0,0,0.0,No Zero Readings
+Rat_education_Wilmer,0,0,0,0.0,No Zero Readings
+Rat_public_Helena,10,1,10,10.0,4-24 Hours
+Rat_education_Stuart,0,0,0,0.0,No Zero Readings
+Rat_education_Mavis,1201,36,155,33.36,25-168 Hours
+Rat_education_Marianna,0,0,0,0.0,No Zero Readings
+Rat_public_Sharonda,2,1,2,2.0,1-3 Hours
+Rat_public_Elmira,0,0,0,0.0,No Zero Readings
+Rat_public_Clyde,0,0,0,0.0,No Zero Readings
+Rat_assembly_Kelley,127,68,14,1.87,4-24 Hours
+Rat_assembly_Victorina,483,391,5,1.24,4-24 Hours
+Rat_education_Chance,313,8,96,39.12,25-168 Hours
+Rat_public_Allie,1,1,1,1.0,1-3 Hours
+Rat_education_Dana,0,0,0,0.0,No Zero Readings
+Rat_public_Leo,13,2,9,6.5,4-24 Hours
+Rat_assembly_Trudy,1,1,1,1.0,1-3 Hours
+Rat_health_Tanya,0,0,0,0.0,No Zero Readings
+Rat_education_Willie,0,0,0,0.0,No Zero Readings
+Rat_public_Ramona,2,1,2,2.0,1-3 Hours
+Rat_assembly_Kaitlyn,0,0,0,0.0,No Zero Readings
+Rat_education_Eleonora,2,1,2,2.0,1-3 Hours
+Rat_education_Debra,0,0,0,0.0,No Zero Readings
+Rat_assembly_Rolland,4,2,3,2.0,1-3 Hours
+Rat_education_Mose,4,2,3,2.0,1-3 Hours
+Rat_public_Julieann,40,25,9,1.6,4-24 Hours
+Rat_lodging_Marguerite,0,0,0,0.0,No Zero Readings
+Rat_lodging_Ardell,0,0,0,0.0,No Zero Readings
+Rat_assembly_Aisha,4,4,1,1.0,1-3 Hours
+Rat_public_Laura,0,0,0,0.0,No Zero Readings
+Rat_office_Ronald,0,0,0,0.0,No Zero Readings
+Rat_public_Kermit,0,0,0,0.0,No Zero Readings
+Rat_education_Marcos,0,0,0,0.0,No Zero Readings
+Rat_public_Courtney,1,1,1,1.0,1-3 Hours
+Rat_assembly_Teddy,0,0,0,0.0,No Zero Readings
+Rat_education_Liz,0,0,0,0.0,No Zero Readings
+Rat_education_Jacob,0,0,0,0.0,No Zero Readings
+Rat_public_Ulysses,0,0,0,0.0,No Zero Readings
+Rat_education_Zina,0,0,0,0.0,No Zero Readings
+Rat_public_Kimber,0,0,0,0.0,No Zero Readings
+Rat_other_Hazel,0,0,0,0.0,No Zero Readings
+Rat_education_Barbara,1143,1047,7,1.09,4-24 Hours
+Rat_public_Caroline,1,1,1,1.0,1-3 Hours
+Rat_lodging_Lorenzo,100,74,4,1.35,4-24 Hours
+Rat_assembly_Francine,10,1,10,10.0,4-24 Hours
+Rat_education_Sherwood,0,0,0,0.0,No Zero Readings
+Rat_public_Alexander,2415,36,443,67.08,Over 168 Hours
+Rat_education_Pat,4,1,4,4.0,4-24 Hours
+Rat_education_Abigail,155,5,150,31.0,25-168 Hours
+Rat_education_Gricelda,1,1,1,1.0,1-3 Hours
+Rat_assembly_Dovie,0,0,0,0.0,No Zero Readings
+Rat_education_Renee,0,0,0,0.0,No Zero Readings
+Rat_public_Nelson,0,0,0,0.0,No Zero Readings
+Rat_education_Patty,0,0,0,0.0,No Zero Readings
+Rat_public_Jason,0,0,0,0.0,No Zero Readings
+Rat_public_Angle,24,1,24,24.0,4-24 Hours
+Rat_assembly_Aubrey,9,9,1,1.0,1-3 Hours
+Rat_assembly_Archie,58,51,2,1.14,1-3 Hours
+Rat_public_Mark,11,3,5,3.67,4-24 Hours
+Rat_public_Maxine,7,3,3,2.33,1-3 Hours
+Rat_public_Dexter,0,0,0,0.0,No Zero Readings
+Rat_public_Dalia,7,2,5,3.5,4-24 Hours
+Rat_public_Michael,0,0,0,0.0,No Zero Readings
+Rat_education_Mona,0,0,0,0.0,No Zero Readings
+Rat_public_Norene,0,0,0,0.0,No Zero Readings
+Rat_education_Elsie,33,31,3,1.06,1-3 Hours
+Rat_public_Carole,2,2,1,1.0,1-3 Hours
+Rat_assembly_Cristina,7,1,7,7.0,4-24 Hours
+Rat_office_Jamal,0,0,0,0.0,No Zero Readings
+Rat_public_Michelle,8,2,6,4.0,4-24 Hours
+Rat_education_Winnie,1,1,1,1.0,1-3 Hours
+Rat_health_Rosaria,2,1,2,2.0,1-3 Hours
+Rat_education_Everett,3,3,1,1.0,1-3 Hours
+Rat_education_Alyson,0,0,0,0.0,No Zero Readings
+Rat_education_Tristan,0,0,0,0.0,No Zero Readings
+Rat_education_Mac,0,0,0,0.0,No Zero Readings
+Rat_office_Ashlee,4,1,4,4.0,4-24 Hours
+Rat_public_Neil,15,2,14,7.5,4-24 Hours
+Rat_education_Adell,10,2,9,5.0,4-24 Hours
+Rat_public_Sue,2,2,1,1.0,1-3 Hours
+Rat_education_Theo,0,0,0,0.0,No Zero Readings
+Rat_office_Sammy,0,0,0,0.0,No Zero Readings
+Rat_education_Nydia,4,3,2,1.33,1-3 Hours
+Rat_education_Francisca,0,0,0,0.0,No Zero Readings
+Rat_public_Darren,0,0,0,0.0,No Zero Readings
+Rat_education_Barney,0,0,0,0.0,No Zero Readings
+Rat_health_Guy,8,8,1,1.0,1-3 Hours
+Rat_public_Nancy,8,2,6,4.0,4-24 Hours
+Rat_education_Rosalyn,0,0,0,0.0,No Zero Readings
+Rat_assembly_Ruth,10,9,2,1.11,1-3 Hours
+Rat_office_Arron,0,0,0,0.0,No Zero Readings
+Rat_assembly_Ezequiel,1,1,1,1.0,1-3 Hours
+Rat_public_Corinne,0,0,0,0.0,No Zero Readings
+Rat_education_Jame,0,0,0,0.0,No Zero Readings
+Rat_lodging_Jeannette,2,2,1,1.0,1-3 Hours
+Rat_lodging_Ted,364,332,3,1.1,1-3 Hours
+Rat_education_Elisa,0,0,0,0.0,No Zero Readings
+Rat_education_Cecil,2,1,2,2.0,1-3 Hours
+Rat_public_Faye,0,0,0,0.0,No Zero Readings
+Rat_public_Amber,0,0,0,0.0,No Zero Readings
+Rat_education_Cedric,0,0,0,0.0,No Zero Readings
+Rat_assembly_Kenya,6,3,4,2.0,4-24 Hours
+Rat_assembly_Donny,167,118,10,1.42,4-24 Hours
+Rat_education_Salvatore,0,0,0,0.0,No Zero Readings
+Rat_lodging_Ben,0,0,0,0.0,No Zero Readings
+Rat_public_Tammara,1,1,1,1.0,1-3 Hours
+Rat_office_Tracy,11,2,10,5.5,4-24 Hours
+Rat_education_Nona,2,2,1,1.0,1-3 Hours
+Rat_public_Andrea,155,11,49,14.09,25-168 Hours
+Rat_parking_Ronnie,7,3,5,2.33,4-24 Hours
+Rat_education_Fernando,1,1,1,1.0,1-3 Hours
+Rat_education_Shellie,0,0,0,0.0,No Zero Readings
+Rat_education_Bryant,16,4,7,4.0,4-24 Hours
+Rat_public_Wilbur,52,1,52,52.0,25-168 Hours
+Rat_education_Maricela,14,3,6,4.67,4-24 Hours
+Rat_office_Randy,0,0,0,0.0,No Zero Readings
+Rat_education_Ulrike,24,1,24,24.0,4-24 Hours
+Rat_office_Craig,0,0,0,0.0,No Zero Readings
+Rat_warehouse_Breanna,0,0,0,0.0,No Zero Readings
+Rat_assembly_Erwin,0,0,0,0.0,No Zero Readings
+Rat_assembly_Kimberley,1,1,1,1.0,1-3 Hours
+Rat_office_Mei,0,0,0,0.0,No Zero Readings
+Rat_education_Milagros,4,2,3,2.0,1-3 Hours
+Rat_education_Zoe,0,0,0,0.0,No Zero Readings
+Rat_education_Dreama,1,1,1,1.0,1-3 Hours
+Rat_assembly_Deandre,0,0,0,0.0,No Zero Readings
+Rat_assembly_Pam,32,8,10,4.0,4-24 Hours
+Rat_office_Jeannie,0,0,0,0.0,No Zero Readings
+Rat_education_Tim,10,1,10,10.0,4-24 Hours
+Rat_education_Royal,0,0,0,0.0,No Zero Readings
+Rat_education_Humberto,15,7,4,2.14,4-24 Hours
+Rat_public_Percy,4,3,2,1.33,1-3 Hours
+Rat_education_Veronica,120,3,72,40.0,25-168 Hours
+Rat_lodging_Marion,0,0,0,0.0,No Zero Readings
+Rat_public_Lloyd,0,0,0,0.0,No Zero Readings
+Rat_education_Rogelio,1,1,1,1.0,1-3 Hours
+Rat_lodging_Lucille,7028,98,4488,71.71,Over 168 Hours
+Rat_office_Kasey,0,0,0,0.0,No Zero Readings
+Rat_assembly_Myrna,3007,3,2225,1002.33,Over 168 Hours
+Rat_public_Grover,0,0,0,0.0,No Zero Readings
+Rat_education_Kristie,0,0,0,0.0,No Zero Readings
+Rat_education_Kelsey,0,0,0,0.0,No Zero Readings
+Rat_education_Brett,10,3,5,3.33,4-24 Hours
+Rat_public_Tommy,1,1,1,1.0,1-3 Hours
+Rat_public_Berry,0,0,0,0.0,No Zero Readings
+Rat_public_Fern,0,0,0,0.0,No Zero Readings
+Rat_assembly_Don,1,1,1,1.0,1-3 Hours
+Rat_education_Vicky,79,32,6,2.47,4-24 Hours
+Rat_public_Roberta,0,0,0,0.0,No Zero Readings
+Rat_education_Denise,1,1,1,1.0,1-3 Hours
+Rat_assembly_Kristine,7,2,4,3.5,4-24 Hours
+Rat_education_Robyn,0,0,0,0.0,No Zero Readings
+Rat_education_Romana,888,2,744,444.0,Over 168 Hours
+Rat_office_Lora,1,1,1,1.0,1-3 Hours
+Rat_education_Paula,0,0,0,0.0,No Zero Readings
+Rat_assembly_Gerald,536,116,13,4.62,4-24 Hours
+Rat_office_Ramiro,0,0,0,0.0,No Zero Readings
+Rat_assembly_Karen,6,4,2,1.5,1-3 Hours
+Rat_public_Wilma,0,0,0,0.0,No Zero Readings
+Rat_education_Meghan,1,1,1,1.0,1-3 Hours
+Rat_public_Frank,2,1,2,2.0,1-3 Hours
+Rat_public_Deidre,0,0,0,0.0,No Zero Readings
+Rat_assembly_Viola,2,2,1,1.0,1-3 Hours
+Rat_public_Laverne,22,4,16,5.5,4-24 Hours
+Rat_office_Jill,0,0,0,0.0,No Zero Readings
+Rat_public_Margart,0,0,0,0.0,No Zero Readings
+Rat_education_Yu,216,1,216,216.0,Over 168 Hours
+Rat_warehouse_Eloisa,0,0,0,0.0,No Zero Readings
+Rat_education_Cinthia,5481,293,22,18.71,4-24 Hours
+Rat_education_Nellie,8,2,7,4.0,4-24 Hours
+Rat_public_Duane,0,0,0,0.0,No Zero Readings
+Rat_public_Tamra,0,0,0,0.0,No Zero Readings
+Rat_education_Deanna,0,0,0,0.0,No Zero Readings
+Rat_education_Sina,0,0,0,0.0,No Zero Readings
+Rat_education_Candida,0,0,0,0.0,No Zero Readings
+Rat_assembly_Kristy,22,1,22,22.0,4-24 Hours
+Rat_office_Avis,360,14,96,25.71,25-168 Hours
+Rat_public_Shanta,0,0,0,0.0,No Zero Readings
+Rat_public_Mabel,1,1,1,1.0,1-3 Hours
+Rat_assembly_Mirta,3,3,1,1.0,1-3 Hours
+Rat_lodging_Dwight,5,1,5,5.0,4-24 Hours
+Rat_public_Josiah,0,0,0,0.0,No Zero Readings
+Rat_public_Tricia,0,0,0,0.0,No Zero Readings
+Rat_assembly_Damaris,1,1,1,1.0,1-3 Hours
+Rat_public_Marcellus,4,2,3,2.0,1-3 Hours
+Rat_public_Muriel,0,0,0,0.0,No Zero Readings
+Rat_assembly_Monica,0,0,0,0.0,No Zero Readings
+Rat_assembly_Silvia,0,0,0,0.0,No Zero Readings
+Rat_education_Dianne,376,4,232,94.0,Over 168 Hours
+Rat_public_Ramon,3,3,1,1.0,1-3 Hours
+Rat_education_Esther,1,1,1,1.0,1-3 Hours
+Rat_education_Guillermo,4,3,2,1.33,1-3 Hours
+Rat_public_Lea,0,0,0,0.0,No Zero Readings
+Rat_health_Shane,0,0,0,0.0,No Zero Readings
+Rat_education_Alonzo,2039,39,168,52.28,25-168 Hours
+Rat_education_Susana,942,70,264,13.46,Over 168 Hours
+Rat_education_Colin,0,0,0,0.0,No Zero Readings
+Rat_assembly_Lillie,16,16,1,1.0,1-3 Hours
+Rat_assembly_Frieda,0,0,0,0.0,No Zero Readings
+Rat_education_Dann,0,0,0,0.0,No Zero Readings
+Rat_public_Stacey,0,0,0,0.0,No Zero Readings
+Rat_education_Jeanne,0,0,0,0.0,No Zero Readings
+Rat_public_Angelina,0,0,0,0.0,No Zero Readings
+Rat_public_Sana,1511,2,1367,755.5,Over 168 Hours
+Rat_office_Rosemary,1,1,1,1.0,1-3 Hours
+Rat_public_Desiree,12,3,8,4.0,4-24 Hours
+Rat_education_Lonnie,2,2,1,1.0,1-3 Hours
+Rat_education_Jena,0,0,0,0.0,No Zero Readings
+Rat_office_Loyd,0,0,0,0.0,No Zero Readings
+Rat_education_Tania,132,63,6,2.1,4-24 Hours
+Rat_assembly_Rosemarie,7,1,7,7.0,4-24 Hours
+Rat_education_Angelica,25,2,24,12.5,4-24 Hours
+Rat_lodging_Christine,0,0,0,0.0,No Zero Readings
+Bear_public_Orville,0,0,0,0.0,No Zero Readings
+Bear_education_Lidia,0,0,0,0.0,No Zero Readings
+Bear_education_Nanette,0,0,0,0.0,No Zero Readings
+Bear_education_Lewis,0,0,0,0.0,No Zero Readings
+Bear_science_Alison,0,0,0,0.0,No Zero Readings
+Bear_education_Darrell,0,0,0,0.0,No Zero Readings
+Bear_education_Thuy,0,0,0,0.0,No Zero Readings
+Bear_lodging_Erick,0,0,0,0.0,No Zero Readings
+Bear_education_Mara,0,0,0,0.0,No Zero Readings
+Bear_education_Bulah,4,1,4,4.0,4-24 Hours
+Bear_lodging_Evan,0,0,0,0.0,No Zero Readings
+Bear_education_Iris,0,0,0,0.0,No Zero Readings
+Bear_education_Rebecca,0,0,0,0.0,No Zero Readings
+Bear_education_Herb,0,0,0,0.0,No Zero Readings
+Bear_education_Tara,1,1,1,1.0,1-3 Hours
+Bear_education_Augusta,0,0,0,0.0,No Zero Readings
+Bear_education_Maryjane,0,0,0,0.0,No Zero Readings
+Bear_education_Curtis,0,0,0,0.0,No Zero Readings
+Bear_education_Arnold,5,5,1,1.0,1-3 Hours
+Bear_education_Chana,0,0,0,0.0,No Zero Readings
+Bear_education_Sandy,0,0,0,0.0,No Zero Readings
+Bear_parking_Bridget,0,0,0,0.0,No Zero Readings
+Bear_education_Holly,1,1,1,1.0,1-3 Hours
+Bear_education_Gavin,0,0,0,0.0,No Zero Readings
+Bear_education_Paola,0,0,0,0.0,No Zero Readings
+Bear_education_Santos,0,0,0,0.0,No Zero Readings
+Bear_parking_Bruce,0,0,0,0.0,No Zero Readings
+Bear_education_Deena,0,0,0,0.0,No Zero Readings
+Bear_education_Lorie,5,1,5,5.0,4-24 Hours
+Bear_education_Merrill,0,0,0,0.0,No Zero Readings
+Bear_education_Oscar,0,0,0,0.0,No Zero Readings
+Bear_assembly_Jose,0,0,0,0.0,No Zero Readings
+Bear_education_Marta,1,1,1,1.0,1-3 Hours
+Bear_lodging_Dannie,0,0,0,0.0,No Zero Readings
+Bear_education_Danna,0,0,0,0.0,No Zero Readings
+Bear_education_Destiny,0,0,0,0.0,No Zero Readings
+Bear_education_Patricia,0,0,0,0.0,No Zero Readings
+Bear_assembly_Danial,0,0,0,0.0,No Zero Readings
+Bear_education_Lila,0,0,0,0.0,No Zero Readings
+Bear_education_Zandra,1,1,1,1.0,1-3 Hours
+Bear_education_Elise,0,0,0,0.0,No Zero Readings
+Bear_education_Bob,0,0,0,0.0,No Zero Readings
+Bear_education_Sharon,0,0,0,0.0,No Zero Readings
+Bear_education_Yuri,0,0,0,0.0,No Zero Readings
+Bear_education_Wilton,7,1,7,7.0,4-24 Hours
+Bear_education_Fannie,0,0,0,0.0,No Zero Readings
+Bear_education_Chad,0,0,0,0.0,No Zero Readings
+Bear_assembly_Genia,0,0,0,0.0,No Zero Readings
+Bear_education_Derek,5,4,2,1.25,1-3 Hours
+Bear_education_Carlo,0,0,0,0.0,No Zero Readings
+Bear_education_Pattie,0,0,0,0.0,No Zero Readings
+Bear_science_Eleanor,0,0,0,0.0,No Zero Readings
+Bear_public_Jocelyn,0,0,0,0.0,No Zero Readings
+Bear_assembly_Ruby,0,0,0,0.0,No Zero Readings
+Bear_public_Arlean,2,2,1,1.0,1-3 Hours
+Bear_education_Marsha,0,0,0,0.0,No Zero Readings
+Bear_education_Chun,0,0,0,0.0,No Zero Readings
+Bear_education_Clint,0,0,0,0.0,No Zero Readings
+Bear_education_Owen,5,2,3,2.5,1-3 Hours
+Bear_assembly_Harry,0,0,0,0.0,No Zero Readings
+Bear_education_Herman,0,0,0,0.0,No Zero Readings
+Bear_education_Deborah,8383,2555,27,3.28,25-168 Hours
+Bear_education_Katy,0,0,0,0.0,No Zero Readings
+Bear_education_Laurette,0,0,0,0.0,No Zero Readings
+Bear_education_Leonel,0,0,0,0.0,No Zero Readings
+Bear_education_Val,0,0,0,0.0,No Zero Readings
+Bear_public_Lowell,0,0,0,0.0,No Zero Readings
+Bear_education_Marie,0,0,0,0.0,No Zero Readings
+Bear_education_Benjamin,295,232,2,1.27,1-3 Hours
+Bear_education_Austin,0,0,0,0.0,No Zero Readings
+Bear_education_Bonita,0,0,0,0.0,No Zero Readings
+Bear_education_Wm,0,0,0,0.0,No Zero Readings
+Bear_education_Shelley,0,0,0,0.0,No Zero Readings
+Bear_assembly_Roxy,1,1,1,1.0,1-3 Hours
+Bear_education_Alvaro,0,0,0,0.0,No Zero Readings
+Bear_utility_Sidney,0,0,0,0.0,No Zero Readings
+Bear_parking_Gordon,0,0,0,0.0,No Zero Readings
+Bear_public_Valorie,0,0,0,0.0,No Zero Readings
+Bear_education_Benita,0,0,0,0.0,No Zero Readings
+Bear_assembly_Beatrice,0,0,0,0.0,No Zero Readings
+Bear_assembly_Angel,0,0,0,0.0,No Zero Readings
+Bear_education_Millie,0,0,0,0.0,No Zero Readings
+Bear_assembly_Diana,2,2,1,1.0,1-3 Hours
+Bear_education_Irene,0,0,0,0.0,No Zero Readings
+Bear_education_Wade,16,2,11,8.0,4-24 Hours
+Bear_education_Babara,0,0,0,0.0,No Zero Readings
+Bear_education_Liliana,0,0,0,0.0,No Zero Readings
+Bear_lodging_Esperanza,0,0,0,0.0,No Zero Readings
+Bear_education_Alfredo,0,0,0,0.0,No Zero Readings
+Bear_education_Yvette,0,0,0,0.0,No Zero Readings
+Bear_education_Lashanda,0,0,0,0.0,No Zero Readings
+Bear_public_Rayna,0,0,0,0.0,No Zero Readings
+Lamb_education_Daniel,70,4,46,17.5,25-168 Hours
+Lamb_education_Gabriel,47,2,46,23.5,25-168 Hours
+Lamb_education_Domitila,14,1,14,14.0,4-24 Hours
+Lamb_education_Debby,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Ira,2300,321,1006,7.17,Over 168 Hours
+Lamb_education_Luz,14,1,14,14.0,4-24 Hours
+Lamb_education_Bert,1099,10,1006,109.9,Over 168 Hours
+Lamb_education_Nichol,693,553,23,1.25,4-24 Hours
+Lamb_education_Traci,2534,805,1006,3.15,Over 168 Hours
+Lamb_health_Ken,0,0,0,0.0,No Zero Readings
+Lamb_education_Camille,7240,7,5761,1034.29,Over 168 Hours
+Lamb_office_Caitlin,0,0,0,0.0,No Zero Readings
+Lamb_office_William,1351,160,1007,8.44,Over 168 Hours
+Lamb_office_Peggy,142,33,22,4.3,4-24 Hours
+Lamb_education_Harold,835,58,70,14.4,25-168 Hours
+Lamb_education_Renae,15227,2,15205,7613.5,Over 168 Hours
+Lamb_public_Angeline,2831,6,2784,471.83,Over 168 Hours
+Lamb_office_Jo,390,292,24,1.34,4-24 Hours
+Lamb_education_Darrel,15,1,15,15.0,4-24 Hours
+Lamb_office_Raymond,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Queen,6019,251,5686,23.98,Over 168 Hours
+Lamb_education_Felipe,578,3,551,192.67,Over 168 Hours
+Lamb_public_Gracie,71,7,22,10.14,4-24 Hours
+Lamb_assembly_Elinor,0,0,0,0.0,No Zero Readings
+Lamb_education_Rodrigo,15,1,15,15.0,4-24 Hours
+Lamb_education_Chet,1100,10,1006,110.0,Over 168 Hours
+Lamb_education_Emery,15,1,15,15.0,4-24 Hours
+Lamb_education_Isabelle,46,4,22,11.5,4-24 Hours
+Lamb_other_Katharina,46,4,22,11.5,4-24 Hours
+Lamb_education_Lawrence,15,1,15,15.0,4-24 Hours
+Lamb_assembly_Corliss,46,4,22,11.5,4-24 Hours
+Lamb_education_Randal,1099,10,1006,109.9,Over 168 Hours
+Lamb_assembly_Nicole,2817,648,1006,4.35,Over 168 Hours
+Lamb_office_Kerry,7094,172,6383,41.24,Over 168 Hours
+Lamb_industrial_Willard,1102,12,1006,91.83,Over 168 Hours
+Lamb_education_Faith,1099,10,1006,109.9,Over 168 Hours
+Lamb_education_Robin,16,2,15,8.0,4-24 Hours
+Lamb_education_Maritza,1099,10,1006,109.9,Over 168 Hours
+Lamb_education_Hui,49,7,22,7.0,4-24 Hours
+Lamb_public_Grace,18,1,18,18.0,4-24 Hours
+Lamb_education_Sara,0,0,0,0.0,No Zero Readings
+Lamb_education_Aldo,3559,1621,1006,2.2,Over 168 Hours
+Lamb_assembly_Tawana,1098,9,1006,122.0,Over 168 Hours
+Lamb_assembly_Katelyn,0,0,0,0.0,No Zero Readings
+Lamb_lodging_Harley,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Maxwell,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Dillon,2,1,2,2.0,1-3 Hours
+Lamb_education_Sabrina,1181,80,1006,14.76,Over 168 Hours
+Lamb_office_Donita,1198,77,1006,15.56,Over 168 Hours
+Lamb_education_Gabrielle,0,0,0,0.0,No Zero Readings
+Lamb_education_Alina,7452,97,7199,76.82,Over 168 Hours
+Lamb_assembly_Theresa,1102,11,1006,100.18,Over 168 Hours
+Lamb_education_Mckenzie,15,1,15,15.0,4-24 Hours
+Lamb_office_Maggie,304,151,22,2.01,4-24 Hours
+Lamb_education_Stefan,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Dorathy,72,9,22,8.0,4-24 Hours
+Lamb_education_Lemuel,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Sylvester,1109,18,1006,61.61,Over 168 Hours
+Lamb_education_Philomena,26,9,14,2.89,4-24 Hours
+Lamb_education_Willetta,0,0,0,0.0,No Zero Readings
+Lamb_food_Sylvia,1076,8,1006,134.5,Over 168 Hours
+Lamb_office_Stefani,68,5,22,13.6,4-24 Hours
+Lamb_assembly_Alden,92,8,22,11.5,4-24 Hours
+Lamb_education_Lucas,0,0,0,0.0,No Zero Readings
+Lamb_public_Vania,176,63,9,2.79,4-24 Hours
+Lamb_education_Lazaro,0,0,0,0.0,No Zero Readings
+Lamb_assembly_Isa,90,6,22,15.0,4-24 Hours
+Lamb_industrial_Enrique,0,0,0,0.0,No Zero Readings
+Lamb_education_Rick,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Ethel,8213,3,7607,2737.67,Over 168 Hours
+Lamb_office_Corine,8577,1705,3286,5.03,Over 168 Hours
+Lamb_warehouse_Allan,1077,9,1006,119.67,Over 168 Hours
+Lamb_industrial_Carla,0,0,0,0.0,No Zero Readings
+Lamb_assembly_Dorothy,0,0,0,0.0,No Zero Readings
+Lamb_education_Jane,1122,12,1006,93.5,Over 168 Hours
+Lamb_education_Norris,1076,8,1006,134.5,Over 168 Hours
+Lamb_office_Bertha,0,0,0,0.0,No Zero Readings
+Lamb_education_Leopoldo,1076,8,1006,134.5,Over 168 Hours
+Lamb_education_Kayla,1121,11,1006,101.91,Over 168 Hours
+Lamb_education_Eula,0,0,0,0.0,No Zero Readings
+Lamb_assembly_Jerry,2322,14,1199,165.86,Over 168 Hours
+Lamb_education_Williams,15,1,15,15.0,4-24 Hours
+Lamb_assembly_Zita,6108,35,1294,174.51,Over 168 Hours
+Lamb_education_Patsy,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Cesar,46,4,22,11.5,4-24 Hours
+Lamb_education_Princess,74,24,22,3.08,4-24 Hours
+Lamb_education_Kasha,1101,12,1006,91.75,Over 168 Hours
+Lamb_education_Bettye,68,5,22,13.6,4-24 Hours
+Lamb_assembly_Cherie,0,0,0,0.0,No Zero Readings
+Lamb_public_Nyla,1101,10,1006,110.1,Over 168 Hours
+Lamb_education_Manuel,46,4,22,11.5,4-24 Hours
+Lamb_education_Heidi,1121,11,1006,101.91,Over 168 Hours
+Lamb_education_Nathan,1099,10,1006,109.9,Over 168 Hours
+Lamb_office_Gerardo,46,4,22,11.5,4-24 Hours
+Lamb_education_Dwayne,46,4,22,11.5,4-24 Hours
+Lamb_office_Joanna,6351,124,5436,51.22,Over 168 Hours
+Lamb_education_Augustine,46,4,22,11.5,4-24 Hours
+Lamb_education_Dolly,1125,15,1006,75.0,Over 168 Hours
+Lamb_education_Phil,1102,9,1006,122.44,Over 168 Hours
+Lamb_assembly_Bertie,18,1,18,18.0,4-24 Hours
+Lamb_education_Felicia,1123,13,1006,86.38,Over 168 Hours
+Lamb_education_Mae,0,0,0,0.0,No Zero Readings
+Lamb_education_Junior,32,3,15,10.67,4-24 Hours
+Lamb_education_Ruben,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Armando,0,0,0,0.0,No Zero Readings
+Lamb_education_Hilary,47,5,22,9.4,4-24 Hours
+Lamb_assembly_Eugenia,6115,7,6046,873.57,Over 168 Hours
+Lamb_education_Marc,3139,61,1150,51.46,Over 168 Hours
+Lamb_education_Marty,1105,13,1006,85.0,Over 168 Hours
+Lamb_assembly_Dudley,7532,136,7223,55.38,Over 168 Hours
+Lamb_assembly_Kurt,2263,313,1007,7.23,Over 168 Hours
+Lamb_education_Larissa,113,8,22,14.12,4-24 Hours
+Lamb_education_Hillary,748,210,22,3.56,4-24 Hours
+Lamb_education_Carlton,1122,12,1006,93.5,Over 168 Hours
+Lamb_public_Bradly,7269,5,7223,1453.8,Over 168 Hours
+Lamb_education_Wilbert,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Sunny,76,5,46,15.2,25-168 Hours
+Lamb_office_Vasiliki,43,3,28,14.33,25-168 Hours
+Lamb_assembly_Librada,0,0,0,0.0,No Zero Readings
+Lamb_office_Kent,5305,587,3286,9.04,Over 168 Hours
+Lamb_assembly_Delilah,46,4,22,11.5,4-24 Hours
+Lamb_office_Callie,45,3,22,15.0,4-24 Hours
+Lamb_education_Salvador,1121,11,1006,101.91,Over 168 Hours
+Lamb_assembly_Steven,23,2,22,11.5,4-24 Hours
+Lamb_industrial_Venessa,45,3,22,15.0,4-24 Hours
+Lamb_lodging_Burt,47,5,22,9.4,4-24 Hours
+Lamb_education_Fred,1099,10,1006,109.9,Over 168 Hours
+Lamb_education_Moses,1099,10,1006,109.9,Over 168 Hours
+Lamb_education_Terina,25,3,15,8.33,4-24 Hours
+Lamb_education_Emilie,1122,12,1006,93.5,Over 168 Hours
+Lamb_education_Garry,46,4,22,11.5,4-24 Hours
+Lamb_assembly_Walter,51,6,24,8.5,4-24 Hours
+Lamb_education_Logan,2202,623,1006,3.53,Over 168 Hours
+Lamb_education_Freddy,95,10,22,9.5,4-24 Hours
+Lamb_education_Vaughn,1076,8,1006,134.5,Over 168 Hours
+Lamb_education_Wanda,1101,10,1006,110.1,Over 168 Hours
+Lamb_education_Hellen,1100,11,1006,100.0,Over 168 Hours
+Lamb_assembly_Tasha,23,2,22,11.5,4-24 Hours
+Lamb_education_Ellen,1098,9,1006,122.0,Over 168 Hours
+Lamb_education_Antonio,15,1,15,15.0,4-24 Hours
+Lamb_other_Minerva,1126,14,1006,80.43,Over 168 Hours
+Lamb_assembly_Louis,577,259,22,2.23,4-24 Hours
+Lamb_assembly_Ossie,48,4,24,12.0,4-24 Hours
+Lamb_assembly_Rosa,0,0,0,0.0,No Zero Readings
+Lamb_education_Hubert,41,5,19,8.2,4-24 Hours
+Lamb_office_Velma,2,1,2,2.0,1-3 Hours
+Peacock_office_Elton,0,0,0,0.0,No Zero Readings
+Peacock_assembly_Mamie,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Sergio,0,0,0,0.0,No Zero Readings
+Peacock_education_Weldon,0,0,0,0.0,No Zero Readings
+Peacock_education_Bianca,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Chloe,2,1,2,2.0,1-3 Hours
+Peacock_education_Karyn,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Lou,2,2,1,1.0,1-3 Hours
+Peacock_education_Patience,0,0,0,0.0,No Zero Readings
+Peacock_office_Major,0,0,0,0.0,No Zero Readings
+Peacock_education_Karl,0,0,0,0.0,No Zero Readings
+Peacock_office_Burl,0,0,0,0.0,No Zero Readings
+Peacock_education_Lyle,0,0,0,0.0,No Zero Readings
+Peacock_office_Dara,0,0,0,0.0,No Zero Readings
+Peacock_office_Julian,0,0,0,0.0,No Zero Readings
+Peacock_education_Anita,0,0,0,0.0,No Zero Readings
+Peacock_office_Norman,0,0,0,0.0,No Zero Readings
+Peacock_office_Naomi,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Nova,11,3,6,3.67,4-24 Hours
+Peacock_education_Robbie,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Terrie,2,1,2,2.0,1-3 Hours
+Peacock_education_Pasquale,0,0,0,0.0,No Zero Readings
+Peacock_education_Joshua,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Mathew,10,2,8,5.0,4-24 Hours
+Peacock_assembly_Socorro,0,0,0,0.0,No Zero Readings
+Peacock_public_Linda,126,4,109,31.5,25-168 Hours
+Peacock_education_Dustin,2,1,2,2.0,1-3 Hours
+Peacock_assembly_Dena,2,1,2,2.0,1-3 Hours
+Peacock_education_Forest,2,1,2,2.0,1-3 Hours
+Peacock_education_Gilberto,4,2,3,2.0,1-3 Hours
+Peacock_office_Jonathon,0,0,0,0.0,No Zero Readings
+Peacock_education_Shelly,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Francesca,7,2,6,3.5,4-24 Hours
+Peacock_office_Glenn,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Jamaal,0,0,0,0.0,No Zero Readings
+Peacock_public_Kelvin,0,0,0,0.0,No Zero Readings
+Peacock_education_Ophelia,0,0,0,0.0,No Zero Readings
+Peacock_office_Effie,0,0,0,0.0,No Zero Readings
+Peacock_office_Annie,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Matthew,0,0,0,0.0,No Zero Readings
+Peacock_assembly_Russ,5,1,5,5.0,4-24 Hours
+Peacock_education_Yolanda,0,0,0,0.0,No Zero Readings
+Peacock_education_Lucie,0,0,0,0.0,No Zero Readings
+Peacock_lodging_James,0,0,0,0.0,No Zero Readings
+Peacock_lodging_Wes,0,0,0,0.0,No Zero Readings
+Moose_education_Maria,23,12,8,1.92,4-24 Hours
+Moose_education_Florence,5647,4,3787,1411.75,Over 168 Hours
+Moose_education_Marlon,0,0,0,0.0,No Zero Readings
+Moose_education_Diane,7114,4,4036,1778.5,Over 168 Hours
+Moose_education_Marina,0,0,0,0.0,No Zero Readings
+Moose_education_Rene,0,0,0,0.0,No Zero Readings
+Moose_education_Lori,0,0,0,0.0,No Zero Readings
+Moose_education_Leland,4609,43,1800,107.19,Over 168 Hours
+Moose_education_Clark,0,0,0,0.0,No Zero Readings
+Moose_education_Abbie,0,0,0,0.0,No Zero Readings
+Moose_education_Gladys,0,0,0,0.0,No Zero Readings
+Moose_education_Sasha,0,0,0,0.0,No Zero Readings
+Moose_education_Ricardo,0,0,0,0.0,No Zero Readings
+Gator_public_Nettie,72,3,24,24.0,4-24 Hours
+Gator_assembly_Selma,552,13,72,42.46,25-168 Hours
+Gator_public_Marcie,0,0,0,0.0,No Zero Readings
+Gator_assembly_Beryl,408,14,96,29.14,25-168 Hours
+Gator_public_Lindsey,48,2,24,24.0,4-24 Hours
+Gator_public_Clara,0,0,0,0.0,No Zero Readings
+Gator_public_Marissa,0,0,0,0.0,No Zero Readings
+Gator_public_Maude,24,1,24,24.0,4-24 Hours
+Gator_assembly_Erich,0,0,0,0.0,No Zero Readings
+Gator_assembly_Marjorie,0,0,0,0.0,No Zero Readings
+Gator_public_Kenny,24,1,24,24.0,4-24 Hours
+Gator_other_Reginald,96,4,24,24.0,4-24 Hours
+Gator_assembly_Loyce,0,0,0,0.0,No Zero Readings
+Gator_assembly_Blanca,0,0,0,0.0,No Zero Readings
+Gator_office_Carrie,0,0,0,0.0,No Zero Readings
+Gator_assembly_Maurine,24,1,24,24.0,4-24 Hours
+Gator_public_Latasha,168,7,24,24.0,4-24 Hours
+Gator_other_Cassandra,24,1,24,24.0,4-24 Hours
+Gator_public_Dewey,72,3,24,24.0,4-24 Hours
+Gator_assembly_Stacy,2519,101,72,24.94,25-168 Hours
+Gator_assembly_Lucia,216,9,24,24.0,4-24 Hours
+Gator_assembly_Joni,0,0,0,0.0,No Zero Readings
+Gator_public_Cheri,24,1,24,24.0,4-24 Hours
+Gator_public_Everette,48,2,24,24.0,4-24 Hours
+Gator_other_Glen,0,0,0,0.0,No Zero Readings
+Gator_public_Beulah,0,0,0,0.0,No Zero Readings
+Gator_assembly_Virgie,0,0,0,0.0,No Zero Readings
+Gator_public_Geraldine,24,1,24,24.0,4-24 Hours
+Gator_public_Jayme,0,0,0,0.0,No Zero Readings
+Gator_office_August,48,2,24,24.0,4-24 Hours
+Gator_assembly_Lera,7487,145,648,51.63,Over 168 Hours
+Gator_assembly_Daisy,0,0,0,0.0,No Zero Readings
+Gator_public_Erika,24,1,24,24.0,4-24 Hours
+Gator_assembly_Elliot,15336,26,2448,589.85,Over 168 Hours
+Gator_assembly_Roy,11496,117,288,98.26,Over 168 Hours
+Gator_public_Noe,72,3,24,24.0,4-24 Hours
+Gator_public_Leroy,0,0,0,0.0,No Zero Readings
+Gator_other_Minda,480,20,24,24.0,4-24 Hours
+Gator_other_Elfriede,0,0,0,0.0,No Zero Readings
+Gator_public_Natasha,0,0,0,0.0,No Zero Readings
+Gator_public_Philip,96,3,48,32.0,25-168 Hours
+Gator_assembly_Lelia,24,1,24,24.0,4-24 Hours
+Gator_office_Lisa,0,0,0,0.0,No Zero Readings
+Gator_office_Merle,1775,10,1394,177.5,Over 168 Hours
+Gator_office_Betty,0,0,0,0.0,No Zero Readings
+Gator_office_Hunter,120,5,24,24.0,4-24 Hours
+Gator_assembly_Kimberly,0,0,0,0.0,No Zero Readings
+Gator_public_Tiffany,24,1,24,24.0,4-24 Hours
+Gator_public_Alexandra,144,6,24,24.0,4-24 Hours
+Gator_assembly_Regina,24,1,24,24.0,4-24 Hours
+Gator_public_Dionna,24,1,24,24.0,4-24 Hours
+Gator_other_Russel,192,8,24,24.0,4-24 Hours
+Gator_office_Julie,312,12,48,26.0,25-168 Hours
+Gator_public_Randall,0,0,0,0.0,No Zero Readings
+Gator_other_Samuel,0,0,0,0.0,No Zero Readings
+Gator_public_Lona,312,12,48,26.0,25-168 Hours
+Gator_assembly_Milton,2016,39,216,51.69,Over 168 Hours
+Gator_assembly_Kayleigh,264,11,24,24.0,4-24 Hours
+Gator_assembly_Enid,24,1,24,24.0,4-24 Hours
+Gator_assembly_Bailey,600,25,24,24.0,4-24 Hours
+Gator_office_Lucy,360,10,72,36.0,25-168 Hours
+Gator_assembly_Alexa,4248,8,1608,531.0,Over 168 Hours
+Gator_assembly_Hue,6461,7,3967,923.0,Over 168 Hours
+Gator_public_Jolene,120,5,24,24.0,4-24 Hours
+Gator_other_Gertrude,263,11,48,23.91,25-168 Hours
+Gator_public_Ross,216,9,24,24.0,4-24 Hours
+Gator_warehouse_Constance,168,7,24,24.0,4-24 Hours
+Gator_public_Kendall,24,1,24,24.0,4-24 Hours
+Gator_assembly_Lilli,0,0,0,0.0,No Zero Readings
+Gator_public_Dale,24,1,24,24.0,4-24 Hours
+Gator_public_Janna,0,0,0,0.0,No Zero Readings
+Gator_warehouse_Stacie,24,1,24,24.0,4-24 Hours
+Gator_other_Refugio,288,12,24,24.0,4-24 Hours
+Gator_assembly_Gene,168,7,24,24.0,4-24 Hours
+Bull_office_Anne,309,34,25,9.09,25-168 Hours
+Bull_education_Magaret,303,34,25,8.91,25-168 Hours
+Bull_office_Myron,381,37,84,10.3,25-168 Hours
+Bull_education_Myra,281,33,23,8.52,4-24 Hours
+Bull_education_Dakota,274,32,23,8.56,4-24 Hours
+Bull_education_Dan,305,34,25,8.97,25-168 Hours
+Bull_lodging_Anibal,1858,33,1560,56.3,Over 168 Hours
+Bull_education_Luke,299,32,25,9.34,25-168 Hours
+Bull_lodging_Melissa,298,33,25,9.03,25-168 Hours
+Bull_education_Delia,5428,19,3559,285.68,Over 168 Hours
+Bull_education_Bryon,277,32,23,8.66,4-24 Hours
+Bull_education_Juan,308,39,23,7.9,4-24 Hours
+Bull_office_Ella,299,35,23,8.54,4-24 Hours
+Bull_lodging_Charlotte,277,33,23,8.39,4-24 Hours
+Bull_education_Clarita,774,34,260,22.76,Over 168 Hours
+Bull_lodging_Caren,282,33,23,8.55,4-24 Hours
+Bull_education_Kristal,299,32,25,9.34,25-168 Hours
+Bull_education_Clarice,274,32,23,8.56,4-24 Hours
+Bull_assembly_Amalia,298,33,25,9.03,25-168 Hours
+Bull_education_Arthur,298,33,25,9.03,25-168 Hours
+Bull_assembly_Lesa,308,34,35,9.06,25-168 Hours
+Bull_education_Roland,311,33,25,9.42,25-168 Hours
+Bull_education_Joseph,323,33,25,9.79,25-168 Hours
+Bull_office_Lilla,273,33,23,8.27,4-24 Hours
+Bull_education_Summer,345,36,25,9.58,25-168 Hours
+Bull_assembly_Newton,1704,1183,261,1.44,Over 168 Hours
+Bull_services_Juanita,430,33,130,13.03,25-168 Hours
+Bull_education_Shona,390,36,35,10.83,25-168 Hours
+Bull_lodging_Allen,276,33,23,8.36,4-24 Hours
+Bull_office_Efren,276,33,23,8.36,4-24 Hours
+Bull_lodging_Lettie,299,33,25,9.06,25-168 Hours
+Bull_lodging_Travis,482,44,25,10.95,25-168 Hours
+Bull_lodging_Danielle,1579,48,962,32.9,Over 168 Hours
+Bull_public_Jefferson,274,32,23,8.56,4-24 Hours
+Bull_education_Barry,329,39,25,8.44,25-168 Hours
+Bull_lodging_Leonard,300,33,25,9.09,25-168 Hours
+Bull_education_Dania,275,32,23,8.59,4-24 Hours
+Bull_education_Reynaldo,275,34,23,8.09,4-24 Hours
+Bull_education_Reina,302,34,25,8.88,25-168 Hours
+Bull_assembly_Freddie,300,32,25,9.38,25-168 Hours
+Bull_education_Genie,298,32,25,9.31,25-168 Hours
+Bull_education_Tracey,277,32,23,8.66,4-24 Hours
+Bull_education_Lydia,810,56,25,14.46,25-168 Hours
+Bull_education_Mario,273,31,23,8.81,4-24 Hours
+Bull_public_Hyun,302,34,25,8.88,25-168 Hours
+Bull_assembly_Brandon,285,33,23,8.64,4-24 Hours
+Bull_lodging_Dave,299,32,25,9.34,25-168 Hours
+Bull_education_Linnie,299,32,25,9.34,25-168 Hours
+Bull_assembly_Dorethea,303,34,25,8.91,25-168 Hours
+Bull_services_Winford,299,33,25,9.06,25-168 Hours
+Bull_education_Miranda,301,33,25,9.12,25-168 Hours
+Bull_education_Roseann,386,38,25,10.16,25-168 Hours
+Bull_lodging_Carie,301,33,25,9.12,25-168 Hours
+Bull_lodging_Graciela,430,40,61,10.75,25-168 Hours
+Bull_education_Racheal,299,32,25,9.34,25-168 Hours
+Bull_lodging_Xavier,278,34,23,8.18,4-24 Hours
+Bull_education_Geneva,409,39,23,10.49,4-24 Hours
+Bull_assembly_Goldie,300,33,25,9.09,25-168 Hours
+Bull_education_Krista,298,32,25,9.31,25-168 Hours
+Bull_assembly_Gerri,299,32,25,9.34,25-168 Hours
+Bull_education_Patrina,303,35,25,8.66,25-168 Hours
+Bull_education_Lyn,325,33,34,9.85,25-168 Hours
+Bull_lodging_Abby,300,33,25,9.09,25-168 Hours
+Bull_office_Mai,8459,490,6976,17.26,Over 168 Hours
+Bull_office_Claudia,276,32,23,8.62,4-24 Hours
+Bull_services_Jeanmarie,431,34,130,12.68,25-168 Hours
+Bull_assembly_Gigi,431,35,130,12.31,25-168 Hours
+Bull_office_Rob,367,37,25,9.92,25-168 Hours
+Bull_services_Rachelle,299,33,25,9.06,25-168 Hours
+Bull_education_Jeffery,1406,28,1136,50.21,Over 168 Hours
+Bull_education_Dora,337,35,25,9.63,25-168 Hours
+Bull_education_Jae,301,33,25,9.12,25-168 Hours
+Bull_education_Hayley,299,32,25,9.34,25-168 Hours
+Bull_assembly_Beau,273,30,23,9.1,4-24 Hours
+Bull_education_Pablo,301,33,25,9.12,25-168 Hours
+Bull_education_Pamela,273,31,23,8.81,4-24 Hours
+Bull_office_Trevor,4478,23,2452,194.7,Over 168 Hours
+Bull_assembly_Katia,930,48,477,19.38,Over 168 Hours
+Bull_education_Antonia,345,38,23,9.08,4-24 Hours
+Bull_office_Debbie,324,35,25,9.26,25-168 Hours
+Bull_office_Chantel,433,34,130,12.74,25-168 Hours
+Bull_education_Venita,300,33,25,9.09,25-168 Hours
+Bull_education_Brain,296,35,23,8.46,4-24 Hours
+Bull_education_Fabiola,300,33,25,9.09,25-168 Hours
+Bull_education_Sebastian,299,33,25,9.06,25-168 Hours
+Bull_education_Olive,307,35,25,8.77,25-168 Hours
+Bull_office_Sally,405,54,25,7.5,25-168 Hours
+Bull_education_Matilda,1529,37,1233,41.32,Over 168 Hours
+Bull_education_Elva,274,32,23,8.56,4-24 Hours
+Bull_education_Carl,303,35,25,8.66,25-168 Hours
+Bull_education_Nichole,299,32,25,9.34,25-168 Hours
+Bull_lodging_Jeremiah,302,34,25,8.88,25-168 Hours
+Bull_assembly_Lance,299,32,25,9.34,25-168 Hours
+Bull_education_Annette,3685,27,3501,136.48,Over 168 Hours
+Bull_education_Violeta,348,35,45,9.94,25-168 Hours
+Bull_education_Stewart,276,32,23,8.62,4-24 Hours
+Bull_assembly_Nathanial,518,42,145,12.33,25-168 Hours
+Bull_lodging_Terence,1448,43,1033,33.67,Over 168 Hours
+Bull_lodging_Perry,273,31,23,8.81,4-24 Hours
+Bull_assembly_Nick,431,35,130,12.31,25-168 Hours
+Bull_lodging_Elena,302,33,25,9.15,25-168 Hours
+Bull_education_Brady,274,32,23,8.56,4-24 Hours
+Bull_education_Nolan,274,32,23,8.56,4-24 Hours
+Bull_education_Mervin,299,32,25,9.34,25-168 Hours
+Bull_education_Lenny,301,34,25,8.85,25-168 Hours
+Bull_assembly_Vanessa,275,32,23,8.59,4-24 Hours
+Bull_services_Nadine,281,34,23,8.26,4-24 Hours
+Bull_education_Dottie,619,44,194,14.07,Over 168 Hours
+Bull_education_Nina,298,32,25,9.31,25-168 Hours
+Bull_assembly_Daryl,378,40,33,9.45,25-168 Hours
+Bull_education_Gregory,303,33,25,9.18,25-168 Hours
+Bull_office_Ivette,412,33,130,12.48,25-168 Hours
+Bull_education_Kendra,315,35,25,9.0,25-168 Hours
+Bull_office_Nicolas,304,35,25,8.69,25-168 Hours
+Bull_lodging_Hugo,300,33,25,9.09,25-168 Hours
+Bull_office_Yvonne,301,33,25,9.12,25-168 Hours
+Bull_education_Brandi,274,32,23,8.56,4-24 Hours
+Bull_education_Brenda,295,35,23,8.43,4-24 Hours
+Bull_office_Hilton,442,35,130,12.63,25-168 Hours
+Bull_education_Bernice,1153,40,812,28.82,Over 168 Hours
+Bull_assembly_Maren,1167,68,258,17.16,Over 168 Hours
+Bull_education_Miquel,298,32,25,9.31,25-168 Hours
+Bull_office_Marco,1407,29,1136,48.52,Over 168 Hours
+Bobcat_office_Nikita,37,5,19,7.4,4-24 Hours
+Bobcat_education_Toni,18,7,7,2.57,4-24 Hours
+Bobcat_office_Kassandra,1,1,1,1.0,1-3 Hours
+Bobcat_office_Melody,2,2,1,1.0,1-3 Hours
+Bobcat_assembly_Camilla,9,6,3,1.5,1-3 Hours
+Bobcat_lodging_Nickolas,0,0,0,0.0,No Zero Readings
+Bobcat_education_Seth,0,0,0,0.0,No Zero Readings
+Bobcat_education_Hollis,40,5,34,8.0,25-168 Hours
+Bobcat_lodging_Melaine,0,0,0,0.0,No Zero Readings
+Bobcat_assembly_Franklin,34,3,14,11.33,4-24 Hours
+Bobcat_education_Coleman,20,5,11,4.0,4-24 Hours
+Bobcat_assembly_Billy,6,4,3,1.5,1-3 Hours
+Bobcat_lodging_Darin,0,0,0,0.0,No Zero Readings
+Bobcat_education_Jayne,40,6,33,6.67,25-168 Hours
+Bobcat_education_Karin,2,2,1,1.0,1-3 Hours
+Bobcat_education_Rosalva,6,4,3,1.5,1-3 Hours
+Bobcat_education_Rodrick,17,4,11,4.25,4-24 Hours
+Bobcat_public_Angie,0,0,0,0.0,No Zero Readings
+Bobcat_education_Emile,2,2,1,1.0,1-3 Hours
+Bobcat_other_Jovita,244,98,10,2.49,4-24 Hours
+Bobcat_office_Justine,17,5,8,3.4,4-24 Hours
+Bobcat_education_Miki,6,3,3,2.0,1-3 Hours
+Bobcat_education_Alissa,1009,3,661,336.33,Over 168 Hours
+Bobcat_education_Monte,70,14,20,5.0,4-24 Hours
+Bobcat_education_Barbra,0,0,0,0.0,No Zero Readings
+Bobcat_science_Tammy,1,1,1,1.0,1-3 Hours
+Bobcat_office_Alma,180,151,14,1.19,4-24 Hours
+Bobcat_education_Marisha,53,26,24,2.04,4-24 Hours
+Bobcat_assembly_Adam,9,6,3,1.5,1-3 Hours
+Bobcat_warehouse_Charlie,15770,10,5048,1577.0,Over 168 Hours
+Bobcat_education_Dylan,45,1,45,45.0,25-168 Hours
+Bobcat_education_Whitney,44,6,35,7.33,25-168 Hours
+Bobcat_other_Howard,51,25,26,2.04,25-168 Hours
+Bobcat_other_Timothy,1045,9,661,116.11,Over 168 Hours
+Bobcat_education_Angela,0,0,0,0.0,No Zero Readings
+Crow_education_Omer,0,0,0,0.0,No Zero Readings
+Crow_education_Keisha,0,0,0,0.0,No Zero Readings
+Crow_education_Kate,0,0,0,0.0,No Zero Readings
+Crow_education_Winston,0,0,0,0.0,No Zero Readings
+Crow_education_Marlin,0,0,0,0.0,No Zero Readings
+Shrew_office_Sherill,8160,1,8160,8160.0,Over 168 Hours
+Shrew_office_Rose,6677,3,6671,2225.67,Over 168 Hours
+Shrew_office_Nora,8160,1,8160,8160.0,Over 168 Hours
+Shrew_office_Katherine,8184,1,8184,8184.0,Over 168 Hours
+Shrew_office_Ila,8160,1,8160,8160.0,Over 168 Hours
+Shrew_office_Doug,8193,3,8160,2731.0,Over 168 Hours
+Shrew_office_Doris,8160,1,8160,8160.0,Over 168 Hours
+Shrew_office_Lin,8162,2,8160,4081.0,Over 168 Hours
+Shrew_office_Kenneth,8184,1,8184,8184.0,Over 168 Hours
+Swan_unknown_Rocco,918,11,700,83.45,Over 168 Hours
+Swan_unknown_Bette,215,13,57,16.54,25-168 Hours
+Swan_unknown_Allison,217,12,54,18.08,25-168 Hours
+Swan_unknown_Christoper,218,11,57,19.82,25-168 Hours
+Swan_unknown_Jerold,939,11,700,85.36,Over 168 Hours
+Swan_unknown_Valeria,211,14,55,15.07,25-168 Hours
+Swan_unknown_Isaiah,220,11,57,20.0,25-168 Hours
+Swan_unknown_Esteban,437,13,215,33.62,Over 168 Hours
+Swan_unknown_Wendy,217,11,54,19.73,25-168 Hours
+Swan_unknown_Douglas,918,11,700,83.45,Over 168 Hours
+Swan_unknown_Rudy,918,11,700,83.45,Over 168 Hours
+Swan_unknown_Noelia,222,14,57,15.86,25-168 Hours
+Swan_unknown_Raquel,219,11,57,19.91,25-168 Hours
+Swan_unknown_Tom,218,12,57,18.17,25-168 Hours
+Swan_unknown_Ike,217,12,57,18.08,25-168 Hours
+Swan_unknown_Reyna,219,11,57,19.91,25-168 Hours
+Swan_unknown_Andres,83,7,37,11.86,25-168 Hours
+Swan_unknown_Fabian,218,11,57,19.82,25-168 Hours
+Swan_unknown_Jan,220,12,55,18.33,25-168 Hours
+Wolf_assembly_Sallie,0,0,0,0.0,No Zero Readings
+Wolf_education_Cody,14,4,11,3.5,4-24 Hours
+Wolf_office_Darleen,0,0,0,0.0,No Zero Readings
+Wolf_education_Roderick,5,1,5,5.0,4-24 Hours
+Wolf_education_Anisa,455,29,62,15.69,25-168 Hours
+Wolf_education_Dolores,10,3,8,3.33,4-24 Hours
+Wolf_retail_Toshia,0,0,0,0.0,No Zero Readings
+Wolf_education_Katie,1,1,1,1.0,1-3 Hours
+Wolf_public_Norma,0,0,0,0.0,No Zero Readings
+Wolf_education_Miguel,8,2,6,4.0,4-24 Hours
+Wolf_education_Tammie,1,1,1,1.0,1-3 Hours
+Wolf_office_Rochelle,15,3,11,5.0,4-24 Hours
+Wolf_education_Laurinda,0,0,0,0.0,No Zero Readings
+Wolf_education_Vivian,2,2,1,1.0,1-3 Hours
+Wolf_office_Cary,0,0,0,0.0,No Zero Readings
+Wolf_office_Joana,2,2,1,1.0,1-3 Hours
+Wolf_office_Emanuel,2,2,1,1.0,1-3 Hours
+Wolf_education_Dorris,0,0,0,0.0,No Zero Readings
+Wolf_office_Bobbie,2,2,1,1.0,1-3 Hours
+Wolf_education_Cheryl,0,0,0,0.0,No Zero Readings
+Wolf_education_Arnulfo,379,3,376,126.33,Over 168 Hours
+Wolf_education_Clarissa,1,1,1,1.0,1-3 Hours
+Wolf_office_Nadia,0,0,0,0.0,No Zero Readings
+Wolf_education_Loren,1,1,1,1.0,1-3 Hours
+Wolf_science_Alfreda,1,1,1,1.0,1-3 Hours
+Wolf_office_Elisabeth,0,0,0,0.0,No Zero Readings
+Wolf_education_Joaquin,0,0,0,0.0,No Zero Readings
+Wolf_education_Tori,0,0,0,0.0,No Zero Readings
+Wolf_assembly_Elaine,2,2,1,1.0,1-3 Hours
+Wolf_education_Ursula,0,0,0,0.0,No Zero Readings
+Wolf_education_Bobby,303,24,17,12.62,4-24 Hours
+Wolf_retail_Marcella,0,0,0,0.0,No Zero Readings
+Wolf_education_Josefa,4,2,3,2.0,1-3 Hours
+Wolf_retail_Harriett,481,131,14,3.67,4-24 Hours
+Wolf_education_Eulalia,0,0,0,0.0,No Zero Readings
+Wolf_office_Haydee,1,1,1,1.0,1-3 Hours
+Hog_education_Hallie,0,0,0,0.0,No Zero Readings
+Hog_education_Wayne,2,1,2,2.0,1-3 Hours
+Hog_other_Noma,0,0,0,0.0,No Zero Readings
+Hog_office_Mari,0,0,0,0.0,No Zero Readings
+Hog_services_Adrianna,0,0,0,0.0,No Zero Readings
+Hog_office_Carri,0,0,0,0.0,No Zero Readings
+Hog_lodging_Shanti,0,0,0,0.0,No Zero Readings
+Hog_education_Jordan,0,0,0,0.0,No Zero Readings
+Hog_office_Bryan,8871,1,8871,8871.0,Over 168 Hours
+Hog_warehouse_Louise,1,1,1,1.0,1-3 Hours
+Hog_office_Judith,14391,1,14391,14391.0,Over 168 Hours
+Hog_other_Tobias,0,0,0,0.0,No Zero Readings
+Hog_parking_Antoinette,1,1,1,1.0,1-3 Hours
+Hog_office_Lavon,0,0,0,0.0,No Zero Readings
+Hog_education_Darryl,10889,1,10889,10889.0,Over 168 Hours
+Hog_office_Alisha,5003,1,5003,5003.0,Over 168 Hours
+Hog_office_Almeda,0,0,0,0.0,No Zero Readings
+Hog_office_Cornell,0,0,0,0.0,No Zero Readings
+Hog_office_Sonny,0,0,0,0.0,No Zero Readings
+Hog_office_Roger,0,0,0,0.0,No Zero Readings
+Hog_office_Merilyn,0,0,0,0.0,No Zero Readings
+Hog_office_Elizbeth,15,7,3,2.14,1-3 Hours
+Hog_office_Marlena,127,9,108,14.11,25-168 Hours
+Hog_assembly_Marilynn,17544,1,17544,17544.0,Over 168 Hours
+Hog_education_Donnie,0,0,0,0.0,No Zero Readings
+Hog_office_Shawnna,0,0,0,0.0,No Zero Readings
+Hog_office_Valda,0,0,0,0.0,No Zero Readings
+Hog_office_Candi,0,0,0,0.0,No Zero Readings
+Hog_office_Corey,111,8,94,13.88,25-168 Hours
+Hog_office_Cordelia,1,1,1,1.0,1-3 Hours
+Hog_office_Thomas,988,179,782,5.52,Over 168 Hours
+Hog_office_Sung,0,0,0,0.0,No Zero Readings
+Hog_public_Kevin,0,0,0,0.0,No Zero Readings
+Hog_lodging_Shonda,1,1,1,1.0,1-3 Hours
+Hog_office_Marlene,136,1,136,136.0,25-168 Hours
+Hog_assembly_Edward,11276,4,11273,2819.0,Over 168 Hours
+Hog_education_Casandra,0,0,0,0.0,No Zero Readings
+Hog_services_Marshall,23,12,7,1.92,4-24 Hours
+Hog_assembly_Letha,0,0,0,0.0,No Zero Readings
+Hog_office_Sarah,0,0,0,0.0,No Zero Readings
+Hog_other_Lynette,19,18,2,1.06,1-3 Hours
+Hog_assembly_Annemarie,17290,1,17290,17290.0,Over 168 Hours
+Hog_office_Sydney,0,0,0,0.0,No Zero Readings
+Hog_parking_Joan,17510,25,1007,700.4,Over 168 Hours
+Hog_office_Mack,133,9,113,14.78,25-168 Hours
+Hog_office_Clemencia,255,21,113,12.14,25-168 Hours
+Hog_office_Terry,9,2,5,4.5,4-24 Hours
+Hog_office_Buford,32,31,2,1.03,1-3 Hours
+Hog_office_Patrick,0,0,0,0.0,No Zero Readings
+Hog_office_Shawna,0,0,0,0.0,No Zero Readings
+Hog_science_Max,472,2,471,236.0,Over 168 Hours
+Hog_warehouse_Porsha,3,3,1,1.0,1-3 Hours
+Hog_education_Janell,1,1,1,1.0,1-3 Hours
+Hog_lodging_Mauricio,1,1,1,1.0,1-3 Hours
+Hog_office_Miriam,0,0,0,0.0,No Zero Readings
+Hog_health_Kesha,9,4,3,2.25,1-3 Hours
+Hog_office_Guadalupe,1,1,1,1.0,1-3 Hours
+Hog_warehouse_Rosanna,0,0,0,0.0,No Zero Readings
+Hog_education_Madge,0,0,0,0.0,No Zero Readings
+Hog_office_Migdalia,0,0,0,0.0,No Zero Readings
+Hog_food_Morgan,0,0,0,0.0,No Zero Readings
+Hog_services_Joe,15,7,3,2.14,1-3 Hours
+Hog_industrial_Quentin,0,0,0,0.0,No Zero Readings
+Hog_office_Elsy,0,0,0,0.0,No Zero Readings
+Hog_assembly_Una,17544,1,17544,17544.0,Over 168 Hours
+Hog_education_Rachael,0,0,0,0.0,No Zero Readings
+Hog_office_Nia,0,0,0,0.0,No Zero Readings
+Hog_office_Joey,0,0,0,0.0,No Zero Readings
+Hog_assembly_Colette,0,0,0,0.0,No Zero Readings
+Hog_education_Josh,2395,6,2390,399.17,Over 168 Hours
+Hog_office_Napoleon,0,0,0,0.0,No Zero Readings
+Hog_office_Lanell,0,0,0,0.0,No Zero Readings
+Hog_education_Beth,0,0,0,0.0,No Zero Readings
+Hog_office_Concetta,7404,1,7404,7404.0,Over 168 Hours
+Hog_office_Bessie,0,0,0,0.0,No Zero Readings
+Hog_office_Randi,0,0,0,0.0,No Zero Readings
+Hog_office_Marilyn,136,1,136,136.0,25-168 Hours
+Hog_assembly_Arlie,17544,1,17544,17544.0,Over 168 Hours
+Hog_office_Catharine,0,0,0,0.0,No Zero Readings
+Hog_office_Gustavo,0,0,0,0.0,No Zero Readings
+Hog_office_Darline,141,2,136,70.5,25-168 Hours
+Hog_education_Sonia,0,0,0,0.0,No Zero Readings
+Hog_office_Rolando,1,1,1,1.0,1-3 Hours
+Hog_office_Bill,0,0,0,0.0,No Zero Readings
+Hog_office_Man,0,0,0,0.0,No Zero Readings
+Hog_office_Mike,0,0,0,0.0,No Zero Readings
+Hog_office_Charla,0,0,0,0.0,No Zero Readings
+Hog_office_Simon,1,1,1,1.0,1-3 Hours
+Hog_office_Betsy,0,0,0,0.0,No Zero Readings
+Hog_lodging_Ora,0,0,0,0.0,No Zero Readings
+Hog_industrial_Mariah,0,0,0,0.0,No Zero Readings
+Hog_office_Elnora,0,0,0,0.0,No Zero Readings
+Hog_office_Elke,11,5,3,2.2,1-3 Hours
+Hog_education_Luvenia,0,0,0,0.0,No Zero Readings
+Hog_education_Cathleen,5176,1,5176,5176.0,Over 168 Hours
+Hog_office_Mary,0,0,0,0.0,No Zero Readings
+Hog_office_Alexis,2,2,1,1.0,1-3 Hours
+Hog_health_Hisako,4,2,2,2.0,1-3 Hours
+Hog_parking_Marcus,35,14,20,2.5,4-24 Hours
+Hog_parking_Bernardo,1,1,1,1.0,1-3 Hours
+Hog_office_Leanne,0,0,0,0.0,No Zero Readings
+Hog_office_Josefina,0,0,0,0.0,No Zero Readings
+Hog_office_Nancie,10,1,10,10.0,4-24 Hours
+Hog_education_Jared,135,10,113,13.5,25-168 Hours
+Hog_health_Jenny,11,5,3,2.2,1-3 Hours
+Hog_office_Leon,1,1,1,1.0,1-3 Hours
+Hog_office_Shon,0,0,0,0.0,No Zero Readings
+Hog_office_Corie,1,1,1,1.0,1-3 Hours
+Hog_education_Bruno,0,0,0,0.0,No Zero Readings
+Hog_parking_Jean,0,0,0,0.0,No Zero Readings
+Hog_industrial_Jeremy,0,0,0,0.0,No Zero Readings
+Hog_lodging_Nikki,0,0,0,0.0,No Zero Readings
+Hog_office_Catalina,133,8,113,16.62,25-168 Hours
+Hog_lodging_Celeste,0,0,0,0.0,No Zero Readings
+Hog_services_Kerrie,0,0,0,0.0,No Zero Readings
+Hog_education_Caridad,0,0,0,0.0,No Zero Readings
+Hog_education_Roberto,2,1,2,2.0,1-3 Hours
+Hog_lodging_Retha,8,5,2,1.6,1-3 Hours
+Hog_education_George,0,0,0,0.0,No Zero Readings
+Hog_public_Octavia,0,0,0,0.0,No Zero Readings
+Hog_office_Lizzie,0,0,0,0.0,No Zero Readings
+Hog_assembly_Maribel,1,1,1,1.0,1-3 Hours
+Hog_parking_Cliff,0,0,0,0.0,No Zero Readings
+Hog_industrial_Jay,4,4,1,1.0,1-3 Hours
+Hog_office_Myles,0,0,0,0.0,No Zero Readings
+Hog_education_Jewel,0,0,0,0.0,No Zero Readings
+Hog_parking_Jeana,136,1,136,136.0,25-168 Hours
+Hog_lodging_Francisco,0,0,0,0.0,No Zero Readings
+Hog_education_Leandro,0,0,0,0.0,No Zero Readings
+Hog_assembly_Dona,0,0,0,0.0,No Zero Readings
+Hog_industrial_Joanne,0,0,0,0.0,No Zero Readings
+Hog_lodging_Brian,1,1,1,1.0,1-3 Hours
+Hog_parking_Shannon,0,0,0,0.0,No Zero Readings
+Hog_office_Eloise,0,0,0,0.0,No Zero Readings
+Hog_office_Byron,0,0,0,0.0,No Zero Readings
+Hog_public_Gerard,0,0,0,0.0,No Zero Readings
+Hog_assembly_Pedro,0,0,0,0.0,No Zero Readings
+Hog_office_Sherrie,0,0,0,0.0,No Zero Readings
+Hog_education_Odell,0,0,0,0.0,No Zero Readings
+Hog_education_Robert,0,0,0,0.0,No Zero Readings
+Hog_lodging_Edgar,2484,1,2484,2484.0,Over 168 Hours
+Hog_public_Brad,8,2,4,4.0,4-24 Hours
+Hog_office_Emmanuel,125,11,102,11.36,25-168 Hours
+Hog_education_Haywood,129,12,102,10.75,25-168 Hours
+Hog_public_Crystal,0,0,0,0.0,No Zero Readings
+Hog_office_Cortney,2040,17,1979,120.0,Over 168 Hours
+Hog_office_Vera,1,1,1,1.0,1-3 Hours
+Hog_office_Richelle,1,1,1,1.0,1-3 Hours
+Hog_lodging_Hal,0,0,0,0.0,No Zero Readings
+Hog_assembly_Jasmine,0,0,0,0.0,No Zero Readings
+Hog_office_Garrett,175,2,172,87.5,Over 168 Hours
+Hog_office_Denita,0,0,0,0.0,No Zero Readings
+Eagle_office_Lamont,1167,51,533,22.88,Over 168 Hours
+Eagle_health_Athena,3175,28,3097,113.39,Over 168 Hours
+Eagle_office_Ryan,221,36,41,6.14,25-168 Hours
+Eagle_assembly_Herbert,112,46,17,2.43,4-24 Hours
+Eagle_public_Alvin,505,27,358,18.7,Over 168 Hours
+Eagle_education_Raul,116,26,41,4.46,25-168 Hours
+Eagle_education_Roman,175,28,41,6.25,25-168 Hours
+Eagle_office_Mandi,1164,51,533,22.82,Over 168 Hours
+Eagle_office_Elia,715,46,533,15.54,Over 168 Hours
+Eagle_education_Jewell,492,58,382,8.48,Over 168 Hours
+Eagle_office_Henriette,84,40,17,2.1,4-24 Hours
+Eagle_health_Margo,1193,63,533,18.94,Over 168 Hours
+Eagle_health_Reba,183,32,41,5.72,25-168 Hours
+Eagle_lodging_Edgardo,179,31,41,5.77,25-168 Hours
+Eagle_office_Sonya,179,31,41,5.77,25-168 Hours
+Eagle_education_Cassie,9065,19,7872,477.11,Over 168 Hours
+Eagle_food_Jennifer,2144,25,991,85.76,Over 168 Hours
+Eagle_office_Yadira,186,37,41,5.03,25-168 Hours
+Eagle_education_Peter,133,24,41,5.54,25-168 Hours
+Eagle_health_Gregoria,4534,24,3076,188.92,Over 168 Hours
+Eagle_lodging_Dawn,191,31,41,6.16,25-168 Hours
+Eagle_education_Shanna,172,32,41,5.38,25-168 Hours
+Eagle_office_Nereida,1073,25,533,42.92,Over 168 Hours
+Eagle_health_Lucinda,131,48,17,2.73,4-24 Hours
+Eagle_assembly_Noel,17544,1,17544,17544.0,Over 168 Hours
+Eagle_lodging_Tressa,179,31,41,5.77,25-168 Hours
+Eagle_lodging_Garland,0,0,0,0.0,No Zero Readings
+Eagle_education_Eileen,1194,51,533,23.41,Over 168 Hours
+Eagle_office_Bridgett,121,42,40,2.88,25-168 Hours
+Eagle_office_Efrain,179,31,41,5.77,25-168 Hours
+Eagle_education_Lino,173,31,41,5.58,25-168 Hours
+Eagle_office_Jeff,179,31,41,5.77,25-168 Hours
+Eagle_education_Wesley,179,31,41,5.77,25-168 Hours
+Eagle_assembly_Lacy,678,50,533,13.56,Over 168 Hours
+Eagle_office_Chantelle,1106,24,533,46.08,Over 168 Hours
+Eagle_lodging_Andy,73,18,24,4.06,4-24 Hours
+Eagle_education_Sheena,2508,46,1309,54.52,Over 168 Hours
+Eagle_office_Lane,216,37,41,5.84,25-168 Hours
+Eagle_health_Vincenza,104,53,23,1.96,4-24 Hours
+Eagle_office_Dallas,161,45,44,3.58,25-168 Hours
+Eagle_assembly_Ian,170,29,41,5.86,25-168 Hours
+Eagle_health_Trisha,109,30,41,3.63,25-168 Hours
+Eagle_education_Shante,741,49,533,15.12,Over 168 Hours
+Eagle_office_Jackie,181,33,41,5.48,25-168 Hours
+Eagle_office_Isidro,198,31,41,6.39,25-168 Hours
+Eagle_office_Joette,26,15,11,1.73,4-24 Hours
+Eagle_office_Katheleen,715,46,533,15.54,Over 168 Hours
+Eagle_office_Donovan,105,40,23,2.62,4-24 Hours
+Eagle_education_Brianne,872,48,124,18.17,25-168 Hours
+Eagle_office_Amanda,1151,154,798,7.47,Over 168 Hours
+Eagle_office_Chauncey,1070,33,533,32.42,Over 168 Hours
+Eagle_assembly_Estelle,179,31,41,5.77,25-168 Hours
+Eagle_office_Phyllis,1164,51,533,22.82,Over 168 Hours
+Eagle_education_Samantha,12,6,7,2.0,4-24 Hours
+Eagle_office_Randolph,86,36,23,2.39,4-24 Hours
+Eagle_education_April,4431,23,865,192.65,Over 168 Hours
+Eagle_office_Freida,187,33,41,5.67,25-168 Hours
+Eagle_office_Francis,180,32,41,5.62,25-168 Hours
+Eagle_assembly_Benny,113,44,21,2.57,4-24 Hours
+Eagle_office_Sheree,145,56,23,2.59,4-24 Hours
+Eagle_education_Sherrill,62,25,23,2.48,4-24 Hours
+Eagle_office_Mable,125,48,23,2.6,4-24 Hours
+Eagle_education_Brooke,38,14,8,2.71,4-24 Hours
+Eagle_office_Demetra,179,31,41,5.77,25-168 Hours
+Eagle_education_Alberto,1119,50,533,22.38,Over 168 Hours
+Eagle_food_Kay,452,157,156,2.88,25-168 Hours
+Eagle_public_Pearle,772,52,533,14.85,Over 168 Hours
+Eagle_office_Elias,772,52,533,14.85,Over 168 Hours
+Eagle_health_Jodi,102,30,41,3.4,25-168 Hours
+Eagle_public_Preston,87,27,28,3.22,25-168 Hours
+Eagle_assembly_Latrina,1199,37,499,32.41,Over 168 Hours
+Eagle_public_Ola,46,11,22,4.18,4-24 Hours
+Eagle_public_Henry,100,58,23,1.72,4-24 Hours
+Eagle_education_Norah,109,28,24,3.89,4-24 Hours
+Eagle_education_Will,80,33,23,2.42,4-24 Hours
+Eagle_lodging_Stephanie,209,34,41,6.15,25-168 Hours
+Eagle_assembly_Candice,199,35,41,5.69,25-168 Hours
+Eagle_public_Missy,474,37,255,12.81,Over 168 Hours
+Eagle_lodging_Blake,5406,31,5339,174.39,Over 168 Hours
+Eagle_education_Petra,179,31,41,5.77,25-168 Hours
+Eagle_lodging_Terri,776,54,533,14.37,Over 168 Hours
+Eagle_lodging_Trina,179,31,41,5.77,25-168 Hours
+Eagle_education_Maragret,211,35,41,6.03,25-168 Hours
+Eagle_office_Lillian,571,47,322,12.15,Over 168 Hours
+Eagle_office_Amie,0,0,0,0.0,No Zero Readings
+Eagle_office_Damian,772,52,533,14.85,Over 168 Hours
+Eagle_health_Amy,180,32,41,5.62,25-168 Hours
+Eagle_health_Reuben,252,34,74,7.41,25-168 Hours
+Eagle_education_Edith,717,47,533,15.26,Over 168 Hours
+Eagle_education_Teresa,69,26,18,2.65,4-24 Hours
+Eagle_assembly_Josie,98,21,24,4.67,4-24 Hours
+Eagle_office_Norbert,1144,51,533,22.43,Over 168 Hours
+Eagle_assembly_Portia,192,32,41,6.0,25-168 Hours
+Eagle_office_Michele,25,14,11,1.79,4-24 Hours
+Eagle_lodging_Casey,192,32,41,6.0,25-168 Hours
+Eagle_office_Elvis,180,35,41,5.14,25-168 Hours
+Eagle_office_Tia,1194,51,533,23.41,Over 168 Hours
+Eagle_office_Flossie,1168,39,1041,29.95,Over 168 Hours
+Eagle_office_Remedios,1156,47,533,24.6,Over 168 Hours
+Eagle_public_Minnie,363,38,277,9.55,Over 168 Hours
+Eagle_office_Patrice,179,31,41,5.77,25-168 Hours
+Eagle_education_Luther,83,35,23,2.37,4-24 Hours
+Eagle_education_Paul,2508,46,1309,54.52,Over 168 Hours
+Eagle_assembly_Margret,426,43,211,9.91,Over 168 Hours
+Eagle_office_Marisela,1183,49,533,24.14,Over 168 Hours
+Eagle_education_Shana,1164,51,533,22.82,Over 168 Hours
+Cockatoo_lodging_Aimee,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Chiquita,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Meredith,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Rodger,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Genoveva,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Jimmy,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Rodney,0,0,0,0.0,No Zero Readings
+Cockatoo_industrial_Sarita,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Helene,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Griselda,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Cletus,6,4,3,1.5,1-3 Hours
+Cockatoo_education_Eunice,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Lana,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Katharine,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Tesha,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Mayra,2082,1,2082,2082.0,Over 168 Hours
+Cockatoo_lodging_Kyle,0,0,0,0.0,No Zero Readings
+Cockatoo_utility_Kimiko,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Emilio,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Delores,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Sheryl,0,0,0,0.0,No Zero Readings
+Cockatoo_science_Rex,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Kristin,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Melanie,1,1,1,1.0,1-3 Hours
+Cockatoo_education_Collin,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Laurence,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Lynne,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Fernanda,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Elbert,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Brendan,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Joel,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Georgia,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Jack,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Magdalena,1,1,1,1.0,1-3 Hours
+Cockatoo_lodging_Jimmie,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Alicia,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Jarrod,628,12,429,52.33,Over 168 Hours
+Cockatoo_lodging_Mandy,1,1,1,1.0,1-3 Hours
+Cockatoo_education_Shawn,0,0,0,0.0,No Zero Readings
+Cockatoo_industrial_Nathaniel,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Tessie,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Mimi,8088,1839,71,4.4,25-168 Hours
+Cockatoo_education_Brigitte,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Heath,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Jim,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Eric,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Claudine,0,0,0,0.0,No Zero Readings
+Cockatoo_utility_Sherri,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Joeann,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Erik,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Clifton,76,66,3,1.15,1-3 Hours
+Cockatoo_education_Victoria,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Charity,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Nelda,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Terrence,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Pansy,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Javier,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Britt,14199,349,1511,40.68,Over 168 Hours
+Cockatoo_lodging_Emory,3,3,1,1.0,1-3 Hours
+Cockatoo_office_Paige,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Lorraine,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Ed,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Olga,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Valencia,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Maynard,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Evelyn,2,2,1,1.0,1-3 Hours
+Cockatoo_office_Margaret,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Doreen,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Christi,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Gussie,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Jon,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Valerie,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Alton,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Deloris,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Laila,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Johnathan,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Judi,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Evangeline,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Albert,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Rita,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Tabitha,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Linwood,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Latrice,14025,215,5030,65.23,Over 168 Hours
+Cockatoo_education_Arlen,1,1,1,1.0,1-3 Hours
+Cockatoo_lodging_Carmen,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Ana,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Gail,2,1,2,2.0,1-3 Hours
+Cockatoo_lodging_Elvia,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Flora,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Jodie,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Orlando,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Giovanni,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Roxanna,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Raphael,0,0,0,0.0,No Zero Readings
+Cockatoo_religion_Diedre,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Ralph,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Christy,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Kerri,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Doyle,0,0,0,0.0,No Zero Readings
+Cockatoo_assembly_Pierre,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Julio,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Homer,0,0,0,0.0,No Zero Readings
+Cockatoo_office_Ada,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Julia,0,0,0,0.0,No Zero Readings
+Cockatoo_lodging_Josephine,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Janet,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Minh,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Oliver,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Marva,0,0,0,0.0,No Zero Readings
+Cockatoo_education_June,5,3,2,1.67,1-3 Hours
+Cockatoo_education_Lionel,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Leah,1,1,1,1.0,1-3 Hours
+Cockatoo_education_Amira,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Harland,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Caleb,0,0,0,0.0,No Zero Readings
+Cockatoo_education_Tyler,0,0,0,0.0,No Zero Readings
+Cockatoo_public_Shad,0,0,0,0.0,No Zero Readings
+Mouse_health_Buddy,11417,64,8163,178.39,Over 168 Hours
+Mouse_health_Modesto,1659,4,1656,414.75,Over 168 Hours
+Mouse_lodging_Vicente,1656,1,1656,1656.0,Over 168 Hours
+Mouse_health_Justin,1673,8,1656,209.12,Over 168 Hours
+Mouse_health_Ileana,1656,1,1656,1656.0,Over 168 Hours
+Mouse_health_Estela,1658,3,1656,552.67,Over 168 Hours
+Mouse_science_Micheal,10292,1086,8140,9.48,Over 168 Hours

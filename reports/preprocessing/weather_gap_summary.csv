@@ -1,0 +1,13 @@
+feature,gap_category,gap_count,total_missing_hours,affected_sites
+airTemperature,Short Gap,672,866,19
+airTemperature,Medium Gap,95,708,13
+airTemperature,Long Gap,6,320,2
+airTemperature,Extended Gap,2,404,2
+dewTemperature,Short Gap,772,974,19
+dewTemperature,Medium Gap,98,761,13
+dewTemperature,Long Gap,7,359,3
+dewTemperature,Extended Gap,2,404,2
+windSpeed,Short Gap,1116,1321,17
+windSpeed,Medium Gap,94,699,12
+windSpeed,Long Gap,6,320,2
+windSpeed,Extended Gap,2,404,2

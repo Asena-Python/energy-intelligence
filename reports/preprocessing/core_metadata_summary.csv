@@ -1,0 +1,10 @@
+feature,missing_count,missing_ratio_pct,unique_values
+building_id,0,0.0,1578
+site_id,0,0.0,19
+primaryspaceusage,19,1.2,16
+sub_primaryspaceusage,19,1.2,104
+sqm,0,0.0,1518
+sqft,0,0.0,1518
+lat,234,14.83,15
+lng,234,14.83,15
+timezone,0,0.0,6

@@ -1,0 +1,9 @@
+Metric,Value
+Total Readings,27684432.0
+Missing Before Imputation,1312095.0
+Missing After Imputation,1297624.0
+Imputed Readings,14471.0
+Missing Ratio Before (%),4.7395
+Missing Ratio After (%),4.6872
+Completeness Before (%),95.2605
+Completeness After (%),95.3128

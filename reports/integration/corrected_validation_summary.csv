@@ -1,0 +1,3 @@
+site_id,rows,columns,dewpoint_violations,inconsistency_flags,all_values_preserved,schema_valid
+Crow,87720,23,0,0,True,True
+Moose,228072,23,0,0,True,True
