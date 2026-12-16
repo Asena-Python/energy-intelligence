@@ -1,0 +1,3 @@
+model_format,test_records,max_absolute_difference,inference_seconds,records_per_second
+Joblib,10000,0.0,0.44775928200033377,22333.428701523928
+Native LightGBM,10000,0.0,0.2975471939998897,33608.113945123296

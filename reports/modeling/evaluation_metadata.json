@@ -1,0 +1,43 @@
+{
+    "project": "Energy Intelligence",
+    "selected_model": "LightGBM_Optimized",
+    "target": "electricity_kwh",
+    "forecast_horizon_hours": 1,
+    "selection_criterion": "Validation MAE",
+    "reference_model": "Seasonal_Naive_24h",
+    "training_records": 2000000,
+    "validation_records": 500000,
+    "input_features": 47,
+    "test_evaluation_records": 3327021,
+    "building_categories": 17,
+    "test_metrics": {
+        "MAE": 6.214542576952553,
+        "RMSE": 61.648102563291445,
+        "MASE": 568.0133642319472,
+        "median_building_MASE": 0.38941479679574353,
+        "buildings_below_1_pct": 97.9672131147541
+    },
+    "baseline_improvement": {
+        "MAE_pct": 54.21961363557466,
+        "RMSE_pct": 27.362318101160156
+    },
+    "evaluation_policy": {
+        "chronological_split": true,
+        "common_test_observations": true,
+        "test_based_tuning": false,
+        "mase_seasonal_period": 168,
+        "mase_scales_from_training_only": true,
+        "conventional_mase_retained": true,
+        "median_mase_supplementary": true
+    },
+    "known_limitations": [
+        "Conventional MASE is sensitive to near-zero scales.",
+        "Extreme consumption changes remain difficult to predict.",
+        "Hourly underprediction bias requires monitoring.",
+        "Near-zero consumption can produce large relative errors.",
+        "Forecasting errors do not directly prove energy waste.",
+        "Forecasting improvements do not represent energy savings.",
+        "Model trained on sampled training observations.",
+        "Model evaluated for one-hour-ahead forecasting."
+    ]
+}

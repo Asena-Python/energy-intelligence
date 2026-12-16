@@ -1,0 +1,11 @@
+timestamp,building_id,site_id,primaryspaceusage,electricity_kwh,prediction_optimized,residual,absolute_error,hour
+2017-11-27 12:00:00,Bull_education_Dottie,Bull,Education,55684.0,2.9032164835039893,55681.0967835165,55681.0967835165,12
+2017-11-27 12:00:00,Bull_education_Delia,Bull,Education,55077.0,4.172210091991151,55072.827789908006,55072.827789908006,12
+2017-12-08 01:00:00,Bull_education_Dottie,Bull,Education,19643.0,0.0,19643.0,19643.0,1
+2017-12-08 01:00:00,Bull_education_Delia,Bull,Education,19401.0,0.0,19401.0,19401.0,1
+2017-11-25 01:00:00,Bull_education_Dottie,Bull,Education,18307.0,0.0,18307.0,18307.0,1
+2017-11-26 01:00:00,Bull_education_Dottie,Bull,Education,18307.0,14.184656562561893,18292.81534343744,18292.81534343744,1
+2017-11-27 01:00:00,Bull_education_Dottie,Bull,Education,18307.0,15.822132015006554,18291.177867984992,18291.177867984992,1
+2017-11-25 01:00:00,Bull_education_Delia,Bull,Education,17969.0,0.0,17969.0,17969.0,1
+2017-11-26 01:00:00,Bull_education_Delia,Bull,Education,17969.0,0.0,17969.0,17969.0,1
+2017-11-27 01:00:00,Bull_education_Delia,Bull,Education,17969.0,0.0,17969.0,17969.0,1

@@ -1,0 +1,18 @@
+{
+    "selected_baseline": "Seasonal_Naive_24h",
+    "selection_metric": "MAE",
+    "forecast_horizon_hours": 1,
+    "seasonal_periods": [
+        24,
+        168
+    ],
+    "mase_seasonal_period": 168,
+    "validation_start": "2017-07-01 00:00:00",
+    "validation_end_exclusive": "2017-10-01 00:00:00",
+    "valid_validation_targets": 3345397,
+    "common_evaluation_records": 3307106,
+    "common_coverage_pct": 98.85541237706616,
+    "selected_baseline_mae": 15.705988572140848,
+    "daily_vs_weekly_mae_improvement_pct": 12.920565693364475,
+    "test_evaluation_completed": false
+}

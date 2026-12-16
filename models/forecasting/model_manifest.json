@@ -1,0 +1,42 @@
+{
+    "project": "Energy Intelligence",
+    "model_name": "LightGBM_Optimized",
+    "model_version": "1.0.0",
+    "created_at_utc": "2026-12-16T21:09:30.913290+00:00",
+    "model_framework": "LightGBM",
+    "model_type": "LGBMRegressor",
+    "python_version": "3.12.9",
+    "operating_system": "Linux",
+    "architecture": "x86_64",
+    "forecast_horizon_hours": 1,
+    "target_column": "electricity_kwh",
+    "input_features": 47,
+    "training_iterations": 2500,
+    "dependencies": {
+        "lightgbm": "4.7.0",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "scipy": "1.13.1",
+        "scikit-learn": "1.6.1",
+        "joblib": "1.4.2",
+        "pyarrow": "19.0.1"
+    },
+    "artifacts": {
+        "lightgbm_forecasting_v1.joblib": {
+            "size_bytes": 9563894,
+            "sha256": "3b55261051e06a8e25a0d05b44ba6138b5a82a68b8dc4cd850e030b8cf5ed944"
+        },
+        "lightgbm_forecasting_v1.txt": {
+            "size_bytes": 25660295,
+            "sha256": "f93870898414983eaecb4cd9e1747dcbcacbffc1c24383db2cf1e4b8913b7837"
+        },
+        "model_feature_config.json": {
+            "size_bytes": 4407,
+            "sha256": "f7ae3e1ad713614d5f2abdd9f5e2d6913741c9bdb85c339a4fce3c2db45b21e2"
+        },
+        "preprocessing_config.json": {
+            "size_bytes": 64987,
+            "sha256": "2c76a641ead0aadad43c9a19007aba87a46e23b6575e7a6ca9fd4829ac55e03d"
+        }
+    }
+}

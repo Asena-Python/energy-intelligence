@@ -1,0 +1,2 @@
+selected_model,model_family,selection_criterion,forecast_horizon_hours,target,test_records,test_MAE,test_RMSE,test_MASE,median_building_MASE,buildings_below_1_pct,reference_model,MAE_improvement_pct,RMSE_improvement_pct,selection_status
+LightGBM_Optimized,LightGBM Regressor,Validation MAE,1,electricity_kwh,3327021,6.214542576952553,61.648102563291445,568.0133642319472,0.38941479679574353,97.9672131147541,Seasonal_Naive_24h,54.21961363557466,27.362318101160156,SELECTED

@@ -1,5 +1,17 @@
 data/
-models/
+
+# Ignore model artifacts except final forecasting model
+models/*
+!models/forecasting/
+models/forecasting/*
+!models/forecasting/lightgbm_forecasting_v1.joblib
+!models/forecasting/lightgbm_forecasting_v1.txt
+!models/forecasting/model_feature_config.json
+!models/forecasting/model_manifest.json
+!models/forecasting/preprocessing_config.json
+!models/forecasting/requirements_inference.txt
+
+# Environment and cache files
 .env
 .ipynb_checkpoints/
 __pycache__/
