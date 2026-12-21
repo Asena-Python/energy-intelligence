@@ -1,0 +1,25 @@
+validation_check,passed,status
+Seven normalization indicators available,True,PASSED
+Reference populations reproduced,True,PASSED
+Original upper bounds reproduced,True,PASSED
+Scored building population preserved,True,PASSED
+Four normalization scenarios evaluated,True,PASSED
+Four classification scenarios evaluated,True,PASSED
+Complete normalization parameters,True,PASSED
+Valid alternative normalization bounds,True,PASSED
+Baseline normalization scores reproduced,True,PASSED
+Baseline normalization priorities reproduced,True,PASSED
+Baseline classification reproduced,True,PASSED
+All normalization scores finite,True,PASSED
+All normalization scores within 0-100,True,PASSED
+Complete normalization scenario records,True,PASSED
+Complete classification scenario records,True,PASSED
+Unique normalization building scenarios,True,PASSED
+Unique classification building scenarios,True,PASSED
+Classification scenarios preserve scores,True,PASSED
+Classification scenarios preserve rankings,True,PASSED
+Valid normalization stability percentages,True,PASSED
+Valid classification stability percentages,True,PASSED
+Classification population totals consistent,True,PASSED
+Original risk scores unchanged,True,PASSED
+Original priorities unchanged,True,PASSED

@@ -1,0 +1,5 @@
+scenario,assessment_status,composite_risk_score,inspection_priority
+Complete Assessment,Complete Assessment,65.9926894275448,Critical
+Single Missing Indicator,Partial Assessment,70.77762147083612,Critical
+Insufficient Indicators,Insufficient Data,,Insufficient Data
+Not Evaluated,Not Evaluated,,Not Evaluated

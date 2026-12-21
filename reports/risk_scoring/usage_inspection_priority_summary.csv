@@ -1,0 +1,18 @@
+primaryspaceusage,Critical,High,Moderate,Low,Insufficient Data,Not Evaluated,inventory_buildings,priority_inspection_buildings
+Education,29,96,160,217,81,21,604,125
+Office,12,31,79,134,36,4,296,43
+Entertainment/public assembly,11,40,43,62,41,6,203,51
+Public services,6,7,36,77,31,9,166,13
+Lodging/residential,1,7,42,66,32,1,149,8
+Parking,1,4,3,14,1,0,23,5
+Healthcare,1,2,3,20,0,1,27,3
+Other,1,2,3,11,8,1,26,3
+Manufacturing/industrial,1,1,1,6,2,0,11,2
+Services,1,0,6,2,0,0,9,1
+Retail,0,1,2,8,0,0,11,1
+Technology/science,0,1,0,4,2,0,7,1
+Food sales and service,0,0,1,5,0,0,6,0
+Religious worship,0,0,1,1,1,0,3,0
+Unknown,0,0,0,0,19,0,19,0
+Utility,0,0,0,2,2,0,4,0
+Warehouse/storage,0,0,3,9,2,0,14,0

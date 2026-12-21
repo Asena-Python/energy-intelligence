@@ -1,0 +1,8 @@
+primary_risk_driver,buildings,building_pct
+Persistent Anomaly Events,486,38.057948316366485
+Excessive Base Load,440,34.455755677368835
+Elevated Energy Intensity,147,11.511354737666405
+Abnormal Demand Peaks,108,8.45732184808144
+High Relative Energy Deviation,37,2.8974158183241974
+Frequent Critical Anomalies,33,2.5841816758026623
+Frequent Consumption Anomalies,26,2.0360219263899766

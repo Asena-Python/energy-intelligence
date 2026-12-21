@@ -1,0 +1,27 @@
+validation_check,passed,status
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Valid classification thresholds,True,PASSED
+All buildings classified,True,PASSED
+Valid priority categories,True,PASSED
+Scored building count preserved,True,PASSED
+Original composite scores preserved,True,PASSED
+Critical score range valid,True,PASSED
+High score range valid,True,PASSED
+Moderate score range valid,True,PASSED
+Low score range valid,True,PASSED
+Classification boundaries verified,True,PASSED
+Not evaluated status preserved,True,PASSED
+Insufficient data status preserved,True,PASSED
+Unscored buildings have no priority rank,True,PASSED
+Unscored buildings not classified as low,True,PASSED
+Priority summary covers all buildings,True,PASSED
+Complete site coverage,True,PASSED
+Site inventory totals consistent,True,PASSED
+Usage inventory totals consistent,True,PASSED
+Inspection queue contains only high priorities,True,PASSED
+Inspection queue count consistent,True,PASSED
+Data review queue count consistent,True,PASSED
+Inspection and data review queues separate,True,PASSED
+General inspection actions available,True,PASSED
+Inspection queue positions unique,True,PASSED

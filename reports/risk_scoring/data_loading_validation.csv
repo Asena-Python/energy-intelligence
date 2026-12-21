@@ -1,0 +1,27 @@
+validation_check,passed,status
+All datasets loaded,True,PASSED
+Complete building inventory,True,PASSED
+Complete evaluated building coverage,True,PASSED
+Unique inventory building identifiers,True,PASSED
+Unique evaluated building identifiers,True,PASSED
+Unique EDA building identifiers,True,PASSED
+EDA inventory coverage matches,True,PASSED
+Evaluated buildings belong to inventory,True,PASSED
+Correct non-evaluated building count,True,PASSED
+Risk scoring eligibility consistency,True,PASSED
+Complete site coverage,True,PASSED
+Site metadata consistency,True,PASSED
+Building usage metadata consistency,True,PASSED
+Unique threshold identifiers,True,PASSED
+Evaluated building threshold coverage,True,PASSED
+EDA action plan building coverage,True,PASSED
+Anomaly event building coverage,True,PASSED
+Unique anomaly event identifiers,True,PASSED
+Test observation count consistency,True,PASSED
+Hourly anomaly count consistency,True,PASSED
+Anomaly event count consistency,True,PASSED
+Anomaly event hour preservation,True,PASSED
+Persistent event count consistency,True,PASSED
+Absolute deviation consistency,True,PASSED
+Previous stage validation passed,True,PASSED
+Non-evaluated buildings remain unscored,True,PASSED

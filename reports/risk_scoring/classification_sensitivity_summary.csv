@@ -1,0 +1,5 @@
+scenario,spearman_correlation,mean_absolute_score_change,maximum_absolute_score_change,mean_absolute_rank_change,priority_unchanged_pct,priority_changed_buildings,critical_buildings,high_buildings,moderate_buildings,low_buildings,priority_inspection_buildings,added_to_inspection_queue,removed_from_inspection_queue,inspection_queue_overlap_pct,top_20_overlap_pct,top_50_overlap_pct,top_100_overlap_pct
+Baseline,1.0,0.0,0.0,0.0,100.0,0,64,192,383,638,256,0,0,100.0,100.0,100.0,100.0
+Conservative,1.0,0.0,0.0,0.0,83.00704776820673,217,39,153,319,766,192,0,64,75.0,100.0,100.0,100.0
+Expanded_Inspection,1.0,0.0,0.0,0.0,75.09788566953797,318,128,255,383,511,383,127,0,100.0,100.0,100.0,100.0
+Critical_Focus,1.0,0.0,0.0,0.0,96.00626468285043,51,13,243,383,638,256,0,0,100.0,100.0,100.0,100.0

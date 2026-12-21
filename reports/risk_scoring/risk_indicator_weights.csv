@@ -1,0 +1,8 @@
+indicator,indicator_name,risk_group,source,indicator_weight,group_weight,within_group_weight,weight_pct,normalized_column,weighting_rationale
+eda_eui_ratio,Energy Efficiency Risk,Structural Energy Performance,EDA,0.15,0.4,0.37499999999999994,15.0,eda_eui_ratio_normalized,Long-term relative energy efficiency.
+eda_base_load_excess_pp,Base Load Risk,Structural Energy Performance,EDA,0.15,0.4,0.37499999999999994,15.0,eda_base_load_excess_pp_normalized,Potential persistent unnecessary consumption.
+eda_peak_to_p99_ratio,Peak Demand Risk,Structural Energy Performance,EDA,0.1,0.4,0.25,10.0,eda_peak_to_p99_ratio_normalized,Exposure to unusual demand peaks.
+anomaly_rate_pct,Anomaly Frequency Risk,Operational Anomaly Risk,Anomaly Detection,0.15,0.6,0.25,15.0,anomaly_rate_pct_normalized,Frequency of anomalous operating conditions.
+critical_rate_pct,Anomaly Severity Risk,Operational Anomaly Risk,Anomaly Detection,0.2,0.6,0.33333333333333337,20.0,critical_rate_pct_normalized,Priority assigned to critical deviations.
+max_event_duration_hours,Event Persistence Risk,Operational Anomaly Risk,Anomaly Detection,0.15,0.6,0.25,15.0,max_event_duration_hours_normalized,Persistence of abnormal operating conditions.
+absolute_deviation_to_consumption_pct,Energy Deviation Risk,Operational Anomaly Risk,Anomaly Detection,0.1,0.6,0.16666666666666669,10.0,absolute_deviation_to_consumption_pct_normalized,Relative energy deviation with controlled weight due to correlation with anomaly frequency.

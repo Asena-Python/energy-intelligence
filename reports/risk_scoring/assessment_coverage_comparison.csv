@@ -1,0 +1,5 @@
+risk_assessment_status,buildings,scored_buildings,mean_risk_score,median_risk_score,maximum_risk_score,mean_indicator_coverage_pct
+Complete Assessment,1173,1173,8.6783471218464,5.744613633550374,65.9926894275448,100.0
+Insufficient Data,258,0,,,,70.87486157253599
+Not Evaluated,43,0,,,,0.0
+Partial Assessment,104,104,6.03453535642791,2.8790627146871177,58.489757438095246,85.43956043956042

@@ -1,0 +1,21 @@
+validation_check,passed,status
+Risk scoring module created,True,PASSED
+Module source is not empty,True,PASSED
+Module imported successfully,True,PASSED
+Module version correct,True,PASSED
+All required functions available,True,PASSED
+Methodology configuration loaded,True,PASSED
+Seven risk indicators preserved,True,PASSED
+Complete building inventory loaded,True,PASSED
+Scored building inventory loaded,True,PASSED
+Inspection action plan loaded,True,PASSED
+Data quality action plan loaded,True,PASSED
+All site summaries loaded,True,PASSED
+All four assessment statuses tested,True,PASSED
+Sample population preserved,True,PASSED
+Sample risk scores reproduced,True,PASSED
+Sample assessment statuses reproduced,True,PASSED
+Sample priorities reproduced,True,PASSED
+Sample engineering recommendations reproduced,True,PASSED
+Unscored buildings remain unscored,True,PASSED
+Validated notebook functions reused,True,PASSED

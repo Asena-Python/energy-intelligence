@@ -1,0 +1,4 @@
+threshold,quantile,score
+moderate_threshold,0.5,5.5267794916875195
+high_threshold,0.8,13.00457665828406
+critical_threshold,0.95,25.021826604452613

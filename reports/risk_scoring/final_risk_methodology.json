@@ -1,0 +1,467 @@
+{
+    "project_name": "Energy Intelligence",
+    "module_version": "1.0.0",
+    "pipeline_stage": "Risk Scoring",
+    "assessment_type": "Relative Engineering Inspection Prioritization",
+    "confirmed_failure_labels_available": false,
+    "validated_failure_probability": false,
+    "retrospective_assessment": true,
+    "configurations": {
+        "indicator_selection": {
+            "candidate_indicator_count": 18,
+            "selected_indicator_count": 7,
+            "selected_indicators": [
+                {
+                    "indicator": "eda_eui_ratio",
+                    "indicator_name": "Energy Efficiency Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "source": "EDA",
+                    "unit": "ratio",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 1.0,
+                    "selection_reason": "Measures energy intensity relative to the building usage category benchmark."
+                },
+                {
+                    "indicator": "eda_base_load_excess_pp",
+                    "indicator_name": "Base Load Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "source": "EDA",
+                    "unit": "percentage_points",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 0.0,
+                    "selection_reason": "Identifies elevated base load relative to comparable building benchmarks."
+                },
+                {
+                    "indicator": "eda_peak_to_p99_ratio",
+                    "indicator_name": "Peak Demand Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "source": "EDA",
+                    "unit": "ratio",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 1.0,
+                    "selection_reason": "Identifies extreme demand peaks relative to the building's robust peak demand."
+                },
+                {
+                    "indicator": "anomaly_rate_pct",
+                    "indicator_name": "Anomaly Frequency Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "source": "Anomaly Detection",
+                    "unit": "percent",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 0.0,
+                    "selection_reason": "Measures the frequency of high and critical hourly anomaly candidates."
+                },
+                {
+                    "indicator": "critical_rate_pct",
+                    "indicator_name": "Anomaly Severity Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "source": "Anomaly Detection",
+                    "unit": "percent",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 0.0,
+                    "selection_reason": "Measures the frequency of critical anomaly candidates across test observations."
+                },
+                {
+                    "indicator": "max_event_duration_hours",
+                    "indicator_name": "Event Persistence Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "source": "Anomaly Detection",
+                    "unit": "hours",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 0.0,
+                    "selection_reason": "Captures the longest consecutive anomaly event observed for each building."
+                },
+                {
+                    "indicator": "absolute_deviation_to_consumption_pct",
+                    "indicator_name": "Energy Deviation Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "source": "Anomaly Detection",
+                    "unit": "percent",
+                    "risk_direction": "higher_is_worse",
+                    "reference_value": 0.0,
+                    "selection_reason": "Measures absolute anomalous energy deviation relative to observed consumption."
+                }
+            ],
+            "excluded_indicators": {
+                "eda_eui_score": "Categorical transformation of EUI information.",
+                "eda_base_load_score": "Categorical transformation of base load information.",
+                "eda_peak_demand_score": "Existing categorical peak demand assessment.",
+                "eda_inspection_priority_score": "Composite EDA score would duplicate structural indicators.",
+                "events_per_1000_observations": "Strong correlation with hourly anomaly rate.",
+                "critical_events_per_1000_observations": "Strong correlation with critical anomaly rate.",
+                "critical_share_of_anomalies_pct": "Overlaps with selected critical anomaly indicator.",
+                "persistent_events": "Retained for diagnostics; maximum duration selected.",
+                "persistent_event_share_pct": "Redundant with persistent event count.",
+                "excess_consumption_ratio_pct": "Component of absolute energy deviation.",
+                "consumption_shortfall_ratio_pct": "Component of absolute energy deviation."
+            },
+            "correlation_review_threshold": 0.8,
+            "missing_value_policy": "Preserve unavailable indicators",
+            "risk_scoring_scope": "Retrospective building inspection prioritization",
+            "confirmed_failure_probability": false,
+            "normalization_defined": false,
+            "weights_defined": false
+        },
+        "normalization": {
+            "method": "Reference-Based Robust Normalization",
+            "upper_quantile": 0.99,
+            "score_range": [
+                0.0,
+                100.0
+            ],
+            "indicator_count": 7,
+            "parameters": [
+                {
+                    "indicator": "eda_eui_ratio",
+                    "indicator_name": "Energy Efficiency Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "normalized_column": "eda_eui_ratio_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 1.0,
+                    "upper_bound": 9.276464202760492,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1276,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "eda_base_load_excess_pp",
+                    "indicator_name": "Base Load Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "normalized_column": "eda_base_load_excess_pp_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 0.0,
+                    "upper_bound": 39.52818649803008,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1200,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "eda_peak_to_p99_ratio",
+                    "indicator_name": "Peak Demand Risk",
+                    "risk_group": "Structural Energy Performance",
+                    "normalized_column": "eda_peak_to_p99_ratio_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 1.0,
+                    "upper_bound": 14.752352963377874,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1528,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "anomaly_rate_pct",
+                    "indicator_name": "Anomaly Frequency Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "normalized_column": "anomaly_rate_pct_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 0.0,
+                    "upper_bound": 38.32246376811604,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1535,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "critical_rate_pct",
+                    "indicator_name": "Anomaly Severity Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "normalized_column": "critical_rate_pct_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 0.0,
+                    "upper_bound": 35.98913043478262,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1535,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "max_event_duration_hours",
+                    "indicator_name": "Event Persistence Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "normalized_column": "max_event_duration_hours_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 0.0,
+                    "upper_bound": 21.0,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1535,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                },
+                {
+                    "indicator": "absolute_deviation_to_consumption_pct",
+                    "indicator_name": "Energy Deviation Risk",
+                    "risk_group": "Operational Anomaly Risk",
+                    "normalized_column": "absolute_deviation_to_consumption_pct_normalized",
+                    "normalization_method": "Reference-Based Robust Normalization",
+                    "lower_bound": 0.0,
+                    "upper_bound": 24.25873160906133,
+                    "upper_quantile": 0.99,
+                    "fit_buildings": 1504,
+                    "score_min": 0.0,
+                    "score_max": 100.0,
+                    "missing_value_policy": "Preserve missing values",
+                    "non_eligible_policy": "Do not assign normalized risk scores"
+                }
+            ],
+            "fit_population": "Eligible evaluated buildings",
+            "fit_population_count": 1535,
+            "missing_value_policy": "Preserve missing values",
+            "non_eligible_policy": "Do not assign risk scores",
+            "preserve_raw_indicators": true,
+            "clip_scores": true,
+            "validated_safety_thresholds": false,
+            "risk_weights_defined": false
+        },
+        "scoring": {
+            "method": "Hierarchical Weighted Composite Risk Score",
+            "score_range": [
+                0,
+                100
+            ],
+            "group_weights": {
+                "Structural Energy Performance": 0.4,
+                "Operational Anomaly Risk": 0.6
+            },
+            "indicator_weights": {
+                "eda_eui_ratio": 0.15,
+                "eda_base_load_excess_pp": 0.15,
+                "eda_peak_to_p99_ratio": 0.1,
+                "anomaly_rate_pct": 0.15,
+                "critical_rate_pct": 0.2,
+                "max_event_duration_hours": 0.15,
+                "absolute_deviation_to_consumption_pct": 0.1
+            },
+            "weighting_rationale": {
+                "eda_eui_ratio": "Long-term relative energy efficiency.",
+                "eda_base_load_excess_pp": "Potential persistent unnecessary consumption.",
+                "eda_peak_to_p99_ratio": "Exposure to unusual demand peaks.",
+                "anomaly_rate_pct": "Frequency of anomalous operating conditions.",
+                "critical_rate_pct": "Priority assigned to critical deviations.",
+                "max_event_duration_hours": "Persistence of abnormal operating conditions.",
+                "absolute_deviation_to_consumption_pct": "Relative energy deviation with controlled weight due to correlation with anomaly frequency."
+            },
+            "minimum_structural_indicators": 2,
+            "minimum_operational_indicators": 3,
+            "missing_indicator_policy": "Redistribute available weights within each group",
+            "group_weight_policy": "Preserve fixed structural and operational weights",
+            "insufficient_data_policy": "Do not calculate composite risk score",
+            "non_evaluated_policy": "Do not calculate composite risk score",
+            "calibration_confidence_policy": "Report separately from risk magnitude",
+            "assessment_statuses": [
+                "Complete Assessment",
+                "Partial Assessment",
+                "Insufficient Data",
+                "Not Evaluated"
+            ],
+            "weighting_basis": "Engineering-informed heuristic",
+            "confirmed_failure_labels_available": false,
+            "weights_empirically_optimized": false,
+            "sensitivity_analysis_required": true,
+            "composite_scores_calculated": true,
+            "scored_buildings": 1277,
+            "unscored_buildings": 301
+        },
+        "classification": {
+            "method": "Empirical Quantile-Based Priority Classification",
+            "quantiles": {
+                "moderate_threshold": 0.5,
+                "high_threshold": 0.8,
+                "critical_threshold": 0.95
+            },
+            "thresholds": {
+                "moderate_threshold": 5.5267794916875195,
+                "high_threshold": 13.00457665828406,
+                "critical_threshold": 25.021826604452613
+            },
+            "priority_levels": [
+                "Critical",
+                "High",
+                "Moderate",
+                "Low",
+                "Insufficient Data",
+                "Not Evaluated"
+            ],
+            "priority_order": {
+                "Critical": 1,
+                "High": 2,
+                "Moderate": 3,
+                "Low": 4
+            },
+            "priority_actions": {
+                "Critical": "Prioritize technical inspection and verify major risk indicators.",
+                "High": "Schedule targeted engineering inspection.",
+                "Moderate": "Review during planned maintenance and energy performance assessment.",
+                "Low": "Continue routine monitoring.",
+                "Insufficient Data": "Complete missing risk indicators before assigning inspection priority.",
+                "Not Evaluated": "Review meter availability, data coverage, and anomaly evaluation eligibility."
+            },
+            "fit_population_count": 1277,
+            "threshold_boundary_policy": "Inclusive lower bound for each priority class",
+            "threshold_reuse_policy": "Reuse fitted thresholds until explicit recalibration",
+            "priority_inspection_classes": [
+                "Critical",
+                "High"
+            ],
+            "unscored_classes": [
+                "Insufficient Data",
+                "Not Evaluated"
+            ],
+            "validated_safety_thresholds": false,
+            "confirmed_equipment_failure": false,
+            "relative_inspection_priority": true
+        },
+        "recommendations": {
+            "method": "Contribution-Based Rule-Based Recommendations",
+            "top_risk_driver_count": 3,
+            "driver_selection": "Highest positive weighted risk contributions",
+            "engineering_rules": {
+                "eda_eui_ratio": {
+                    "driver": "Elevated Energy Intensity",
+                    "recommendation": "Review energy use intensity against comparable buildings. Inspect HVAC efficiency, operating schedules and major electrical equipment."
+                },
+                "eda_base_load_excess_pp": {
+                    "driver": "Excessive Base Load",
+                    "recommendation": "Investigate overnight and unoccupied-hour loads. Check standby equipment, HVAC schedules, lighting controls and continuously operating systems."
+                },
+                "eda_peak_to_p99_ratio": {
+                    "driver": "Abnormal Demand Peaks",
+                    "recommendation": "Review peak demand timestamps, simultaneous equipment operation, motor starting loads and demand management opportunities."
+                },
+                "anomaly_rate_pct": {
+                    "driver": "Frequent Consumption Anomalies",
+                    "recommendation": "Investigate recurring consumption deviations. Compare operating schedules, occupancy patterns and building automation records."
+                },
+                "critical_rate_pct": {
+                    "driver": "Frequent Critical Anomalies",
+                    "recommendation": "Prioritize verification of critical consumption deviations. Review meter accuracy, equipment operation and building automation logs."
+                },
+                "max_event_duration_hours": {
+                    "driver": "Persistent Anomaly Events",
+                    "recommendation": "Investigate prolonged abnormal operating periods. Review control overrides, equipment schedules and persistent changes in operating conditions."
+                },
+                "absolute_deviation_to_consumption_pct": {
+                    "driver": "High Relative Energy Deviation",
+                    "recommendation": "Investigate the magnitude and direction of consumption deviations. Verify meter readings, operating conditions and forecasting assumptions."
+                }
+            },
+            "priority_actions": {
+                "Critical": "Prioritize technical inspection and verify major risk indicators.",
+                "High": "Schedule targeted engineering inspection.",
+                "Moderate": "Review during planned maintenance and energy performance assessment.",
+                "Low": "Continue routine monitoring.",
+                "Insufficient Data": "Complete missing risk indicators before assigning inspection priority.",
+                "Not Evaluated": "Review meter availability, data coverage, and anomaly evaluation eligibility."
+            },
+            "missing_data_policy": "Separate data quality review recommendations",
+            "confirmed_fault_diagnosis": false,
+            "recommendations_require_engineering_verification": true
+        }
+    },
+    "sensitivity_analysis": {
+        "weight_scenarios": {
+            "Baseline": {
+                "structural": 0.4,
+                "operational": 0.6
+            },
+            "Balanced": {
+                "structural": 0.5,
+                "operational": 0.5
+            },
+            "Structural_Focus": {
+                "structural": 0.6,
+                "operational": 0.4
+            },
+            "Operational_Focus": {
+                "structural": 0.3,
+                "operational": 0.7
+            },
+            "Strong_Operational_Focus": {
+                "structural": 0.2,
+                "operational": 0.8
+            }
+        },
+        "normalization_scenarios": {
+            "Baseline_P99": 0.99,
+            "Alternative_P95": 0.95,
+            "Alternative_P97_5": 0.975,
+            "Alternative_P99_5": 0.995
+        },
+        "classification_scenarios": {
+            "Baseline": {
+                "moderate_threshold": 0.5,
+                "high_threshold": 0.8,
+                "critical_threshold": 0.95
+            },
+            "Conservative": {
+                "moderate_threshold": 0.6,
+                "high_threshold": 0.85,
+                "critical_threshold": 0.97
+            },
+            "Expanded_Inspection": {
+                "moderate_threshold": 0.4,
+                "high_threshold": 0.7,
+                "critical_threshold": 0.9
+            },
+            "Critical_Focus": {
+                "moderate_threshold": 0.5,
+                "high_threshold": 0.8,
+                "critical_threshold": 0.99
+            }
+        },
+        "missing_data_scenarios": {
+            "Baseline": [],
+            "Remove_eda_eui_ratio": [
+                "eda_eui_ratio"
+            ],
+            "Remove_eda_base_load_excess_pp": [
+                "eda_base_load_excess_pp"
+            ],
+            "Remove_eda_peak_to_p99_ratio": [
+                "eda_peak_to_p99_ratio"
+            ],
+            "Remove_anomaly_rate_pct": [
+                "anomaly_rate_pct"
+            ],
+            "Remove_critical_rate_pct": [
+                "critical_rate_pct"
+            ],
+            "Remove_max_event_duration_hours": [
+                "max_event_duration_hours"
+            ],
+            "Remove_absolute_deviation_to_consumption_pct": [
+                "absolute_deviation_to_consumption_pct"
+            ],
+            "Remove_Two_Structural": [
+                "eda_eui_ratio",
+                "eda_base_load_excess_pp"
+            ],
+            "Remove_Two_Operational": [
+                "anomaly_rate_pct",
+                "critical_rate_pct"
+            ]
+        }
+    },
+    "limitations": [
+        "Risk scores represent relative inspection priority, not calibrated equipment failure probabilities.",
+        "Risk weights are engineering assumptions rather than supervised optimization results.",
+        "Classification thresholds are empirical population quantiles rather than electrical safety limits.",
+        "Historical EDA indicators may include observations from the anomaly evaluation period.",
+        "Sensitivity analysis measures methodological stability rather than confirmed field accuracy.",
+        "Buildings with insufficient data remain unscored.",
+        "Engineering recommendations require technical verification before corrective action."
+    ]
+}

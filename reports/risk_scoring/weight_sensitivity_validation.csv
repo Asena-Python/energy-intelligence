@@ -1,0 +1,21 @@
+validation_check,passed,status
+Five weighting scenarios evaluated,True,PASSED
+Scored building population preserved,True,PASSED
+Unique building identifiers preserved,True,PASSED
+All scenario weights sum to one,True,PASSED
+All scenario weights nonnegative,True,PASSED
+Baseline scores reproduced,True,PASSED
+Baseline ranks reproduced,True,PASSED
+Baseline priorities reproduced,True,PASSED
+Baseline correlation equals one,True,PASSED
+Baseline top-N overlap equals 100%,True,PASSED
+Baseline priority stability equals 100%,True,PASSED
+All scenario scores within 0-100,True,PASSED
+All scenario scores finite,True,PASSED
+Valid Spearman correlations,True,PASSED
+Valid top-N overlap percentages,True,PASSED
+Valid priority stability percentages,True,PASSED
+Complete building-level scenario results,True,PASSED
+Unique building and scenario combinations,True,PASSED
+Valid scenario priority categories,True,PASSED
+Original baseline scores unchanged,True,PASSED

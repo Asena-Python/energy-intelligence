@@ -1,0 +1,49 @@
+{
+    "method": "Hierarchical Weighted Composite Risk Score",
+    "score_range": [
+        0,
+        100
+    ],
+    "group_weights": {
+        "Structural Energy Performance": 0.4,
+        "Operational Anomaly Risk": 0.6
+    },
+    "indicator_weights": {
+        "eda_eui_ratio": 0.15,
+        "eda_base_load_excess_pp": 0.15,
+        "eda_peak_to_p99_ratio": 0.1,
+        "anomaly_rate_pct": 0.15,
+        "critical_rate_pct": 0.2,
+        "max_event_duration_hours": 0.15,
+        "absolute_deviation_to_consumption_pct": 0.1
+    },
+    "weighting_rationale": {
+        "eda_eui_ratio": "Long-term relative energy efficiency.",
+        "eda_base_load_excess_pp": "Potential persistent unnecessary consumption.",
+        "eda_peak_to_p99_ratio": "Exposure to unusual demand peaks.",
+        "anomaly_rate_pct": "Frequency of anomalous operating conditions.",
+        "critical_rate_pct": "Priority assigned to critical deviations.",
+        "max_event_duration_hours": "Persistence of abnormal operating conditions.",
+        "absolute_deviation_to_consumption_pct": "Relative energy deviation with controlled weight due to correlation with anomaly frequency."
+    },
+    "minimum_structural_indicators": 2,
+    "minimum_operational_indicators": 3,
+    "missing_indicator_policy": "Redistribute available weights within each group",
+    "group_weight_policy": "Preserve fixed structural and operational weights",
+    "insufficient_data_policy": "Do not calculate composite risk score",
+    "non_evaluated_policy": "Do not calculate composite risk score",
+    "calibration_confidence_policy": "Report separately from risk magnitude",
+    "assessment_statuses": [
+        "Complete Assessment",
+        "Partial Assessment",
+        "Insufficient Data",
+        "Not Evaluated"
+    ],
+    "weighting_basis": "Engineering-informed heuristic",
+    "confirmed_failure_labels_available": false,
+    "weights_empirically_optimized": false,
+    "sensitivity_analysis_required": true,
+    "composite_scores_calculated": true,
+    "scored_buildings": 1277,
+    "unscored_buildings": 301
+}

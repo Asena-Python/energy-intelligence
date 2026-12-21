@@ -1,0 +1,21 @@
+validation_check,passed,status
+Seven indicators normalized,True,PASSED
+Seven parameter records created,True,PASSED
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Eligible building population preserved,True,PASSED
+Valid normalization bounds,True,PASSED
+All normalized scores within 0-100,True,PASSED
+No infinite normalized scores,True,PASSED
+Reference boundary behavior valid,True,PASSED
+Upper boundary behavior valid,True,PASSED
+Missing indicator values preserved,True,PASSED
+Monotonic risk transformations,True,PASSED
+Normalization formula verified,True,PASSED
+Original indicator values preserved,True,PASSED
+Non-evaluated buildings remain unscored,True,PASSED
+Eligible indicator availability preserved,True,PASSED
+Normalized group counts consistent,True,PASSED
+Valid normalized coverage percentages,True,PASSED
+Complete normalized indicator profiles,True,PASSED
+Valid normalized correlation matrix,True,PASSED

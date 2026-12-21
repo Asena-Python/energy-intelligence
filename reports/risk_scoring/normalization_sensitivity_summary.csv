@@ -1,0 +1,5 @@
+scenario,spearman_correlation,mean_absolute_score_change,maximum_absolute_score_change,mean_absolute_rank_change,priority_unchanged_pct,priority_changed_buildings,critical_buildings,high_buildings,moderate_buildings,low_buildings,priority_inspection_buildings,added_to_inspection_queue,removed_from_inspection_queue,inspection_queue_overlap_pct,top_20_overlap_pct,top_50_overlap_pct,top_100_overlap_pct,upper_quantile
+Baseline_P99,1.0,5.335395398783483e-16,1.4210854715202004e-14,0.0,100.0,0,64,192,383,638,256,0,0,100.0,100.0,100.0,100.0,0.99
+Alternative_P95,0.9284697851528044,10.896058880375763,47.97915406503232,103.12764291307752,26.468285043069695,939,358,353,362,204,711,455,0,100.0,25.0,80.0,70.0,0.95
+Alternative_P97_5,0.9760566699465504,4.764528321448468,31.294286779497984,58.9584964761159,55.67736883320282,566,159,335,395,388,494,238,0,100.0,80.0,86.0,86.0,0.975
+Alternative_P99_5,0.9888102015667722,1.7707511801541924,16.167461401291774,37.27329678935004,84.02505873140173,204,44,148,326,759,192,0,64,75.0,85.0,90.0,90.0,0.995

@@ -1,0 +1,8 @@
+indicator,expected_fit_buildings,reproduced_fit_buildings,expected_upper_bound,reproduced_upper_bound,population_match,upper_bound_match
+eda_eui_ratio,1276,1276,9.276464202760492,9.276464202760492,True,True
+eda_base_load_excess_pp,1200,1200,39.52818649803008,39.52818649803008,True,True
+eda_peak_to_p99_ratio,1528,1528,14.752352963377874,14.752352963377874,True,True
+anomaly_rate_pct,1535,1535,38.32246376811604,38.32246376811604,True,True
+critical_rate_pct,1535,1535,35.98913043478262,35.98913043478262,True,True
+max_event_duration_hours,1535,1535,21.0,21.0,True,True
+absolute_deviation_to_consumption_pct,1504,1504,24.25873160906133,24.25873160906133,True,True

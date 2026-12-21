@@ -1,0 +1,11 @@
+scenario,removed_indicators,removed_indicator_count,simulation_buildings,scored_buildings,unscored_buildings,scoring_retention_pct,spearman_correlation,top_20_overlap_pct,mean_absolute_score_change,maximum_absolute_score_change,mean_absolute_rank_change,priority_unchanged_pct,priority_changed_buildings
+Baseline,,0,1173,1173,0,100.0,1.0,100.0,0.0,0.0,0.0,100.0,0
+Remove_eda_eui_ratio,eda_eui_ratio,1,1173,1173,0,100.0,0.9442260190233889,100.0,1.7680948714248026,14.873491763688461,66.89514066496163,81.32992327365729,219
+Remove_eda_base_load_excess_pp,eda_base_load_excess_pp,1,1173,1173,0,100.0,0.8145034755506225,95.0,2.5643703321220848,14.98911044493559,148.4160272804774,70.41773231031543,347
+Remove_eda_peak_to_p99_ratio,eda_peak_to_p99_ratio,1,1173,1173,0,100.0,0.9850662061877362,95.0,1.4121228922814357,10.000000000000002,37.01619778346121,85.33674339300937,172
+Remove_anomaly_rate_pct,anomaly_rate_pct,1,1173,1173,0,100.0,0.9971049680661189,90.0,0.44442187330773464,7.618567315384137,17.075873827791987,96.24893435635123,44
+Remove_critical_rate_pct,critical_rate_pct,1,1173,1173,0,100.0,0.9949869871410182,90.0,1.253327639490213,12.775987087090833,25.171355498721226,87.89428815004263,142
+Remove_max_event_duration_hours,max_event_duration_hours,1,1173,1173,0,100.0,0.9711480323250723,90.0,1.3751073452980869,14.184390774401379,52.00682011935209,85.84825234441603,166
+Remove_absolute_deviation_to_consumption_pct,absolute_deviation_to_consumption_pct,1,1173,1173,0,100.0,0.9880171271080459,95.0,0.5295297192910065,9.780281093118735,19.894288150042627,95.48167092924126,53
+Remove_Two_Structural,"eda_eui_ratio, eda_base_load_excess_pp",2,1173,0,1173,0.0,,,,,,0.0,1173
+Remove_Two_Operational,"anomaly_rate_pct, critical_rate_pct",2,1173,0,1173,0.0,,,,,,0.0,1173

@@ -1,0 +1,19 @@
+validation_check,passed,status
+Complete building inventory,True,PASSED
+Unique building identifiers,True,PASSED
+Complete EDA integration,True,PASSED
+Complete evaluated building coverage,True,PASSED
+Non-evaluated building coverage,True,PASSED
+Complete site coverage,True,PASSED
+Hourly anomaly count preserved,True,PASSED
+Anomaly event count preserved,True,PASSED
+Persistent event count preserved,True,PASSED
+Absolute deviation preserved,True,PASSED
+Derived indicators contain no infinity,True,PASSED
+Derived indicators are non-negative,True,PASSED
+Critical anomaly share is valid,True,PASSED
+Persistent event share is valid,True,PASSED
+Non-evaluated derived indicators remain missing,True,PASSED
+Undefined consumption ratios remain missing,True,PASSED
+EDA recommendations preserved,True,PASSED
+All candidate indicators available,True,PASSED

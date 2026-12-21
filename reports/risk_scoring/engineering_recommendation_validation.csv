@@ -1,0 +1,23 @@
+validation_check,passed,status
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Scored building count preserved,True,PASSED
+All selected indicators have recommendation rules,True,PASSED
+All buildings have engineering recommendations,True,PASSED
+Primary driver available for positive contributions,True,PASSED
+Primary contribution is the maximum contribution,True,PASSED
+Primary contribution exceeds or equals secondary,True,PASSED
+Secondary contribution exceeds or equals tertiary,True,PASSED
+Risk driver contribution mapping valid,True,PASSED
+No duplicate drivers within buildings,True,PASSED
+Valid primary driver contribution shares,True,PASSED
+Valid top three contribution shares,True,PASSED
+Dominant risk groups available for scored buildings,True,PASSED
+Unscored buildings have no artificial risk drivers,True,PASSED
+Engineering action plan contains high priorities,True,PASSED
+Engineering action plan count consistent,True,PASSED
+Data quality action plan count consistent,True,PASSED
+Engineering and data review plans are separate,True,PASSED
+Assessment limitations documented,True,PASSED
+Original composite scores preserved,True,PASSED
+Original inspection priorities preserved,True,PASSED

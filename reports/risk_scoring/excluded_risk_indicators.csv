@@ -1,0 +1,12 @@
+indicator,exclusion_reason,retained_for_diagnostics
+eda_eui_score,Categorical transformation of EUI information.,True
+eda_base_load_score,Categorical transformation of base load information.,True
+eda_peak_demand_score,Existing categorical peak demand assessment.,True
+eda_inspection_priority_score,Composite EDA score would duplicate structural indicators.,True
+events_per_1000_observations,Strong correlation with hourly anomaly rate.,True
+critical_events_per_1000_observations,Strong correlation with critical anomaly rate.,True
+critical_share_of_anomalies_pct,Overlaps with selected critical anomaly indicator.,True
+persistent_events,Retained for diagnostics; maximum duration selected.,True
+persistent_event_share_pct,Redundant with persistent event count.,True
+excess_consumption_ratio_pct,Component of absolute energy deviation.,True
+consumption_shortfall_ratio_pct,Component of absolute energy deviation.,True

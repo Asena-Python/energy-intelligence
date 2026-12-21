@@ -1,0 +1,6 @@
+scenario,structural_weight_pct,operational_weight_pct,spearman_correlation,mean_absolute_score_change,maximum_absolute_score_change,mean_absolute_rank_change,maximum_absolute_rank_change,priority_unchanged_pct,priority_changed_buildings,critical_buildings,high_buildings,highest_risk_building,top_20_overlap_count,top_20_overlap_pct,top_50_overlap_count,top_50_overlap_pct,top_100_overlap_count,top_100_overlap_pct
+Baseline,40.0,60.0,1.0,0.0,0.0,0.0,0.0,100.0,0,64,192,Lamb_assembly_Tasha,20,100.0,50,100.0,100,100.0
+Balanced,50.0,50.0,0.9941331870218668,1.2082573412574538,9.238629745262045,30.18950665622553,125.0,90.28974158183242,124,82,222,Lamb_assembly_Tasha,17,85.0,44,88.0,91,91.0
+Structural_Focus,60.0,40.0,0.979982394265354,2.4165146825149075,18.47725949052409,56.23492560689115,237.0,81.36256851996868,238,104,238,Bull_education_Shona,5,25.0,33,66.0,84,84.0
+Operational_Focus,30.0,70.0,0.9916073688139563,1.208257341257454,9.238629745262052,36.64682850430697,128.0,87.70555990602976,157,50,153,Lamb_assembly_Tasha,19,95.0,45,90.0,89,89.0
+Strong_Operational_Focus,20.0,80.0,0.9558734450070423,2.416514682514908,18.477259490524112,84.77212216131558,295.0,76.4291307752545,301,52,99,Lamb_assembly_Tasha,18,90.0,43,86.0,78,78.0

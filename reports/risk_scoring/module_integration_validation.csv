@@ -1,0 +1,26 @@
+validation_check,passed,status
+Module file exists,True,PASSED
+Module version correct,True,PASSED
+Seven indicators preserved,True,PASSED
+Risk group weights preserved,True,PASSED
+Classification thresholds preserved,True,PASSED
+Complete inventory loaded,True,PASSED
+Scored inventory loaded,True,PASSED
+Inspection action plan loaded,True,PASSED
+Data quality action plan loaded,True,PASSED
+All site summaries loaded,True,PASSED
+Complete independent assessment,True,PASSED
+Unique building identifiers preserved,True,PASSED
+Building identifiers match notebook,True,PASSED
+Scored building count reproduced,True,PASSED
+Unscored building count reproduced,True,PASSED
+Numerical missingness preserved,True,PASSED
+All numerical results reproduced,True,PASSED
+All categorical results reproduced,True,PASSED
+Complete assessment handled correctly,True,PASSED
+Partial assessment handled correctly,True,PASSED
+Insufficient indicators prevent scoring,True,PASSED
+Non-evaluated building remains unscored,True,PASSED
+Input dataframe remains unchanged,True,PASSED
+Standalone module process successful,True,PASSED
+Methodological limitations preserved,True,PASSED

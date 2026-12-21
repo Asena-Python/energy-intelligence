@@ -1,0 +1,21 @@
+global_risk_rank,building_id,site_id,primaryspaceusage,structural_risk_score,operational_risk_score,composite_risk_score,risk_assessment_status,calibration_confidence
+1,Lamb_assembly_Tasha,Lamb,Entertainment/public assembly,26.415255006535787,92.37764570821749,65.9926894275448,Complete Assessment,Standard
+2,Lamb_other_Katharina,Lamb,Other,3.34070787381636,95.25579048094784,58.489757438095246,Partial Assessment,Standard
+3,Lamb_office_Kerry,Lamb,Office,1.7352402477732034,94.1215377003937,57.1670187193455,Complete Assessment,Standard
+4,Lamb_assembly_Corliss,Lamb,Entertainment/public assembly,0.2784599681948189,91.7496603166174,55.16118017724836,Complete Assessment,Standard
+5,Lamb_assembly_Walter,Lamb,Entertainment/public assembly,0.5210457522885867,91.10820268651425,54.87333991282398,Complete Assessment,Standard
+6,Lamb_public_Angeline,Lamb,Public services,0.6680153528970104,90.18926231936348,54.38076353277689,Complete Assessment,Standard
+7,Lamb_office_Maggie,Lamb,Office,0.9372467338524124,89.85096671991406,54.2854787254894,Complete Assessment,Standard
+8,Lamb_education_Manuel,Lamb,Education,0.420519495501664,89.86948863183179,54.08990097729974,Complete Assessment,Standard
+9,Lamb_office_Caitlin,Lamb,Office,0.5184919996920476,89.57974157530641,53.95524174506067,Complete Assessment,Standard
+10,Lamb_assembly_Ossie,Lamb,Entertainment/public assembly,0.725834626002137,88.9200080134576,53.64233865847542,Complete Assessment,Standard
+11,Lamb_education_Gabriel,Lamb,Education,0.2984563894535289,89.14649889643455,53.607281893642146,Complete Assessment,Standard
+12,Lamb_office_Gerardo,Lamb,Office,0.796595041513862,88.3439592164339,53.32501354646589,Complete Assessment,Standard
+13,Lamb_education_Patsy,Lamb,Education,0.6275982302036865,88.29884470381286,53.23034611436919,Complete Assessment,Standard
+14,Moose_education_Maria,Moose,Education,23.191766770320303,70.72621998825083,51.712438701078625,Complete Assessment,Standard
+15,Hog_services_Adrianna,Hog,Services,60.78258354533937,43.89555870848091,50.6503686432243,Partial Assessment,Standard
+16,Lamb_lodging_Burt,Lamb,Lodging/residential,0.853947166039084,83.41197300081028,50.3887626669018,Complete Assessment,Standard
+17,Lamb_education_Stefan,Lamb,Education,0.3829131975329318,82.74130779490255,49.79794995595471,Complete Assessment,Standard
+18,Lamb_public_Grace,Lamb,Public services,0.11972711625703134,82.89407104005933,49.78433347053841,Complete Assessment,Standard
+19,Lamb_education_Hilary,Lamb,Education,0.5725577120511508,80.26454159714993,48.38774804311042,Complete Assessment,Standard
+20,Lamb_education_Hui,Lamb,Education,0.8949125220934134,79.76514861392147,48.21705417719025,Complete Assessment,Standard

@@ -1,0 +1,8 @@
+dataset,rows,columns,memory_mib
+Building anomaly metrics,1535,43,0.8828
+Complete building inventory,1578,49,1.4025
+Site anomaly metrics,19,35,0.006
+Anomaly events,55137,29,32.6909
+Threshold registry,1536,15,0.7178
+EDA inspection summary,1578,37,1.3334
+EDA action plan,219,9,0.0877

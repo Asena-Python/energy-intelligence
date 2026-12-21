@@ -1,0 +1,6 @@
+filename,relative_path,rows,columns,file_size_mib,round_trip_validated
+building_risk_inventory.parquet,data/processed/risk_final/building_risk_inventory.parquet,1578,86,0.3890552520751953,True
+building_risk_scores.parquet,data/processed/risk_final/building_risk_scores.parquet,1277,86,0.3658285140991211,True
+inspection_action_plan.parquet,data/processed/risk_final/inspection_action_plan.parquet,256,20,0.03797340393066406,True
+data_quality_action_plan.parquet,data/processed/risk_final/data_quality_action_plan.parquet,301,12,0.015664100646972656,True
+site_risk_summary.parquet,data/processed/risk_final/site_risk_summary.parquet,19,15,0.010426521301269531,True

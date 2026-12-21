@@ -1,0 +1,19 @@
+risk_dimension,indicator,coverage_pct,unique_values,zero_pct,constant_indicator,limited_coverage_flag,high_zero_concentration
+Structural Energy Performance,eda_eui_ratio,83.1270358306189,1271,0.0,False,False,False
+Structural Energy Performance,eda_base_load_excess_pp,78.17589576547232,1181,0.16666666666666669,False,True,False
+Structural Energy Performance,eda_peak_to_p99_ratio,99.54397394136808,1518,0.0,False,False,False
+Structural Energy Performance,eda_eui_score,83.1270358306189,4,70.92476489028213,False,False,False
+Structural Energy Performance,eda_base_load_score,78.17589576547232,4,69.58333333333333,False,True,False
+Structural Energy Performance,eda_peak_demand_score,99.54397394136808,4,89.20157068062828,False,False,False
+Structural Energy Performance,eda_inspection_priority_score,99.6742671009772,12,57.51633986928104,False,False,False
+Anomaly Frequency,anomaly_rate_pct,100.0,589,6.970684039087947,False,False,False
+Anomaly Frequency,events_per_1000_observations,100.0,561,6.970684039087947,False,False,False
+Anomaly Severity,critical_rate_pct,100.0,356,29.31596091205212,False,False,False
+Anomaly Severity,critical_events_per_1000_observations,100.0,340,29.31596091205212,False,False,False
+Anomaly Severity,critical_share_of_anomalies_pct,100.0,439,29.31596091205212,False,False,False
+Event Persistence,max_event_duration_hours,100.0,32,6.970684039087947,False,False,False
+Event Persistence,persistent_events,100.0,5,99.21824104234528,False,False,True
+Event Persistence,persistent_event_share_pct,100.0,13,99.21824104234528,False,False,True
+Energy Deviation,absolute_deviation_to_consumption_pct,97.98045602605863,1427,5.1861702127659575,False,False,False
+Energy Deviation,excess_consumption_ratio_pct,97.98045602605863,1384,8.045212765957446,False,False,False
+Energy Deviation,consumption_shortfall_ratio_pct,97.98045602605863,1306,13.231382978723405,False,False,False

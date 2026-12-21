@@ -1,0 +1,49 @@
+{
+    "method": "Empirical Quantile-Based Priority Classification",
+    "quantiles": {
+        "moderate_threshold": 0.5,
+        "high_threshold": 0.8,
+        "critical_threshold": 0.95
+    },
+    "thresholds": {
+        "moderate_threshold": 5.5267794916875195,
+        "high_threshold": 13.00457665828406,
+        "critical_threshold": 25.021826604452613
+    },
+    "priority_levels": [
+        "Critical",
+        "High",
+        "Moderate",
+        "Low",
+        "Insufficient Data",
+        "Not Evaluated"
+    ],
+    "priority_order": {
+        "Critical": 1,
+        "High": 2,
+        "Moderate": 3,
+        "Low": 4
+    },
+    "priority_actions": {
+        "Critical": "Prioritize technical inspection and verify major risk indicators.",
+        "High": "Schedule targeted engineering inspection.",
+        "Moderate": "Review during planned maintenance and energy performance assessment.",
+        "Low": "Continue routine monitoring.",
+        "Insufficient Data": "Complete missing risk indicators before assigning inspection priority.",
+        "Not Evaluated": "Review meter availability, data coverage, and anomaly evaluation eligibility."
+    },
+    "fit_population_count": 1277,
+    "threshold_boundary_policy": "Inclusive lower bound for each priority class",
+    "threshold_reuse_policy": "Reuse fitted thresholds until explicit recalibration",
+    "priority_inspection_classes": [
+        "Critical",
+        "High"
+    ],
+    "unscored_classes": [
+        "Insufficient Data",
+        "Not Evaluated"
+    ],
+    "validated_safety_thresholds": false,
+    "confirmed_equipment_failure": false,
+    "relative_inspection_priority": true
+}

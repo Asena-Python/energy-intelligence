@@ -1,0 +1,2 @@
+indicator_1,indicator_2,spearman_correlation,review_required,mitigation,weight_1,weight_2,combined_weight_pct
+anomaly_rate_pct,absolute_deviation_to_consumption_pct,0.8336663704650724,True,Review shared weighting and perform sensitivity analysis.,0.15,0.1,25.0

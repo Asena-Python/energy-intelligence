@@ -1,0 +1,23 @@
+validation_check,passed,status
+Seven indicator weights defined,True,PASSED
+Two risk group weights defined,True,PASSED
+All selected indicators weighted,True,PASSED
+Indicator weights sum to one,True,PASSED
+Group weights sum to one,True,PASSED
+All indicator weights positive,True,PASSED
+Structural group weight valid,True,PASSED
+Operational group weight valid,True,PASSED
+Within-group weights sum to one,True,PASSED
+All normalized score columns available,True,PASSED
+Valid structural availability requirement,True,PASSED
+Valid operational availability requirement,True,PASSED
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Eligible building population preserved,True,PASSED
+Valid available weight percentages,True,PASSED
+Non-evaluated buildings not scoring ready,True,PASSED
+Non-evaluated status preserved,True,PASSED
+Assessment population fully accounted for,True,PASSED
+Complete assessments have all indicators,True,PASSED
+Scoring readiness requirements satisfied,True,PASSED
+Complete weighting rationale,True,PASSED

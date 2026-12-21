@@ -1,0 +1,26 @@
+validation_check,passed,status
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Scoring population available,True,PASSED
+Scoring readiness respected,True,PASSED
+Structural scores within 0-100,True,PASSED
+Operational scores within 0-100,True,PASSED
+Composite scores within 0-100,True,PASSED
+No infinite risk scores,True,PASSED
+Composite formula verified,True,PASSED
+Effective indicator weights sum to one,True,PASSED
+Structural effective weights sum to 40%,True,PASSED
+Operational effective weights sum to 60%,True,PASSED
+Indicator contributions match composite score,True,PASSED
+Missing indicators have zero effective weight,True,PASSED
+Complete assessments retain original weights,True,PASSED
+Non-evaluated buildings remain unscored,True,PASSED
+Insufficient data buildings remain unscored,True,PASSED
+Unscored buildings have no global rank,True,PASSED
+All scored buildings ranked,True,PASSED
+Highest risk rank starts at one,True,PASSED
+Risk ranking sorted correctly,True,PASSED
+Valid risk percentiles,True,PASSED
+Complete site inventory coverage,True,PASSED
+Site scored building counts consistent,True,PASSED
+Assessment status preserved,True,PASSED

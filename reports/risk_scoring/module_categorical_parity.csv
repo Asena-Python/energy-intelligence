@@ -1,0 +1,9 @@
+column,matching_buildings,different_buildings,match_pct,values_match
+risk_assessment_status,1578,0,100.0,True
+inspection_priority,1578,0,100.0,True
+primary_risk_driver,1578,0,100.0,True
+secondary_risk_driver,1578,0,100.0,True
+tertiary_risk_driver,1578,0,100.0,True
+dominant_risk_group,1578,0,100.0,True
+assessment_limitation,1578,0,100.0,True
+engineering_recommendations,1578,0,100.0,True

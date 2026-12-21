@@ -1,0 +1,25 @@
+validation_check,passed,status
+Complete inventory exported,True,PASSED
+Unique building identifiers,True,PASSED
+Scored building inventory exported,True,PASSED
+Unscored building inventory preserved,True,PASSED
+All sites exported,True,PASSED
+Site inventory totals reconcile,True,PASSED
+Site scored totals reconcile,True,PASSED
+Priority counts reconcile,True,PASSED
+Assessment counts reconcile,True,PASSED
+Inspection action plan count consistent,True,PASSED
+Data quality action plan complete,True,PASSED
+Inspection and data review plans separate,True,PASSED
+Valid composite score range,True,PASSED
+All building recommendations preserved,True,PASSED
+All five application datasets exported,True,PASSED
+All datasets passed strict round-trip validation,True,PASSED
+All application datasets exist,True,PASSED
+All methodology configurations consolidated,True,PASSED
+Methodological limitations documented,True,PASSED
+All sensitivity analyses passed,True,PASSED
+Nullable boolean type standardized,True,PASSED
+Original boolean values and missingness preserved,True,PASSED
+Original risk scores unchanged,True,PASSED
+Original inspection priorities unchanged,True,PASSED

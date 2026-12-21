@@ -1,0 +1,95 @@
+{
+    "candidate_indicator_count": 18,
+    "selected_indicator_count": 7,
+    "selected_indicators": [
+        {
+            "indicator": "eda_eui_ratio",
+            "indicator_name": "Energy Efficiency Risk",
+            "risk_group": "Structural Energy Performance",
+            "source": "EDA",
+            "unit": "ratio",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 1.0,
+            "selection_reason": "Measures energy intensity relative to the building usage category benchmark."
+        },
+        {
+            "indicator": "eda_base_load_excess_pp",
+            "indicator_name": "Base Load Risk",
+            "risk_group": "Structural Energy Performance",
+            "source": "EDA",
+            "unit": "percentage_points",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 0.0,
+            "selection_reason": "Identifies elevated base load relative to comparable building benchmarks."
+        },
+        {
+            "indicator": "eda_peak_to_p99_ratio",
+            "indicator_name": "Peak Demand Risk",
+            "risk_group": "Structural Energy Performance",
+            "source": "EDA",
+            "unit": "ratio",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 1.0,
+            "selection_reason": "Identifies extreme demand peaks relative to the building's robust peak demand."
+        },
+        {
+            "indicator": "anomaly_rate_pct",
+            "indicator_name": "Anomaly Frequency Risk",
+            "risk_group": "Operational Anomaly Risk",
+            "source": "Anomaly Detection",
+            "unit": "percent",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 0.0,
+            "selection_reason": "Measures the frequency of high and critical hourly anomaly candidates."
+        },
+        {
+            "indicator": "critical_rate_pct",
+            "indicator_name": "Anomaly Severity Risk",
+            "risk_group": "Operational Anomaly Risk",
+            "source": "Anomaly Detection",
+            "unit": "percent",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 0.0,
+            "selection_reason": "Measures the frequency of critical anomaly candidates across test observations."
+        },
+        {
+            "indicator": "max_event_duration_hours",
+            "indicator_name": "Event Persistence Risk",
+            "risk_group": "Operational Anomaly Risk",
+            "source": "Anomaly Detection",
+            "unit": "hours",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 0.0,
+            "selection_reason": "Captures the longest consecutive anomaly event observed for each building."
+        },
+        {
+            "indicator": "absolute_deviation_to_consumption_pct",
+            "indicator_name": "Energy Deviation Risk",
+            "risk_group": "Operational Anomaly Risk",
+            "source": "Anomaly Detection",
+            "unit": "percent",
+            "risk_direction": "higher_is_worse",
+            "reference_value": 0.0,
+            "selection_reason": "Measures absolute anomalous energy deviation relative to observed consumption."
+        }
+    ],
+    "excluded_indicators": {
+        "eda_eui_score": "Categorical transformation of EUI information.",
+        "eda_base_load_score": "Categorical transformation of base load information.",
+        "eda_peak_demand_score": "Existing categorical peak demand assessment.",
+        "eda_inspection_priority_score": "Composite EDA score would duplicate structural indicators.",
+        "events_per_1000_observations": "Strong correlation with hourly anomaly rate.",
+        "critical_events_per_1000_observations": "Strong correlation with critical anomaly rate.",
+        "critical_share_of_anomalies_pct": "Overlaps with selected critical anomaly indicator.",
+        "persistent_events": "Retained for diagnostics; maximum duration selected.",
+        "persistent_event_share_pct": "Redundant with persistent event count.",
+        "excess_consumption_ratio_pct": "Component of absolute energy deviation.",
+        "consumption_shortfall_ratio_pct": "Component of absolute energy deviation."
+    },
+    "correlation_review_threshold": 0.8,
+    "missing_value_policy": "Preserve unavailable indicators",
+    "risk_scoring_scope": "Retrospective building inspection prioritization",
+    "confirmed_failure_probability": false,
+    "normalization_defined": false,
+    "weights_defined": false
+}

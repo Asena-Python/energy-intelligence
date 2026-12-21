@@ -1,0 +1,8 @@
+indicator,inventory_buildings,eligible_buildings,available_eligible_buildings,missing_eligible_buildings,eligible_coverage_pct,eligible_missing_pct
+eda_base_load_excess_pp,1578,1535,1200,335,78.17589576547232,21.824104234527688
+eda_eui_ratio,1578,1535,1276,259,83.1270358306189,16.872964169381106
+absolute_deviation_to_consumption_pct,1578,1535,1504,31,97.98045602605863,2.019543973941368
+eda_peak_to_p99_ratio,1578,1535,1528,7,99.54397394136808,0.4560260586319218
+anomaly_rate_pct,1578,1535,1535,0,100.0,0.0
+critical_rate_pct,1578,1535,1535,0,100.0,0.0
+max_event_duration_hours,1578,1535,1535,0,100.0,0.0

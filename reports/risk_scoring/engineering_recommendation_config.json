@@ -1,0 +1,46 @@
+{
+    "method": "Contribution-Based Rule-Based Recommendations",
+    "top_risk_driver_count": 3,
+    "driver_selection": "Highest positive weighted risk contributions",
+    "engineering_rules": {
+        "eda_eui_ratio": {
+            "driver": "Elevated Energy Intensity",
+            "recommendation": "Review energy use intensity against comparable buildings. Inspect HVAC efficiency, operating schedules and major electrical equipment."
+        },
+        "eda_base_load_excess_pp": {
+            "driver": "Excessive Base Load",
+            "recommendation": "Investigate overnight and unoccupied-hour loads. Check standby equipment, HVAC schedules, lighting controls and continuously operating systems."
+        },
+        "eda_peak_to_p99_ratio": {
+            "driver": "Abnormal Demand Peaks",
+            "recommendation": "Review peak demand timestamps, simultaneous equipment operation, motor starting loads and demand management opportunities."
+        },
+        "anomaly_rate_pct": {
+            "driver": "Frequent Consumption Anomalies",
+            "recommendation": "Investigate recurring consumption deviations. Compare operating schedules, occupancy patterns and building automation records."
+        },
+        "critical_rate_pct": {
+            "driver": "Frequent Critical Anomalies",
+            "recommendation": "Prioritize verification of critical consumption deviations. Review meter accuracy, equipment operation and building automation logs."
+        },
+        "max_event_duration_hours": {
+            "driver": "Persistent Anomaly Events",
+            "recommendation": "Investigate prolonged abnormal operating periods. Review control overrides, equipment schedules and persistent changes in operating conditions."
+        },
+        "absolute_deviation_to_consumption_pct": {
+            "driver": "High Relative Energy Deviation",
+            "recommendation": "Investigate the magnitude and direction of consumption deviations. Verify meter readings, operating conditions and forecasting assumptions."
+        }
+    },
+    "priority_actions": {
+        "Critical": "Prioritize technical inspection and verify major risk indicators.",
+        "High": "Schedule targeted engineering inspection.",
+        "Moderate": "Review during planned maintenance and energy performance assessment.",
+        "Low": "Continue routine monitoring.",
+        "Insufficient Data": "Complete missing risk indicators before assigning inspection priority.",
+        "Not Evaluated": "Review meter availability, data coverage, and anomaly evaluation eligibility."
+    },
+    "missing_data_policy": "Separate data quality review recommendations",
+    "confirmed_fault_diagnosis": false,
+    "recommendations_require_engineering_verification": true
+}

@@ -1,0 +1,31 @@
+validation_check,passed,status
+Complete inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+All sites preserved,True,PASSED
+Eligible building count preserved,True,PASSED
+Scored building count preserved,True,PASSED
+Complete assessment count preserved,True,PASSED
+Partial assessment count preserved,True,PASSED
+Complete and partial assessments reconcile,True,PASSED
+Complete simulation has all indicators,True,PASSED
+Seven indicators analyzed,True,PASSED
+Valid missing indicator percentages,True,PASSED
+Indicator availability counts reconcile,True,PASSED
+Ten missing-data scenarios evaluated,True,PASSED
+Baseline simulation scores reproduced,True,PASSED
+Baseline simulation priorities reproduced,True,PASSED
+Single removal preserves scoring eligibility,True,PASSED
+Two same-group removals prevent scoring,True,PASSED
+Scenario population totals reconcile,True,PASSED
+Complete simulation results,True,PASSED
+Unique building scenario combinations,True,PASSED
+Valid simulated risk score range,True,PASSED
+Unscored simulations have no risk rank,True,PASSED
+Unscored simulations classified separately,True,PASSED
+Data review inventory complete,True,PASSED
+All building recommendations available,True,PASSED
+Original composite scores unchanged,True,PASSED
+Original priorities unchanged,True,PASSED
+Original risk rankings unchanged,True,PASSED
+Effective weights sum to one,True,PASSED
+Risk contributions reconcile with scores,True,PASSED

@@ -1,0 +1,64 @@
+{
+    "project_name": "Energy Intelligence",
+    "pipeline_stage": "Risk Scoring & Inspection Prioritization",
+    "module_version": "1.0.0",
+    "sites": 19,
+    "building_inventory": 1578,
+    "eligible_buildings": 1535,
+    "scored_buildings": 1277,
+    "unscored_buildings": 301,
+    "scoring_coverage_pct": 80.92522179974651,
+    "risk_indicator_count": 7,
+    "structural_indicator_count": 3,
+    "operational_indicator_count": 4,
+    "risk_group_weights": {
+        "Structural Energy Performance": 0.4,
+        "Operational Anomaly Risk": 0.6
+    },
+    "risk_indicator_weights": {
+        "eda_eui_ratio": 0.15,
+        "eda_base_load_excess_pp": 0.15,
+        "eda_peak_to_p99_ratio": 0.1,
+        "anomaly_rate_pct": 0.15,
+        "critical_rate_pct": 0.2,
+        "max_event_duration_hours": 0.15,
+        "absolute_deviation_to_consumption_pct": 0.1
+    },
+    "priority_thresholds": {
+        "moderate_threshold": 5.5267794916875195,
+        "high_threshold": 13.00457665828406,
+        "critical_threshold": 25.021826604452613
+    },
+    "priority_counts": {
+        "Critical": 64,
+        "High": 192,
+        "Moderate": 383,
+        "Low": 638,
+        "Insufficient Data": 258,
+        "Not Evaluated": 43
+    },
+    "assessment_counts": {
+        "Complete Assessment": 1173,
+        "Insufficient Data": 258,
+        "Partial Assessment": 104,
+        "Not Evaluated": 43
+    },
+    "priority_inspection_buildings": 256,
+    "data_quality_review_buildings": 301,
+    "mean_risk_score": 8.463032772900805,
+    "median_risk_score": 5.5267794916875195,
+    "maximum_risk_score": 65.9926894275448,
+    "highest_risk_building": "Lamb_assembly_Tasha",
+    "weight_sensitivity_scenarios": 5,
+    "normalization_sensitivity_scenarios": 4,
+    "classification_sensitivity_scenarios": 4,
+    "missing_data_sensitivity_scenarios": 10,
+    "risk_validation_passed": true,
+    "module_integration_validated": true,
+    "export_validation_passed": true,
+    "export_validation_checks": 24,
+    "module_integration_checks_passed": 25,
+    "module_integration_checks_total": 25,
+    "ready_for_streamlit_integration": true,
+    "pipeline_stage_status": "COMPLETED"
+}

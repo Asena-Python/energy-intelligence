@@ -1,0 +1,19 @@
+validation_check,passed,status
+Seven final risk indicators selected,True,PASSED
+Eleven redundant indicators excluded,True,PASSED
+All candidates accounted for,True,PASSED
+No selected and excluded overlap,True,PASSED
+Unique selected indicators,True,PASSED
+Three structural indicators,True,PASSED
+Four operational indicators,True,PASSED
+All selected indicators available,True,PASSED
+Complete building inventory preserved,True,PASSED
+Unique building identifiers,True,PASSED
+Eligible building population preserved,True,PASSED
+Selected indicators contain no infinity,True,PASSED
+All risk directions defined,True,PASSED
+Indicator coverage percentages valid,True,PASSED
+Indicator group counts consistent,True,PASSED
+Non-evaluated operational indicators missing,True,PASSED
+Selected correlation matrix valid,True,PASSED
+All selected indicators have valid observations,True,PASSED
