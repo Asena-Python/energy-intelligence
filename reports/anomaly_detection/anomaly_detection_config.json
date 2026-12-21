@@ -1,0 +1,41 @@
+{
+  "project": "Energy Intelligence",
+  "anomaly_detection_version": "1.0.0",
+  "forecasting_model": "LightGBM_Optimized",
+  "forecasting_model_version": "1.0.0",
+  "threshold_method": "Building-Level Quantile",
+  "calibration_start": "2017-07-01 00:00:00",
+  "calibration_end_exclusive": "2017-10-01 00:00:00",
+  "test_start": "2017-10-01 00:00:00",
+  "test_end_exclusive": "2018-01-01 00:00:00",
+  "residual_definition": "actual_kwh - predicted_kwh",
+  "threshold_metric": "absolute_residual_kwh",
+  "warning_quantile": 0.95,
+  "high_quantile": 0.99,
+  "critical_quantile": 0.999,
+  "minimum_individual_calibration_records": 1000,
+  "minimum_peer_buildings": 5,
+  "fallback_aggregation": "median",
+  "fallback_hierarchy": [
+    "Site and Building Type",
+    "Building Type",
+    "Site-Level",
+    "Global Fallback"
+  ],
+  "severity_rules": {
+    "Normal": "absolute_residual <= warning_threshold",
+    "Warning": "warning_threshold < absolute_residual <= high_threshold",
+    "High": "high_threshold < absolute_residual <= critical_threshold",
+    "Critical": "absolute_residual > critical_threshold"
+  },
+  "anomaly_levels": [
+    "High",
+    "Critical"
+  ],
+  "warning_is_anomaly": false,
+  "threshold_registry_buildings": 1536,
+  "active_test_buildings": 1535,
+  "fallback_buildings": 11,
+  "test_residuals_used_for_calibration": false,
+  "confirmed_fault_labels_available": false
+}

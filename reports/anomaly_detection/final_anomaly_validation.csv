@@ -1,0 +1,32 @@
+validation_check,passed,status
+Complete prediction site coverage,True,PASSED
+Complete anomaly site coverage,True,PASSED
+Complete building inventory,True,PASSED
+Complete evaluated building coverage,True,PASSED
+Complete test record coverage,True,PASSED
+Unique threshold registry identifiers,True,PASSED
+Complete active threshold coverage,True,PASSED
+Finite active thresholds,True,PASSED
+Non-negative thresholds,True,PASSED
+Valid threshold ordering,True,PASSED
+Calibration confidence available,True,PASSED
+Original prediction records preserved,True,PASSED
+Calibrated thresholds preserved,True,PASSED
+Test observations only,True,PASSED
+Valid severity classifications,True,PASSED
+Unique hourly anomaly records,True,PASSED
+Global severity count consistency,True,PASSED
+Global anomaly count consistency,True,PASSED
+Global anomaly direction consistency,True,PASSED
+Site analysis consistency,True,PASSED
+Building analysis consistency,True,PASSED
+Usage type analysis consistency,True,PASSED
+Temporal analysis consistency,True,PASSED
+Complete event site coverage,True,PASSED
+Unique global event identifiers,True,PASSED
+Complete anomaly event hour preservation,True,PASSED
+Event duration consistency,True,PASSED
+Complete building event coverage,True,PASSED
+Building event hour consistency,True,PASSED
+Event deviation preservation,True,PASSED
+Valid alert volume reduction,True,PASSED

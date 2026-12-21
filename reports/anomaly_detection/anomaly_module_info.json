@@ -1,0 +1,16 @@
+{
+    "module_name": "Energy Intelligence Anomaly Detection",
+    "version": "1.0.0",
+    "detection_method": "Forecast Residual",
+    "threshold_method": "Building-Level Quantile",
+    "warning_quantile": 0.95,
+    "high_quantile": 0.99,
+    "critical_quantile": 0.999,
+    "anomaly_levels": [
+        "High",
+        "Critical"
+    ],
+    "event_continuity_hours": 1,
+    "persistent_event_hours": 24,
+    "confirmed_anomaly_labels_available": false
+}

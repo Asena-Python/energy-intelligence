@@ -1,0 +1,20 @@
+{
+    "detection_approach": "Forecast residual-based anomaly detection",
+    "residual_definition": "Actual electricity consumption minus predicted electricity consumption",
+    "threshold_calibration": "Building-level absolute residual quantiles estimated from validation observations",
+    "fallback_strategy": "Peer-based thresholds for buildings with insufficient calibration observations",
+    "anomaly_definition": "High and Critical severity observations",
+    "event_definition": "Consecutive hourly anomalies belonging to the same building and deviation direction",
+    "persistent_event_definition": "Anomaly event lasting at least 24 hours",
+    "limitations": [
+        "Ground-truth anomaly labels are unavailable.",
+        "Anomaly candidates do not represent confirmed equipment failures.",
+        "Forecasting errors may contribute to detected anomalies.",
+        "Peer-based thresholds have lower calibration confidence.",
+        "Extreme quantile thresholds may have limited tail support.",
+        "Absolute consumption deviations do not represent confirmed energy losses.",
+        "Buildings without eligible test observations must not be classified as low risk.",
+        "Alert reduction represents theoretical aggregation-based reduction.",
+        "Test observations cover October through December 2017 only."
+    ]
+}

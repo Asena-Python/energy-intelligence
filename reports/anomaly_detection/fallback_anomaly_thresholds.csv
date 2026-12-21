@@ -1,0 +1,12 @@
+building_id,site_id,primaryspaceusage,validation_records,test_records,warning_threshold_kwh,high_threshold_kwh,critical_threshold_kwh,threshold_source,peer_building_count,calibration_confidence,critical_threshold_low_support
+Bobcat_education_Barbra,Bobcat,Education,0,110,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Bobcat_education_Emile,Bobcat,Education,0,56,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Bobcat_education_Karin,Bobcat,Education,0,1735,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Bobcat_education_Marisha,Bobcat,Education,464,2096,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Bobcat_education_Miki,Bobcat,Education,0,1666,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Bobcat_education_Seth,Bobcat,Education,0,659,16.075061807956317,31.3738122160725,65.5137905355773,Site and Building Type,10,Low,True
+Peacock_public_Linda,Peacock,Public services,542,2208,5.3724601318462915,9.62778709216565,19.036500631675082,Building Type,156,Low,True
+Rat_education_Chance,Rat,Education,480,144,15.11124362178281,25.734234951727842,44.81228088969901,Site and Building Type,91,Low,True
+Rat_education_Edmund,Rat,Education,0,1463,15.11124362178281,25.734234951727842,44.81228088969901,Site and Building Type,91,Low,True
+Rat_office_Chris,Rat,Office,528,1392,17.787413891303203,28.33456103943012,40.21701261860272,Site and Building Type,22,Low,True
+Rat_public_Lea,Rat,Public services,120,504,4.821496133229635,7.533828839128452,11.73320614688972,Site and Building Type,86,Low,True

@@ -1,0 +1,12 @@
+building_id,site_id,primaryspaceusage,validation_records,test_records,coverage_status,calibration_status,zero_mad_flag,zero_q99_flag,threshold_strategy
+Bobcat_education_Barbra,Bobcat,Education,0,110,Test Only,Unavailable,,,Fallback Calibration Required
+Bobcat_education_Emile,Bobcat,Education,0,56,Test Only,Unavailable,,,Fallback Calibration Required
+Bobcat_education_Karin,Bobcat,Education,0,1735,Test Only,Unavailable,,,Fallback Calibration Required
+Bobcat_education_Marisha,Bobcat,Education,464,2096,Validation and Test,Limited,False,False,Fallback Calibration Required
+Bobcat_education_Miki,Bobcat,Education,0,1666,Test Only,Unavailable,,,Fallback Calibration Required
+Bobcat_education_Seth,Bobcat,Education,0,659,Test Only,Unavailable,,,Fallback Calibration Required
+Peacock_public_Linda,Peacock,Public services,542,2208,Validation and Test,Limited,False,False,Fallback Calibration Required
+Rat_education_Chance,Rat,Education,480,144,Validation and Test,Limited,False,False,Fallback Calibration Required
+Rat_education_Edmund,Rat,Education,0,1463,Test Only,Unavailable,,,Fallback Calibration Required
+Rat_office_Chris,Rat,Office,528,1392,Validation and Test,Limited,False,False,Fallback Calibration Required
+Rat_public_Lea,Rat,Public services,120,504,Validation and Test,Insufficient,False,False,Fallback Calibration Required

@@ -1,0 +1,6 @@
+filename,rows,columns,size_mib,format
+building_anomaly_metrics.parquet,1535,43,0.2864,parquet
+building_anomaly_inventory.parquet,1578,49,0.2962,parquet
+site_anomaly_metrics.parquet,19,35,0.0257,parquet
+anomaly_events.parquet,55137,29,4.7675,parquet
+anomaly_threshold_registry.parquet,1536,15,0.069,parquet

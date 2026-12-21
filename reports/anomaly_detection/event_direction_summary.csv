@@ -1,0 +1,3 @@
+deviation_direction,event_count,anomaly_hours,cumulative_absolute_deviation_kwh,event_percentage
+Above Expected,30856,43508,2164097.971854831,55.96242087890164
+Below Expected,24281,36496,1013444.0522831613,44.037579121098354

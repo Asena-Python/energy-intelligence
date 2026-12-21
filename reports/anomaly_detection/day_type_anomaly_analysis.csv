@@ -1,0 +1,3 @@
+day_type,test_records,normal_records,warning_records,high_records,critical_records,anomaly_records,above_expected_anomalies,below_expected_anomalies,anomaly_rate_pct,critical_rate_pct,high_rate_pct,warning_rate_pct,anomaly_contribution_pct
+Weekday,2362659,2193329,108809,30710,29811,60521,32871,27650,2.561563052476045,1.2617563516360168,1.299806700840028,4.60536200949862,75.64746762661866
+Weekend,982603,932935,30185,8891,10592,19483,10637,8846,1.9827946790311042,1.0779531509673794,0.9048415280637246,3.071942585153923,24.35253237338133

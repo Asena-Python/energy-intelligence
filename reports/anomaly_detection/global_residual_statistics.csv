@@ -1,0 +1,15 @@
+metric,value
+Record count,3345397.0
+Mean residual,0.7080212333063244
+Median residual,-2.986332523447365e-34
+Standard deviation,126.50896685906139
+Median absolute deviation (MAD),1.6464994781493374
+MAE,7.012194774570575
+RMSE,126.51092919465712
+Skewness,1599.9649004693829
+Kurtosis (excess),2795388.5431529214
+Minimum residual,-2347.90948641562
+Maximum residual,221228.0
+Positive residual ratio (%),48.50410877991461
+Negative residual ratio (%),51.11390367122347
+Zero residual ratio (%),0.3819875488619139
