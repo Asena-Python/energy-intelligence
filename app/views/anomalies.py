@@ -1,5 +1,7 @@
 import streamlit as st
 
+from app.anomaly_components import render_anomaly_visualizations
+
 from app.anomaly_service import (
     load_hourly_anomalies,
     load_anomaly_events,
@@ -153,6 +155,11 @@ def render():
     # ========================================================
     # HOURLY ANOMALY RESULTS
     # ========================================================
+
+    render_anomaly_visualizations(
+        hourly_data,
+        events
+    )
 
     st.subheader("Detected Consumption Anomalies")
 
