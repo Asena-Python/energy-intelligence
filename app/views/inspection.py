@@ -1,6 +1,7 @@
 import streamlit as st
 
 from app.inspection_components import render_inspection_ranking
+from app.risk_analytics_components import render_risk_analytics
 
 from app.risk_service import (
     get_filtered_risk_inventory,
@@ -149,6 +150,9 @@ def render():
     # ========================================================
     # BUILDING RISK RANKING
     # ========================================================
+
+    render_risk_analytics(inventory)
+    st.divider()
 
     render_inspection_ranking(ranking)
 

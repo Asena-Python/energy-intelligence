@@ -200,6 +200,12 @@ def get_selected_inspection_ranking(inventory):
     if ranking["global_risk_rank"].duplicated().any():
         raise ValueError("Duplicate global risk ranks.")
 
+    # Recalculate selection-specific ranks when necessary.
+    ranking = ranking.drop(
+        columns=["selected_risk_rank"],
+        errors="ignore"
+    )
+
     ranking.insert(
         0,
         "selected_risk_rank",
