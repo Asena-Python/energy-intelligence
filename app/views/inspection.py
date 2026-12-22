@@ -1,12 +1,29 @@
+"""Building inspection priority dashboard."""
+
 import streamlit as st
 
-from app.inspection_components import render_inspection_ranking
-from app.risk_analytics_components import render_risk_analytics
+from app.inspection_components import (
+    render_inspection_ranking,
+)
+
+from app.risk_analytics_components import (
+    render_risk_analytics,
+)
+
+from app.priority_components import (
+    render_priority_distribution,
+    render_priority_assessment_summary,
+    render_priority_methodology,
+)
+
+from app.priority_filter_components import (
+    render_priority_filter,
+)
 
 from app.risk_service import (
     get_filtered_risk_inventory,
     calculate_risk_kpis,
-    get_selected_inspection_ranking
+    get_selected_inspection_ranking,
 )
 
 
@@ -15,14 +32,24 @@ def render():
     st.title("Inspection Priority")
 
     st.caption(
-        "Engineering Risk Assessment & Building Inspection Prioritization"
+        "Engineering Risk Assessment & "
+        "Building Inspection Prioritization"
     )
 
-    filters = st.session_state.get("filter_context", {})
-    building_ids = filters.get("building_ids", [])
+    filters = st.session_state.get(
+        "filter_context", {}
+    )
+
+    building_ids = filters.get(
+        "building_ids", []
+    )
 
     if not building_ids:
-        st.warning("No buildings match the selected filters.")
+
+        st.warning(
+            "No buildings match the selected filters."
+        )
+
         return
 
     st.caption(
@@ -41,7 +68,10 @@ def render():
     # ========================================================
 
     try:
-        with st.spinner("Loading building risk assessment..."):
+
+        with st.spinner(
+            "Loading building risk assessment..."
+        ):
 
             inventory = get_filtered_risk_inventory(
                 building_ids
@@ -49,17 +79,31 @@ def render():
 
             kpis = calculate_risk_kpis(inventory)
 
-            ranking = get_selected_inspection_ranking(inventory)
+            portfolio_ranking = (
+                get_selected_inspection_ranking(
+                    inventory
+                )
+            )
 
     except Exception as error:
-        st.error(f"Risk assessment could not be loaded: {error}")
+
+        st.error(
+            f"Risk assessment could not be loaded: {error}"
+        )
+
         return
 
     if inventory.empty:
-        st.warning("No risk assessment records available.")
+
+        st.warning(
+            "No risk assessment records available."
+        )
+
         return
 
-    st.success("Building risk assessment loaded successfully.")
+    st.success(
+        "Building risk assessment loaded successfully."
+    )
 
     # ========================================================
     # RISK ASSESSMENT KPIs
@@ -69,30 +113,26 @@ def render():
 
     coverage = kpis["assessment_coverage_pct"]
 
-    col1, col2, col3, col4 = st.columns(4)
+    col1, col2, col3 = st.columns(3)
 
     col1.metric(
         "Selected Buildings",
         f"{kpis['total_buildings']:,}",
-        border=True
+        border=True,
     )
 
     col2.metric(
         "Risk Scored Buildings",
         f"{kpis['scored_buildings']:,}",
-        border=True
+        border=True,
     )
 
     col3.metric(
         "Assessment Coverage",
-        f"{coverage:.2f}%" if coverage is not None else "N/A",
-        border=True
-    )
-
-    col4.metric(
-        "Priority Inspections",
-        f"{kpis['priority_inspection_buildings']:,}",
-        border=True
+        f"{coverage:.2f}%"
+        if coverage is not None
+        else "N/A",
+        border=True,
     )
 
     st.divider()
@@ -101,77 +141,97 @@ def render():
     # INSPECTION PRIORITY DISTRIBUTION
     # ========================================================
 
-    st.subheader("Inspection Priority Distribution")
-
-    counts = kpis["priority_counts"]
-
-    col1, col2, col3 = st.columns(3)
-
-    col1.metric(
-        "🔴 Critical",
-        f"{counts['Critical']:,}",
-        border=True
-    )
-
-    col2.metric(
-        "🟠 High",
-        f"{counts['High']:,}",
-        border=True
-    )
-
-    col3.metric(
-        "🟡 Moderate",
-        f"{counts['Moderate']:,}",
-        border=True
-    )
-
-    col1, col2, col3 = st.columns(3)
-
-    col1.metric(
-        "🟢 Low",
-        f"{counts['Low']:,}",
-        border=True
-    )
-
-    col2.metric(
-        "⚪ Insufficient Data",
-        f"{counts['Insufficient Data']:,}",
-        border=True
-    )
-
-    col3.metric(
-        "⚪ Not Evaluated",
-        f"{counts['Not Evaluated']:,}",
-        border=True
-    )
+    render_priority_distribution(inventory)
 
     st.divider()
 
     # ========================================================
-    # BUILDING RISK RANKING
+    # INSPECTION & ASSESSMENT SUMMARY
+    # ========================================================
+
+    render_priority_assessment_summary(inventory)
+
+    # ========================================================
+    # CLASSIFICATION METHODOLOGY
+    # ========================================================
+
+    render_priority_methodology()
+
+    st.divider()
+
+    # ========================================================
+    # PORTFOLIO RISK SCORE ANALYTICS
     # ========================================================
 
     render_risk_analytics(inventory)
+
     st.divider()
+
+    # ========================================================
+    # LOCAL INSPECTION PRIORITY FILTER
+    # ========================================================
+
+    filtered_inventory = render_priority_filter(
+        inventory
+    )
+
+    st.divider()
+
+    # ========================================================
+    # FILTERED BUILDING RISK RANKING
+    # ========================================================
+
+    filtered_ids = filtered_inventory[
+        "building_id"
+    ]
+
+    ranking = portfolio_ranking.loc[
+        portfolio_ranking["building_id"].isin(
+            filtered_ids
+        )
+    ].copy()
+
+    st.caption(
+        "Building lists reflect the local inspection "
+        "priority filter. Selected and global risk ranks "
+        "retain their original portfolio positions."
+    )
 
     render_inspection_ranking(ranking)
 
     st.divider()
 
     # ========================================================
-    # DATA QUALITY REVIEW
+    # FILTERED DATA QUALITY REVIEW
     # ========================================================
 
-    st.subheader("Buildings Requiring Data Review")
+    st.subheader(
+        "Buildings Requiring Data Review"
+    )
 
-    unscored = inventory.loc[
-        inventory["composite_risk_score"].isna()
-    ]
+    st.caption(
+        "Unscored buildings matching the local "
+        "inspection priority filter."
+    )
 
-    if unscored.empty:
+    unscored = filtered_inventory.loc[
+        filtered_inventory[
+            "composite_risk_score"
+        ].isna()
+    ].copy()
+
+    if filtered_inventory.empty:
 
         st.info(
-            "All selected buildings have available risk scores."
+            "No buildings match the selected "
+            "inspection priority categories."
+        )
+
+    elif unscored.empty:
+
+        st.info(
+            "No unscored buildings match the "
+            "current inspection priority filter."
         )
 
     else:
@@ -182,55 +242,63 @@ def render():
             "primaryspaceusage",
             "inspection_priority",
             "risk_assessment_status",
-            "assessment_limitation"
+            "assessment_limitation",
         ]
 
         st.caption(
             f"{len(unscored):,} "
             f"{'building requires' if len(unscored) == 1 else 'buildings require'} "
-            "data review "
-            "before a composite risk score can be assigned."
+            "data review before a composite risk "
+            "score can be assigned."
         )
 
         st.dataframe(
             unscored[review_columns],
             width="stretch",
             hide_index=True,
-            height=min(450, 36 + 35 * len(unscored)),
+            height=min(
+                450,
+                36 + 35 * len(unscored)
+            ),
             column_config={
+
                 "building_id":
                     st.column_config.TextColumn(
                         "Building ID",
-                        width="medium"
+                        width="medium",
                     ),
 
                 "site_id":
                     st.column_config.TextColumn(
-                        "Site"
+                        "Site",
                     ),
 
                 "primaryspaceusage":
                     st.column_config.TextColumn(
-                        "Building Type"
+                        "Building Type",
                     ),
 
                 "inspection_priority":
                     st.column_config.TextColumn(
-                        "Inspection Priority"
+                        "Inspection Priority",
                     ),
 
                 "risk_assessment_status":
                     st.column_config.TextColumn(
-                        "Assessment Status"
+                        "Assessment Status",
                     ),
 
                 "assessment_limitation":
                     st.column_config.TextColumn(
                         "Assessment Limitation",
-                        width="large"
+                        width="large",
                     ),
-            }
+            },
         )
+
+    # ========================================================
+    # ENGINEERING DISCLAIMER
+    # ========================================================
 
     st.warning(
         "Risk scores represent relative engineering inspection "
