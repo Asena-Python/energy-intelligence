@@ -157,3 +157,53 @@ def get_building_risk_details(building_id):
         )
 
     return building.iloc[0].to_dict()
+
+
+# ============================================================
+# SELECTED BUILDING INSPECTION RANKING
+# ============================================================
+
+def get_selected_inspection_ranking(inventory):
+    """Rank scored buildings within the selected portfolio."""
+
+    required_columns = [
+        "building_id",
+        "global_risk_rank",
+        "composite_risk_score",
+        "inspection_priority",
+    ]
+
+    missing_columns = [
+        col for col in required_columns
+        if col not in inventory.columns
+    ]
+
+    if missing_columns:
+        raise ValueError(
+            f"Missing ranking columns: {missing_columns}"
+        )
+
+    if inventory["building_id"].isna().any():
+        raise ValueError("Missing building IDs detected.")
+
+    if inventory["building_id"].duplicated().any():
+        raise ValueError("Duplicate building IDs detected.")
+
+    ranking = get_inspection_ranking(inventory)
+
+    if not ranking["composite_risk_score"].between(0, 100).all():
+        raise ValueError("Invalid composite risk scores.")
+
+    if ranking["global_risk_rank"].isna().any():
+        raise ValueError("Missing global risk ranks.")
+
+    if ranking["global_risk_rank"].duplicated().any():
+        raise ValueError("Duplicate global risk ranks.")
+
+    ranking.insert(
+        0,
+        "selected_risk_rank",
+        range(1, len(ranking) + 1)
+    )
+
+    return ranking

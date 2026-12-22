@@ -1,9 +1,11 @@
 import streamlit as st
 
+from app.inspection_components import render_inspection_ranking
+
 from app.risk_service import (
     get_filtered_risk_inventory,
     calculate_risk_kpis,
-    get_inspection_ranking
+    get_selected_inspection_ranking
 )
 
 
@@ -46,7 +48,7 @@ def render():
 
             kpis = calculate_risk_kpis(inventory)
 
-            ranking = get_inspection_ranking(inventory)
+            ranking = get_selected_inspection_ranking(inventory)
 
     except Exception as error:
         st.error(f"Risk assessment could not be loaded: {error}")
@@ -148,36 +150,7 @@ def render():
     # BUILDING RISK RANKING
     # ========================================================
 
-    st.subheader("Building Risk Ranking")
-
-    if ranking.empty:
-
-        st.info(
-            "No risk scores available for the selected buildings."
-        )
-
-    else:
-
-        ranking_columns = [
-            "global_risk_rank",
-            "building_id",
-            "site_id",
-            "primaryspaceusage",
-            "composite_risk_score",
-            "inspection_priority",
-            "primary_risk_driver"
-        ]
-
-        st.dataframe(
-            ranking[ranking_columns],
-            use_container_width=True,
-            hide_index=True
-        )
-
-        st.caption(
-            "Original global risk ranks are preserved. "
-            "Buildings are ordered by composite risk score."
-        )
+    render_inspection_ranking(ranking)
 
     st.divider()
 
@@ -208,10 +181,51 @@ def render():
             "assessment_limitation"
         ]
 
+        st.caption(
+            f"{len(unscored):,} "
+            f"{'building requires' if len(unscored) == 1 else 'buildings require'} "
+            "data review "
+            "before a composite risk score can be assigned."
+        )
+
         st.dataframe(
             unscored[review_columns],
-            use_container_width=True,
-            hide_index=True
+            width="stretch",
+            hide_index=True,
+            height=min(450, 36 + 35 * len(unscored)),
+            column_config={
+                "building_id":
+                    st.column_config.TextColumn(
+                        "Building ID",
+                        width="medium"
+                    ),
+
+                "site_id":
+                    st.column_config.TextColumn(
+                        "Site"
+                    ),
+
+                "primaryspaceusage":
+                    st.column_config.TextColumn(
+                        "Building Type"
+                    ),
+
+                "inspection_priority":
+                    st.column_config.TextColumn(
+                        "Inspection Priority"
+                    ),
+
+                "risk_assessment_status":
+                    st.column_config.TextColumn(
+                        "Assessment Status"
+                    ),
+
+                "assessment_limitation":
+                    st.column_config.TextColumn(
+                        "Assessment Limitation",
+                        width="large"
+                    ),
+            }
         )
 
     st.warning(
