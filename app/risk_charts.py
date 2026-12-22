@@ -501,7 +501,7 @@ def create_risk_composition_chart(inventory, max_buildings=20):
             orientation="h",
             name="Operational Contribution",
             marker={
-                "color": "#F97316",
+                "color": "#38D9A9",
                 "line": {
                     "color": "#172233",
                     "width": 1

@@ -10,6 +10,11 @@ from app.risk_analytics_components import (
     render_risk_analytics,
 )
 
+from app.risk_driver_components import (
+    render_portfolio_risk_drivers,
+    render_building_risk_drivers,
+)
+
 from app.priority_components import (
     render_priority_distribution,
     render_priority_assessment_summary,
@@ -168,6 +173,14 @@ def render():
     st.divider()
 
     # ========================================================
+    # PORTFOLIO ENERGY RISK DRIVERS
+    # ========================================================
+
+    render_portfolio_risk_drivers(inventory)
+
+    st.divider()
+
+    # ========================================================
     # LOCAL INSPECTION PRIORITY FILTER
     # ========================================================
 
@@ -198,6 +211,19 @@ def render():
     )
 
     render_inspection_ranking(ranking)
+
+    st.divider()
+
+    # ========================================================
+    # BUILDING-LEVEL ENERGY RISK DRIVERS
+    # ========================================================
+
+    st.caption(
+        "Building-level risk driver analysis reflects "
+        "the local inspection priority filter."
+    )
+
+    render_building_risk_drivers(filtered_inventory)
 
     st.divider()
 
