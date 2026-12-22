@@ -115,7 +115,6 @@ def filter_valid_targets(data):
         & np.isfinite(target)
         & (target >= 0)
         & data["electricity_imputed_flag"].eq(False)
-        & data["missing_timestamp_flag"].eq(False)
     )
 
     return data.loc[valid_mask].copy()

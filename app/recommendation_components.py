@@ -353,6 +353,8 @@ from app.recommendation_service import (
 def render_building_recommendation_cards(
     inventory,
     building_id,
+    *,
+    show_summary=True,
 ):
     """Render engineering actions for a selected building."""
 
@@ -365,43 +367,44 @@ def render_building_recommendation_cards(
         inventory["building_id"].eq(building_id)
     ].iloc[0]
 
-    st.markdown(f"### {building_id}")
+    if show_summary:
+        st.markdown(f"### {building_id}")
 
-    st.caption(
-        f"{building['site_id']} | "
-        f"{building['primaryspaceusage']}"
-    )
-
-    columns = st.columns(3)
-
-    with columns[0]:
-
-        st.metric(
-            "Composite Risk Score",
-            format_recommendation_value(
-                building["composite_risk_score"],
-                decimals=2,
-            ),
+        st.caption(
+            f"{building['site_id']} | "
+            f"{building['primaryspaceusage']}"
         )
 
-    with columns[1]:
+        columns = st.columns(3)
 
-        st.metric(
-            "Inspection Priority",
-            building["inspection_priority"],
+        with columns[0]:
+
+            st.metric(
+                "Composite Risk Score",
+                format_recommendation_value(
+                    building["composite_risk_score"],
+                    decimals=2,
+                ),
+            )
+
+        with columns[1]:
+
+            st.metric(
+                "Inspection Priority",
+                building["inspection_priority"],
+            )
+
+        with columns[2]:
+
+            st.metric(
+                "Recommended Actions",
+                format_recommendation_value(len(actions)),
+            )
+
+        st.caption(
+            f"Assessment Status: "
+            f"{building['risk_assessment_status']}"
         )
-
-    with columns[2]:
-
-        st.metric(
-            "Recommended Actions",
-            format_recommendation_value(len(actions)),
-        )
-
-    st.caption(
-        f"Assessment Status: "
-        f"{building['risk_assessment_status']}"
-    )
 
     if pd.isna(building["composite_risk_score"]):
 

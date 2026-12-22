@@ -229,7 +229,7 @@ with st.sidebar:
     st.button(
         "Reset Filters",
         on_click=reset_filters,
-        use_container_width=True
+        width="stretch"
     )
 
     st.divider()

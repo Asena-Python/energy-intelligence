@@ -194,7 +194,7 @@ def render():
                 ascending=[False, True]
             )
             .head(5000),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
@@ -235,7 +235,7 @@ def render():
             events[event_columns]
             .sort_values("event_start", ascending=False)
             .head(5000),
-            use_container_width=True,
+            width="stretch",
             hide_index=True
         )
 
