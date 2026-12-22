@@ -2,6 +2,12 @@
 
 import streamlit as st
 
+from app.export_components import render_csv_download
+from app.risk_export_service import (
+    create_risk_driver_export,
+    create_building_recommendation_export,
+)
+
 from app.building_risk_components import (
     render_building_risk_assessment,
 )
@@ -153,6 +159,49 @@ def render_building_risk_analysis(inventory, detail):
         "Engineering verification is required before "
         "implementing corrective actions."
     )
+
+    with st.expander("Export Risk & Engineering Assessment"):
+
+        st.caption(
+            "Historical risk assessment and engineering "
+            "recommendations for the selected building."
+        )
+
+        driver_payload = create_risk_driver_export(
+            inventory,
+            building_id,
+        )
+
+        recommendation_payload = (
+            create_building_recommendation_export(
+                inventory,
+                building_id,
+            )
+        )
+
+        col1, col2 = st.columns(2)
+
+        with col1:
+
+            render_csv_download(
+                payload=driver_payload,
+                label="Download Risk Drivers CSV",
+                key="download_detail_risk_drivers",
+            )
+
+        with col2:
+
+            render_csv_download(
+                payload=recommendation_payload,
+                label="Download Engineering Recommendations CSV",
+                key="download_detail_recommendations",
+            )
+
+        st.caption(
+            "Historical assessment results are independent "
+            "of the selected operational date range. "
+            "Engineering recommendations require verification."
+        )
 
     return {
         "building_id": building_id,

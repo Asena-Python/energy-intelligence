@@ -5,6 +5,11 @@ Executive Overview Page
 
 import streamlit as st
 
+from app.export_components import render_csv_download
+from app.performance_export_service import (
+    create_building_performance_export,
+)
+
 from app.data_loader import calculate_portfolio_kpis
 
 from app.performance_components import (
@@ -133,6 +138,27 @@ def render():
     render_performance_comparisons(
         building_ids=building_ids
     )
+
+    with st.expander("Export Portfolio Building Performance"):
+
+        st.caption(
+            "Historical energy performance for the selected "
+            "portfolio. Sidebar building filters are applied. "
+            "Independent of the operational date range."
+        )
+
+        performance_payload = create_building_performance_export(
+            building_ids=building_ids,
+            site_id=filters.get("site"),
+            building_id=filters.get("building"),
+        )
+
+        render_csv_download(
+            payload=performance_payload,
+            label="Download Portfolio Building Performance CSV",
+            key="download_overview_portfolio_performance",
+        )
+
 
     st.divider()
 

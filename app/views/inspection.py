@@ -2,6 +2,13 @@
 
 import streamlit as st
 
+from app.export_components import render_csv_download
+from app.risk_export_service import (
+    create_risk_ranking_export,
+    create_inspection_action_plan_export,
+    create_data_quality_action_plan_export,
+)
+
 from app.inspection_components import (
     render_inspection_ranking,
 )
@@ -264,6 +271,60 @@ def render():
     )
 
     render_recommendation_action_plans(filtered_inventory)
+
+    st.divider()
+
+    with st.expander("Export Inspection & Engineering Action Plans"):
+
+        st.caption(
+            "Historical risk assessment exports. "
+            "Sidebar filters and selected inspection "
+            "priority filters are applied."
+        )
+
+        ranking_payload = create_risk_ranking_export(
+            filtered_inventory
+        )
+
+        inspection_payload = create_inspection_action_plan_export(
+            filtered_inventory
+        )
+
+        quality_payload = create_data_quality_action_plan_export(
+            filtered_inventory
+        )
+
+        col1, col2, col3 = st.columns(3)
+
+        with col1:
+
+            render_csv_download(
+                payload=ranking_payload,
+                label="Download Inspection Ranking CSV",
+                key="download_inspection_ranking",
+            )
+
+        with col2:
+
+            render_csv_download(
+                payload=inspection_payload,
+                label="Download Inspection Action Plan CSV",
+                key="download_inspection_action_plan",
+            )
+
+        with col3:
+
+            render_csv_download(
+                payload=quality_payload,
+                label="Download Data Quality Action Plan CSV",
+                key="download_inspection_data_quality_plan",
+            )
+
+        st.caption(
+            "Inspection priorities are relative engineering "
+            "assessment results and require on-site verification."
+        )
+
 
     st.divider()
 

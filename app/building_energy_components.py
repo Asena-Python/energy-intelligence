@@ -4,6 +4,11 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
+from app.export_components import render_csv_download
+from app.performance_export_service import (
+    create_building_performance_export,
+)
+
 from app.building_detail_components import (
     format_building_value,
     format_building_text,
@@ -604,6 +609,29 @@ def render_building_energy_performance(detail):
             + ". Interpret historical energy indicators "
             "with caution and verify meter data before "
             "confirming engineering conclusions."
+        )
+
+    with st.expander("Export Building Performance"):
+
+        st.caption(
+            "Historical energy performance indicators. "
+            "Independent of the selected operational date range."
+        )
+
+        payload = create_building_performance_export(
+            building_ids=[building_id],
+            building_id=building_id,
+            site_id=detail["profile"]["site_id"],
+        )
+
+        render_csv_download(
+            payload=payload,
+            label="Download Building Performance CSV",
+            key="download_detail_building_performance",
+            help_text=(
+                "Download historical energy performance "
+                "for the selected building."
+            ),
         )
 
     intensity_tab, demand_tab, indicators_tab = st.tabs([
