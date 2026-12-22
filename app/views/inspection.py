@@ -25,6 +25,12 @@ from app.priority_filter_components import (
     render_priority_filter,
 )
 
+from app.recommendation_components import (
+    render_portfolio_recommendations,
+    render_building_recommendations,
+    render_recommendation_action_plans,
+)
+
 from app.risk_service import (
     get_filtered_risk_inventory,
     calculate_risk_kpis,
@@ -181,6 +187,14 @@ def render():
     st.divider()
 
     # ========================================================
+    # PORTFOLIO ENGINEERING RECOMMENDATIONS
+    # ========================================================
+
+    render_portfolio_recommendations(inventory)
+
+    st.divider()
+
+    # ========================================================
     # LOCAL INSPECTION PRIORITY FILTER
     # ========================================================
 
@@ -228,99 +242,30 @@ def render():
     st.divider()
 
     # ========================================================
-    # FILTERED DATA QUALITY REVIEW
+    # BUILDING ENGINEERING RECOMMENDATIONS
     # ========================================================
 
-    st.subheader(
-        "Buildings Requiring Data Review"
+    st.caption(
+        "Building engineering recommendations reflect "
+        "the local inspection priority filter."
     )
+
+    render_building_recommendations(filtered_inventory)
+
+    st.divider()
+
+    # ========================================================
+    # ENGINEERING INSPECTION ACTION PLANS
+    # ========================================================
 
     st.caption(
-        "Unscored buildings matching the local "
-        "inspection priority filter."
+        "Action plans reflect the local inspection "
+        "priority filter."
     )
 
-    unscored = filtered_inventory.loc[
-        filtered_inventory[
-            "composite_risk_score"
-        ].isna()
-    ].copy()
+    render_recommendation_action_plans(filtered_inventory)
 
-    if filtered_inventory.empty:
-
-        st.info(
-            "No buildings match the selected "
-            "inspection priority categories."
-        )
-
-    elif unscored.empty:
-
-        st.info(
-            "No unscored buildings match the "
-            "current inspection priority filter."
-        )
-
-    else:
-
-        review_columns = [
-            "building_id",
-            "site_id",
-            "primaryspaceusage",
-            "inspection_priority",
-            "risk_assessment_status",
-            "assessment_limitation",
-        ]
-
-        st.caption(
-            f"{len(unscored):,} "
-            f"{'building requires' if len(unscored) == 1 else 'buildings require'} "
-            "data review before a composite risk "
-            "score can be assigned."
-        )
-
-        st.dataframe(
-            unscored[review_columns],
-            width="stretch",
-            hide_index=True,
-            height=min(
-                450,
-                36 + 35 * len(unscored)
-            ),
-            column_config={
-
-                "building_id":
-                    st.column_config.TextColumn(
-                        "Building ID",
-                        width="medium",
-                    ),
-
-                "site_id":
-                    st.column_config.TextColumn(
-                        "Site",
-                    ),
-
-                "primaryspaceusage":
-                    st.column_config.TextColumn(
-                        "Building Type",
-                    ),
-
-                "inspection_priority":
-                    st.column_config.TextColumn(
-                        "Inspection Priority",
-                    ),
-
-                "risk_assessment_status":
-                    st.column_config.TextColumn(
-                        "Assessment Status",
-                    ),
-
-                "assessment_limitation":
-                    st.column_config.TextColumn(
-                        "Assessment Limitation",
-                        width="large",
-                    ),
-            },
-        )
+    st.divider()
 
     # ========================================================
     # ENGINEERING DISCLAIMER
