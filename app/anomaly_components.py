@@ -16,12 +16,9 @@ from app.event_charts import (
     create_anomaly_event_timeline
 )
 
+from app.chart_config import PLOTLY_CONFIG, apply_chart_style
 
-PLOTLY_CONFIG = {
-    "displaylogo": False,
-    "scrollZoom": True,
-    "responsive": True
-}
+
 
 
 # ========================================================
@@ -85,6 +82,7 @@ def render_anomaly_visualizations(
             )
         )
 
+        apply_chart_style(severity_fig)
         st.plotly_chart(
             severity_fig,
             width="stretch",
@@ -155,6 +153,7 @@ def render_anomaly_visualizations(
                 )
             )
 
+            apply_chart_style(consumption_fig)
             st.plotly_chart(
                 consumption_fig,
                 width="stretch",
@@ -215,6 +214,7 @@ def render_anomaly_visualizations(
                 )
             )
 
+            apply_chart_style(residual_fig)
             st.plotly_chart(
                 residual_fig,
                 width="stretch",
@@ -340,6 +340,7 @@ def render_anomaly_visualizations(
                 )
             )
 
+            apply_chart_style(timeline_fig)
             st.plotly_chart(
                 timeline_fig,
                 width="stretch",

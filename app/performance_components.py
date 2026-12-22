@@ -20,16 +20,13 @@ from app.anomaly_comparison_charts import (
     create_anomaly_comparison_chart
 )
 
+from app.chart_config import PLOTLY_CONFIG, apply_chart_style
+
 
 # ========================================================
 # CHART CONFIGURATION
 # ========================================================
 
-PLOTLY_CONFIG = {
-    "displaylogo": False,
-    "scrollZoom": True,
-    "responsive": True
-}
 
 
 # ========================================================
@@ -130,6 +127,7 @@ def render_comparison_chart(
             )
 
 
+    apply_chart_style(fig)
     st.plotly_chart(
         fig,
         width="stretch",

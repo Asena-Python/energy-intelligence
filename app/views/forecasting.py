@@ -11,6 +11,8 @@ from app.charts import (
     create_hourly_load_profile_chart
 )
 
+from app.chart_config import PLOTLY_CONFIG, apply_chart_style
+
 
 def render():
 
@@ -178,16 +180,13 @@ def render():
             results
         )
 
+        apply_chart_style(comparison_chart)
         st.plotly_chart(
             comparison_chart,
             width="stretch",
             key="actual_vs_predicted_chart",
             theme=None,
-            config={
-                "displaylogo": False,
-                "scrollZoom": True,
-                "responsive": True
-            }
+            config=PLOTLY_CONFIG
         )
 
         st.caption(
@@ -250,16 +249,13 @@ def render():
             results
         )
 
+        apply_chart_style(forecast_chart)
         st.plotly_chart(
             forecast_chart,
             width="stretch",
             key="energy_forecast_profile_chart",
             theme=None,
-            config={
-                "displaylogo": False,
-                "scrollZoom": True,
-                "responsive": True
-            }
+            config=PLOTLY_CONFIG
         )
 
         st.caption(
@@ -390,16 +386,13 @@ def render():
             load_profile
         )
 
+        apply_chart_style(profile_chart)
         st.plotly_chart(
             profile_chart,
             width="stretch",
             key="hourly_building_load_profile_chart",
             theme=None,
-            config={
-                "displaylogo": False,
-                "scrollZoom": True,
-                "responsive": True
-            }
+            config=PLOTLY_CONFIG
         )
 
         if weekday_count == 0 or weekend_count == 0:
