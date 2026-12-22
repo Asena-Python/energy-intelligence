@@ -7,6 +7,10 @@ import streamlit as st
 
 from app.data_loader import calculate_portfolio_kpis
 
+from app.performance_components import (
+    render_performance_comparisons
+)
+
 
 def render():
 
@@ -117,6 +121,17 @@ def render():
         "Portfolio KPIs respond to site, building type and "
         "building filters. Date-specific calculations are "
         "not yet enabled."
+    )
+
+    st.divider()
+
+
+    # ========================================================
+    # BUILDING PERFORMANCE COMPARISONS
+    # ========================================================
+
+    render_performance_comparisons(
+        building_ids=building_ids
     )
 
     st.divider()
