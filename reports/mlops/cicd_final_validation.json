@@ -1,0 +1,688 @@
+{
+  "workflow": "Energy Intelligence CI",
+  "verified_runs": 3,
+  "successful_runs": 3,
+  "successful_jobs": 6,
+  "local_independent_tests": 1506,
+  "local_coverage_pct": 99.7,
+  "minimum_coverage_pct": 99,
+  "remote_execution_verified": true,
+  "automatic_deployment_enabled": false,
+  "runs": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-23T20:59:48Z",
+      "databaseId": 51436834202,
+      "headSha": "1f9872d4ef6d8fc11a54842f51d3191fbfd4daf2",
+      "jobs": [
+        {
+          "completedAt": "2026-12-23T21:02:42Z",
+          "conclusion": "success",
+          "databaseId": 158943772423,
+          "name": "Automated Tests and Coverage",
+          "startedAt": "2026-12-23T20:59:51Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T20:59:53Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T20:59:52Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T20:59:57Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T20:59:53Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:00:07Z",
+              "conclusion": "success",
+              "name": "Set up Python",
+              "number": 3,
+              "startedAt": "2026-12-23T20:59:57Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:00:30Z",
+              "conclusion": "success",
+              "name": "Install system dependencies",
+              "number": 4,
+              "startedAt": "2026-12-23T21:00:07Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:01:32Z",
+              "conclusion": "success",
+              "name": "Install Python dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:00:30Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:01:32Z",
+              "conclusion": "success",
+              "name": "Verify independent test environment",
+              "number": 6,
+              "startedAt": "2026-12-23T21:01:32Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:35Z",
+              "conclusion": "success",
+              "name": "Execute independent tests",
+              "number": 7,
+              "startedAt": "2026-12-23T21:01:32Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:35Z",
+              "conclusion": "success",
+              "name": "Verify test execution accounting",
+              "number": 8,
+              "startedAt": "2026-12-23T21:02:35Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:36Z",
+              "conclusion": "success",
+              "name": "Upload test reports",
+              "number": 9,
+              "startedAt": "2026-12-23T21:02:35Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:39Z",
+              "conclusion": "success",
+              "name": "Post Set up Python",
+              "number": 17,
+              "startedAt": "2026-12-23T21:02:36Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:40Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 18,
+              "startedAt": "2026-12-23T21:02:39Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:40Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 19,
+              "startedAt": "2026-12-23T21:02:40Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51436834202/job/158943772423"
+        },
+        {
+          "completedAt": "2026-12-23T21:04:06Z",
+          "conclusion": "success",
+          "databaseId": 158945694558,
+          "name": "Docker Build Validation",
+          "startedAt": "2026-12-23T21:02:44Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T21:02:46Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T21:02:45Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:49Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T21:02:46Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:02:49Z",
+              "conclusion": "success",
+              "name": "Validate Docker Compose",
+              "number": 3,
+              "startedAt": "2026-12-23T21:02:49Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:03:59Z",
+              "conclusion": "success",
+              "name": "Build runtime image",
+              "number": 4,
+              "startedAt": "2026-12-23T21:02:49Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:00Z",
+              "conclusion": "success",
+              "name": "Validate runtime dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:03:59Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:02Z",
+              "conclusion": "success",
+              "name": "Validate runtime imports",
+              "number": 6,
+              "startedAt": "2026-12-23T21:04:00Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "Validate non-root execution",
+              "number": 7,
+              "startedAt": "2026-12-23T21:04:02Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "Validate excluded resources",
+              "number": 8,
+              "startedAt": "2026-12-23T21:04:03Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "Inspect image",
+              "number": 9,
+              "startedAt": "2026-12-23T21:04:03Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "CI completion",
+              "number": 10,
+              "startedAt": "2026-12-23T21:04:03Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 20,
+              "startedAt": "2026-12-23T21:04:03Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:04:03Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 21,
+              "startedAt": "2026-12-23T21:04:03Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51436834202/job/158945694558"
+        }
+      ],
+      "status": "completed",
+      "updatedAt": "2026-12-23T21:04:06Z",
+      "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51436834202"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-23T21:04:53Z",
+      "databaseId": 51437820458,
+      "headSha": "e8a1a218e8a2df7709d493f714ad690d60d3b166",
+      "jobs": [
+        {
+          "completedAt": "2026-12-23T21:07:18Z",
+          "conclusion": "success",
+          "databaseId": 158947122876,
+          "name": "Automated Tests and Coverage",
+          "startedAt": "2026-12-23T21:04:56Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T21:04:59Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T21:04:57Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:05:05Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T21:04:59Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:05:15Z",
+              "conclusion": "success",
+              "name": "Set up Python",
+              "number": 3,
+              "startedAt": "2026-12-23T21:05:05Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:05:48Z",
+              "conclusion": "success",
+              "name": "Install system dependencies",
+              "number": 4,
+              "startedAt": "2026-12-23T21:05:15Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:06:28Z",
+              "conclusion": "success",
+              "name": "Install Python dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:05:48Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:06:28Z",
+              "conclusion": "success",
+              "name": "Verify independent test environment",
+              "number": 6,
+              "startedAt": "2026-12-23T21:06:28Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:15Z",
+              "conclusion": "success",
+              "name": "Execute independent tests",
+              "number": 7,
+              "startedAt": "2026-12-23T21:06:28Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:15Z",
+              "conclusion": "success",
+              "name": "Verify test execution accounting",
+              "number": 8,
+              "startedAt": "2026-12-23T21:07:15Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:16Z",
+              "conclusion": "success",
+              "name": "Upload test reports",
+              "number": 9,
+              "startedAt": "2026-12-23T21:07:15Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:16Z",
+              "conclusion": "success",
+              "name": "Post Set up Python",
+              "number": 17,
+              "startedAt": "2026-12-23T21:07:16Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:17Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 18,
+              "startedAt": "2026-12-23T21:07:16Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:17Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 19,
+              "startedAt": "2026-12-23T21:07:17Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51437820458/job/158947122876"
+        },
+        {
+          "completedAt": "2026-12-23T21:08:58Z",
+          "conclusion": "success",
+          "databaseId": 158948711396,
+          "name": "Docker Build Validation",
+          "startedAt": "2026-12-23T21:07:20Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T21:07:22Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T21:07:21Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:26Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T21:07:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:07:29Z",
+              "conclusion": "success",
+              "name": "Validate Docker Compose",
+              "number": 3,
+              "startedAt": "2026-12-23T21:07:26Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:49Z",
+              "conclusion": "success",
+              "name": "Build runtime image",
+              "number": 4,
+              "startedAt": "2026-12-23T21:07:29Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:51Z",
+              "conclusion": "success",
+              "name": "Validate runtime dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:08:49Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:54Z",
+              "conclusion": "success",
+              "name": "Validate runtime imports",
+              "number": 6,
+              "startedAt": "2026-12-23T21:08:51Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:55Z",
+              "conclusion": "success",
+              "name": "Validate non-root execution",
+              "number": 7,
+              "startedAt": "2026-12-23T21:08:54Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:56Z",
+              "conclusion": "success",
+              "name": "Validate excluded resources",
+              "number": 8,
+              "startedAt": "2026-12-23T21:08:55Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:56Z",
+              "conclusion": "success",
+              "name": "Inspect image",
+              "number": 9,
+              "startedAt": "2026-12-23T21:08:56Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:56Z",
+              "conclusion": "success",
+              "name": "CI completion",
+              "number": 10,
+              "startedAt": "2026-12-23T21:08:56Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:57Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 20,
+              "startedAt": "2026-12-23T21:08:56Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:08:57Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 21,
+              "startedAt": "2026-12-23T21:08:57Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51437820458/job/158948711396"
+        }
+      ],
+      "status": "completed",
+      "updatedAt": "2026-12-23T21:08:59Z",
+      "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51437820458"
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-23T21:09:53Z",
+      "databaseId": 51438774136,
+      "headSha": "7d2f1dfbd9934ed1fccdf5cce8801d26511d1846",
+      "jobs": [
+        {
+          "completedAt": "2026-12-23T21:12:52Z",
+          "conclusion": "success",
+          "databaseId": 158950384311,
+          "name": "Automated Tests and Coverage",
+          "startedAt": "2026-12-23T21:09:56Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T21:09:59Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T21:09:58Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:10:02Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T21:09:59Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:10:16Z",
+              "conclusion": "success",
+              "name": "Set up Python",
+              "number": 3,
+              "startedAt": "2026-12-23T21:10:02Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:10:36Z",
+              "conclusion": "success",
+              "name": "Install system dependencies",
+              "number": 4,
+              "startedAt": "2026-12-23T21:10:16Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:11:32Z",
+              "conclusion": "success",
+              "name": "Install Python dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:10:36Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:11:32Z",
+              "conclusion": "success",
+              "name": "Verify independent test environment",
+              "number": 6,
+              "startedAt": "2026-12-23T21:11:32Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:46Z",
+              "conclusion": "success",
+              "name": "Execute independent tests",
+              "number": 7,
+              "startedAt": "2026-12-23T21:11:32Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:46Z",
+              "conclusion": "success",
+              "name": "Verify test execution accounting",
+              "number": 8,
+              "startedAt": "2026-12-23T21:12:46Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:48Z",
+              "conclusion": "success",
+              "name": "Upload test reports",
+              "number": 9,
+              "startedAt": "2026-12-23T21:12:46Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:48Z",
+              "conclusion": "success",
+              "name": "Post Set up Python",
+              "number": 17,
+              "startedAt": "2026-12-23T21:12:48Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:49Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 18,
+              "startedAt": "2026-12-23T21:12:48Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:12:49Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 19,
+              "startedAt": "2026-12-23T21:12:49Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51438774136/job/158950384311"
+        },
+        {
+          "completedAt": "2026-12-23T21:14:26Z",
+          "conclusion": "success",
+          "databaseId": 158952326639,
+          "name": "Docker Build Validation",
+          "startedAt": "2026-12-23T21:12:55Z",
+          "status": "completed",
+          "steps": [
+            {
+              "completedAt": "2026-12-23T21:12:56Z",
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "startedAt": "2026-12-23T21:12:55Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:13:00Z",
+              "conclusion": "success",
+              "name": "Checkout repository",
+              "number": 2,
+              "startedAt": "2026-12-23T21:12:56Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:13:00Z",
+              "conclusion": "success",
+              "name": "Validate Docker Compose",
+              "number": 3,
+              "startedAt": "2026-12-23T21:13:00Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:17Z",
+              "conclusion": "success",
+              "name": "Build runtime image",
+              "number": 4,
+              "startedAt": "2026-12-23T21:13:00Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:19Z",
+              "conclusion": "success",
+              "name": "Validate runtime dependencies",
+              "number": 5,
+              "startedAt": "2026-12-23T21:14:17Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:22Z",
+              "conclusion": "success",
+              "name": "Validate runtime imports",
+              "number": 6,
+              "startedAt": "2026-12-23T21:14:19Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:22Z",
+              "conclusion": "success",
+              "name": "Validate non-root execution",
+              "number": 7,
+              "startedAt": "2026-12-23T21:14:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:22Z",
+              "conclusion": "success",
+              "name": "Validate excluded resources",
+              "number": 8,
+              "startedAt": "2026-12-23T21:14:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:22Z",
+              "conclusion": "success",
+              "name": "Inspect image",
+              "number": 9,
+              "startedAt": "2026-12-23T21:14:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:22Z",
+              "conclusion": "success",
+              "name": "CI completion",
+              "number": 10,
+              "startedAt": "2026-12-23T21:14:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:23Z",
+              "conclusion": "success",
+              "name": "Post Checkout repository",
+              "number": 20,
+              "startedAt": "2026-12-23T21:14:22Z",
+              "status": "completed"
+            },
+            {
+              "completedAt": "2026-12-23T21:14:23Z",
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 21,
+              "startedAt": "2026-12-23T21:14:23Z",
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51438774136/job/158952326639"
+        }
+      ],
+      "status": "completed",
+      "updatedAt": "2026-12-23T21:14:27Z",
+      "url": "https://github.com/Asena-Python/energy-intelligence/actions/runs/51438774136"
+    }
+  ]
+}

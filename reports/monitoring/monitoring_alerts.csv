@@ -1,0 +1,713 @@
+site_id,month,monitoring_type,feature,severity,calendar_context_required,recommended_action,automatic_retraining
+Cockatoo,2017-12,Data Quality,,Warning,False,Investigate data and operating context,False
+Crow,2017-11,Data Quality,,Critical,False,Investigate data and operating context,False
+Crow,2017-12,Data Quality,,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Data Quality,,Critical,False,Investigate data and operating context,False
+Bear,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bear,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bear,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bear,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bear,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bear,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Bear,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bear,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bear,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bear,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bear,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bear,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bear,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bear,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bear,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bear,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bobcat,2017-10,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Bobcat,2017-10,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bobcat,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bobcat,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bobcat,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bobcat,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bobcat,2017-11,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-11,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bobcat,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bobcat,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bobcat,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bobcat,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bobcat,2017-12,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Bobcat,2017-12,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Bull,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bull,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bull,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bull,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bull,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Bull,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bull,2017-11,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Bull,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Bull,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Bull,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Bull,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Bull,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Bull,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Bull,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Bull,2017-12,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Cockatoo,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Cockatoo,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Cockatoo,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Crow,2017-10,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,lag_168h,Warning,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_mean_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_max_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_std_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-10,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Crow,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Crow,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Crow,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Crow,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Crow,2017-11,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_mean_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_std_6h,Warning,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_max_6h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_std_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Crow,2017-11,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Crow,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Crow,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Crow,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Crow,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Crow,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Eagle,2017-10,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Eagle,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Eagle,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Eagle,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Eagle,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Eagle,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Eagle,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Eagle,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Eagle,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Eagle,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Eagle,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Eagle,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Eagle,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Eagle,2017-12,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Eagle,2017-12,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Fox,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Fox,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Fox,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Fox,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Fox,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Fox,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Fox,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Fox,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Fox,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Fox,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Fox,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Fox,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Fox,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Fox,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Fox,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Fox,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Gator,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Gator,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Gator,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Gator,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Gator,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Gator,2017-11,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-11,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Gator,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Gator,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Gator,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Gator,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Gator,2017-12,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,lag_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Gator,2017-12,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Hog,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Hog,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Hog,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Hog,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Hog,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Hog,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Hog,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Hog,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Hog,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Hog,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Hog,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Hog,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Hog,2017-12,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Lamb,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Lamb,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Lamb,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Lamb,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Lamb,2017-10,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_max_6h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-10,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Lamb,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Lamb,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Lamb,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Lamb,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Lamb,2017-11,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,lag_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_std_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-11,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Lamb,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Lamb,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Lamb,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Lamb,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Lamb,2017-12,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Moose,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Moose,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Moose,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Moose,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Moose,2017-10,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,lag_168h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-10,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Moose,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Moose,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Moose,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Moose,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Moose,2017-11,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_std_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-11,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Moose,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Moose,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Moose,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Moose,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Moose,2017-12,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_mean_6h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Moose,2017-12,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Mouse,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Mouse,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Mouse,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Mouse,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Mouse,2017-10,Feature Drift,lag_1h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,lag_3h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,lag_6h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,lag_12h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_std_6h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-10,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Mouse,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Mouse,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Mouse,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Mouse,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Mouse,2017-11,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_mean_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_std_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_max_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_std_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-11,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Mouse,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Mouse,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Mouse,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Mouse,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Mouse,2017-12,Feature Drift,lag_1h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_3h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_12h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_48h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,lag_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_mean_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_std_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_min_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_max_6h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_std_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_min_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_max_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Mouse,2017-12,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Panther,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Panther,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Panther,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Panther,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Panther,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Panther,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Panther,2017-11,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Panther,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Panther,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Panther,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Panther,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Panther,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Panther,2017-12,Feature Drift,rolling_mean_6h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_max_6h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Panther,2017-12,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Peacock,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Peacock,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Peacock,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Peacock,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Peacock,2017-10,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Peacock,2017-10,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-10,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Peacock,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Peacock,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Peacock,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Peacock,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Peacock,2017-11,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-11,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Peacock,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Peacock,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Peacock,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Peacock,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Peacock,2017-12,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Peacock,2017-12,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Rat,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Rat,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Rat,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Rat,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Rat,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Rat,2017-10,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Rat,2017-10,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-10,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-10,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Rat,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Rat,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Rat,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Rat,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Rat,2017-11,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-11,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Rat,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Rat,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Rat,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Rat,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Rat,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Rat,2017-12,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Rat,2017-12,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-12,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Rat,2017-12,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Rat,2017-12,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Robin,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Robin,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Robin,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Robin,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Robin,2017-10,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,rolling_min_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,intensity_lag_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Robin,2017-10,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Robin,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Robin,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Robin,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Robin,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Robin,2017-11,Feature Drift,lag_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,lag_48h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,lag_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_min_6h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_max_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,intensity_lag_1h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,intensity_lag_24h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,intensity_rolling_mean_24h,Critical,False,Investigate data and operating context,False
+Robin,2017-11,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Robin,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Robin,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Robin,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Robin,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Robin,2017-12,Feature Drift,rolling_std_6h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,intensity_lag_1h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,intensity_lag_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,intensity_lag_168h,Critical,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Robin,2017-12,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Shrew,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Shrew,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Shrew,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Shrew,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Shrew,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Shrew,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Shrew,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Shrew,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Shrew,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Shrew,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Shrew,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Shrew,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Shrew,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Shrew,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Shrew,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Shrew,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Swan,2017-10,Feature Drift,rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Swan,2017-10,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Swan,2017-10,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Swan,2017-10,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Swan,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Swan,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Swan,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Swan,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Swan,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Swan,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Swan,2017-11,Feature Drift,rolling_min_24h,Warning,False,Investigate data and operating context,False
+Swan,2017-11,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Swan,2017-11,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Swan,2017-11,Feature Drift,rolling_max_168h,Warning,False,Investigate data and operating context,False
+Swan,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Swan,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Swan,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Swan,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Swan,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Swan,2017-12,Feature Drift,rolling_std_24h,Warning,False,Investigate data and operating context,False
+Swan,2017-12,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Swan,2017-12,Feature Drift,rolling_min_168h,Critical,False,Investigate data and operating context,False
+Swan,2017-12,Feature Drift,rolling_max_168h,Critical,False,Investigate data and operating context,False
+Wolf,2017-10,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Wolf,2017-10,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Wolf,2017-10,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Wolf,2017-10,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Wolf,2017-10,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,day_of_month,Critical,False,Investigate data and operating context,False
+Wolf,2017-11,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Wolf,2017-11,Feature Drift,rolling_std_168h,Warning,False,Investigate data and operating context,False
+Wolf,2017-11,Feature Drift,intensity_rolling_mean_168h,Warning,False,Investigate data and operating context,False
+Wolf,2017-12,Feature Drift,month,Critical,True,Review expected calendar shift,False
+Wolf,2017-12,Feature Drift,quarter,Critical,True,Review expected calendar shift,False
+Wolf,2017-12,Feature Drift,day_of_year,Critical,True,Review expected calendar shift,False
+Wolf,2017-12,Feature Drift,month_sin,Critical,True,Review expected calendar shift,False
+Wolf,2017-12,Feature Drift,month_cos,Critical,True,Review expected calendar shift,False
+Wolf,2017-12,Feature Drift,rolling_std_168h,Critical,False,Investigate data and operating context,False
+Wolf,2017-12,Feature Drift,intensity_rolling_mean_24h,Warning,False,Investigate data and operating context,False
+Wolf,2017-12,Feature Drift,intensity_rolling_mean_168h,Critical,False,Investigate data and operating context,False
+Bull,2017-11,Model Performance,,Critical,False,Investigate data and operating context,False
+Lamb,2017-10,Model Performance,,Critical,False,Investigate data and operating context,False
+Lamb,2017-11,Model Performance,,Critical,False,Investigate data and operating context,False
+Lamb,2017-12,Model Performance,,Critical,False,Investigate data and operating context,False

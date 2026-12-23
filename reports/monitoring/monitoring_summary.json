@@ -1,0 +1,18 @@
+{
+  "execution_mode": "Historical Monitoring",
+  "sites": 19,
+  "monitoring_months": 3,
+  "feature_drift_evaluations": 2679,
+  "evaluated_predictions": 3345262,
+  "overall_mae": 6.233942135875892,
+  "overall_rmse": 61.53425563002628,
+  "total_alerts": 712,
+  "critical_alerts": 501,
+  "warning_alerts": 211,
+  "calendar_alerts": 285,
+  "critical_performance_windows": 4,
+  "insufficient_performance_windows": 4,
+  "visualizations": 8,
+  "live_monitoring": false,
+  "automatic_retraining": false
+}

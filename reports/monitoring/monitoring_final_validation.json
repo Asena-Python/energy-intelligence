@@ -1,0 +1,21 @@
+{
+  "monitoring_unit_tests_passed": 48,
+  "previous_independent_tests": 1506,
+  "total_independent_tests_passed": 1554,
+  "failed_tests": 0,
+  "deselected_tests": 11,
+  "warnings": 1,
+  "execution_seconds": 51.28,
+  "coverage_scope": [
+    "pipeline",
+    "api"
+  ],
+  "combined_coverage_pct": 99.7,
+  "minimum_required_coverage_pct": 99,
+  "monitoring_analysis_checks_passed": 20,
+  "reporting_checks_passed": 19,
+  "historical_monitoring": true,
+  "live_monitoring": false,
+  "automatic_retraining": false,
+  "validation_status": "PASSED"
+}
