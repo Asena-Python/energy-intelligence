@@ -1,0 +1,24 @@
+{
+  "deployment_mode": "Local Docker Compose",
+  "cloud_deployment": false,
+  "additional_hosting_cost": 0,
+  "services": [
+    "Streamlit",
+    "FastAPI",
+    "MLflow"
+  ],
+  "total_checks": 7,
+  "passed_checks": 7,
+  "checks": {
+    "api_health": true,
+    "api_readiness": true,
+    "api_documentation": true,
+    "api_model_info": true,
+    "api_pipeline_info": true,
+    "streamlit_health": true,
+    "mlflow_health": true
+  },
+  "public_access": false,
+  "production_ready": false,
+  "status": "PASSED"
+}
