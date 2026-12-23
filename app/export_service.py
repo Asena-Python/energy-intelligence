@@ -191,4 +191,5 @@ def create_csv_export(
         "column_count": len(prepared.columns),
         "size_bytes": len(csv_bytes),
         "is_empty": prepared.empty,
+        "export_dataframe": prepared,
     }

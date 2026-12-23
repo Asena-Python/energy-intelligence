@@ -45,12 +45,17 @@ def create_building_event_timeline(events):
                 x=(
                     selected["selected_duration_hours"]
                     * 3600000
-                ),
-                y=selected["event_id"].astype(str),
-                base=selected["selected_event_start"],
+                ).astype(float).tolist(),
+                y=selected["event_id"].astype(str).tolist(),
+                base=pd.to_datetime(
+                    selected["selected_event_start"]
+                ).dt.strftime("%Y-%m-%dT%H:%M:%S").tolist(),
                 orientation="h",
                 name=severity,
-                marker_color=SEVERITY_COLORS[severity],
+                marker=dict(
+                    color=SEVERITY_COLORS[severity],
+                    line=dict(width=0),
+                ),
                 customdata=selected[
                     [
                         "selected_duration_hours",

@@ -224,16 +224,16 @@ def create_anomaly_event_timeline(
 
         fig.add_trace(
             go.Bar(
-                x=severity_data["duration_ms"],
-                y=severity_data["event_label"],
-                base=severity_data["event_start"],
+                x=severity_data["duration_ms"].astype(float).tolist(),
+                y=severity_data["event_label"].astype(str).tolist(),
+                base=severity_data["event_start"].dt.strftime("%Y-%m-%dT%H:%M:%S").tolist(),
                 orientation="h",
                 name=severity,
                 marker=dict(
                     color=SEVERITY_COLORS[severity],
                     line=dict(
-                        color="#172233",
-                        width=1
+                        color=SEVERITY_COLORS[severity],
+                        width=0
                     )
                 ),
                 customdata=custom_data.to_numpy(),

@@ -1,6 +1,19 @@
-"""Reusable Streamlit CSV download components."""
+"""Reusable Streamlit CSV and Excel download components."""
 
 import streamlit as st
+
+from app.excel_export_service import (
+    dataframe_to_excel_bytes,
+    EXCEL_MIME_TYPE,
+)
+
+
+@st.cache_data(show_spinner=False, max_entries=32)
+def get_cached_excel_bytes(data):
+    """Reuse Excel files for unchanged export datasets."""
+
+    return dataframe_to_excel_bytes(data)
+
 
 
 def format_export_size(size_bytes):
@@ -21,7 +34,7 @@ def render_csv_download(
     key,
     help_text=None,
 ):
-    """Render a validated CSV download button."""
+    """Render validated CSV and Excel download buttons."""
 
     required = {
         "filename",
@@ -64,6 +77,34 @@ def render_csv_download(
         width="stretch",
         icon=":material/download:",
     )
+
+    if "export_dataframe" in payload:
+
+        excel_filename = (
+            payload["filename"].removesuffix(".csv")
+            + ".xlsx"
+        )
+
+        excel_bytes = (
+            b""
+            if payload["is_empty"]
+            else get_cached_excel_bytes(
+                payload["export_dataframe"]
+            )
+        )
+
+        st.download_button(
+            label="Download Excel (.xlsx)",
+            data=excel_bytes,
+            file_name=excel_filename,
+            mime=EXCEL_MIME_TYPE,
+            key=f"{key}_xlsx",
+            help="Download a formatted Excel workbook.",
+            disabled=payload["is_empty"],
+            on_click="ignore",
+            width="stretch",
+            icon=":material/download:",
+        )
 
     if payload["is_empty"]:
         st.caption("No records available for export.")
