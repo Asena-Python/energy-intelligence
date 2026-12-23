@@ -1,0 +1,110 @@
+name: energy-intelligence
+
+x-runtime: &runtime
+  image: energy-intelligence:1.0.0
+  init: true
+  environment:
+    PYTHONUNBUFFERED: "1"
+    PYTHONDONTWRITEBYTECODE: "1"
+    MLFLOW_TRACKING_URI: http://mlflow:5000
+    MLFLOW_REGISTRY_URI: http://mlflow:5000
+    OMP_NUM_THREADS: "4"
+    OPENBLAS_NUM_THREADS: "1"
+    MKL_NUM_THREADS: "1"
+
+services:
+  mlflow:
+    <<: *runtime
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command:
+      - mlflow
+      - server
+      - --backend-store-uri
+      - sqlite:////workspace/mlflow_storage/mlflow.db
+      - --serve-artifacts
+      - --artifacts-destination
+      - /workspace/mlflow_storage/artifacts
+      - --host
+      - 0.0.0.0
+      - --port
+      - "5000"
+      - --workers
+      - "1"
+      - --allowed-hosts
+      - "mlflow,mlflow:5000,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000"
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - ./mlflow_storage:/workspace/mlflow_storage
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=5)"
+      interval: 10s
+      timeout: 8s
+      retries: 12
+      start_period: 30s
+
+  api:
+    <<: *runtime
+    command:
+      - python
+      - -m
+      - uvicorn
+      - api.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --workers
+      - "1"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./data:/workspace/data:ro
+      - ./models:/workspace/models:ro
+    depends_on:
+      mlflow:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=5)"
+      interval: 10s
+      timeout: 8s
+      retries: 12
+      start_period: 60s
+
+  dashboard:
+    <<: *runtime
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - app/main.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+      - --browser.gatherUsageStats=false
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - ./data:/workspace/data:ro
+      - ./models:/workspace/models:ro
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=5)"
+      interval: 10s
+      timeout: 8s
+      retries: 12
+      start_period: 30s
