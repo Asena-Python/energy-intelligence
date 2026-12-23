@@ -16,3 +16,9 @@ models/forecasting/*
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+
+# Local MLOps runtime artifacts
+mlflow_storage/
+mlruns/
+mlartifacts/
+.pytest_cache/
