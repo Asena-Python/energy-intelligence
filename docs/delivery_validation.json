@@ -1,0 +1,16 @@
+{
+  "total_checks": 8,
+  "passed_checks": 8,
+  "checks": {
+    "readme_exists": true,
+    "technical_report_exists": true,
+    "user_guide_exists": true,
+    "demo_scenario_exists": true,
+    "mlops_validation_exists": true,
+    "monitoring_validation_exists": true,
+    "deployment_report_exists": true,
+    "all_documents_nonempty": true
+  },
+  "deployment": "Local Docker Compose",
+  "paid_cloud_required": false
+}
