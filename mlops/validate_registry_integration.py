@@ -24,10 +24,18 @@ from mlops.validate_model_registry import (
 )
 
 
+from mlops.legacy_guard import ensure_legacy_v1_workflow
+
+
 def validate_registry_integration():
     """Validate tracking, registry, inference and benchmark reports."""
 
     client = configure_mlflow()
+
+    ensure_legacy_v1_workflow(
+        client,
+        "validate_registry_integration",
+    )
 
     run = initialize_run()
 

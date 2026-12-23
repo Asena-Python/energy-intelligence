@@ -12,10 +12,18 @@ from mlops.initialize_run import initialize_run
 EXPECTED_RUN_ID = "2ea0672649e84e7ba3eb79481bf391f3"
 
 
+from mlops.legacy_guard import ensure_legacy_v1_workflow
+
+
 def finalize_mlflow_run():
     """Verify all completion requirements and finalize the run."""
 
     client = configure_mlflow()
+
+    ensure_legacy_v1_workflow(
+        client,
+        "finalize_mlflow_run",
+    )
 
     run = initialize_run()
     run_id = run.info.run_id

@@ -9,6 +9,12 @@ from src.forecasting import EnergyForecaster
 
 from mlops.registry_inference import RegistryForecaster
 
+from mlops.mlflow_config import (
+    PROJECT_ROOT,
+    configure_mlflow,
+    REGISTERED_MODEL_NAME,
+)
+
 from mlops.validate_model_registry import (
     prepare_registry_validation_data,
 )
@@ -17,7 +23,20 @@ from mlops.validate_model_registry import (
 def validate_inference_inputs():
     """Validate valid, malformed and incomplete model inputs."""
 
+    client = configure_mlflow()
+
+    expected_registry_version = str(
+        client.get_model_version_by_alias(
+            REGISTERED_MODEL_NAME,
+            "champion",
+        ).version
+    )
+
     registry = RegistryForecaster()
+
+    assert str(registry.registry_version) == (
+        expected_registry_version
+    )
     original = EnergyForecaster()
 
     inputs, _ = prepare_registry_validation_data()
@@ -263,7 +282,14 @@ def validate_inference_inputs():
     )
 
     checks["Model version remains unchanged"] = (
-        registry.get_model_info()["registry_version"] == "1"
+        str(registry.get_model_info()["registry_version"])
+        == expected_registry_version
+        and str(
+            client.get_model_version_by_alias(
+                REGISTERED_MODEL_NAME,
+                "champion",
+            ).version
+        ) == expected_registry_version
     )
 
     print("\n" + "=" * 65)
@@ -274,6 +300,7 @@ def validate_inference_inputs():
         print(f"{'PASS' if passed else 'FAIL'} | {name}")
 
     print("\nVALIDATION SUMMARY")
+    print("Registry version:", expected_registry_version)
     print(f"Sample records: {len(sample)}")
     print(f"Required features: {len(registry.feature_order)}")
     print(f"Numerical features: {len(registry.numerical_features)}")

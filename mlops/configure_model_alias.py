@@ -13,10 +13,18 @@ from mlops.initialize_run import initialize_run
 MODEL_ALIAS = "champion"
 
 
+from mlops.legacy_guard import ensure_legacy_v1_workflow
+
+
 def configure_model_alias():
     """Assign the selected model alias and document its metadata."""
 
     client = configure_mlflow()
+
+    ensure_legacy_v1_workflow(
+        client,
+        "configure_model_alias",
+    )
     run = initialize_run()
 
     versions = client.search_model_versions(

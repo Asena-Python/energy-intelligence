@@ -16,7 +16,11 @@ from mlops.validate_model_registry import (
     prepare_registry_validation_data,
 )
 
-from mlops.mlflow_config import PROJECT_ROOT
+from mlops.mlflow_config import (
+    PROJECT_ROOT,
+    configure_mlflow,
+    REGISTERED_MODEL_NAME,
+)
 
 
 BATCH_SIZES = (1, 24, 168, 1000, 2208, 10000)
@@ -151,6 +155,16 @@ def benchmark_model(model, inputs, expected):
 
 def validate_inference_performance():
     """Benchmark original and registered forecasting models."""
+
+    client = configure_mlflow()
+
+    expected_registry_version = str(
+        client.get_model_version_by_alias(
+            REGISTERED_MODEL_NAME,
+            "champion",
+        ).version
+    )
+
 
     print("\nLOADING ORIGINAL MODEL")
 
@@ -375,7 +389,14 @@ def validate_inference_performance():
         ),
 
         "Registry version preserved": (
-            registry.registry_version == "1"
+            str(registry.registry_version)
+            == expected_registry_version
+            and str(
+                client.get_model_version_by_alias(
+                    REGISTERED_MODEL_NAME,
+                    "champion",
+                ).version
+            ) == expected_registry_version
         ),
 
         "Application version preserved": (
@@ -392,6 +413,7 @@ def validate_inference_performance():
         print(f"{'PASS' if passed else 'FAIL'} | {name}")
 
     print("\nMODEL LOADING SUMMARY")
+    print("Registry version:", expected_registry_version)
 
     for name, result in [
         ("Original", original_loading),
@@ -447,12 +469,18 @@ def validate_inference_performance():
 
     performance_path = (
         report_dir
-        / "inference_performance_validation.csv"
+        / (
+            "inference_performance_validation_"
+            f"v{expected_registry_version}.csv"
+        )
     )
 
     loading_path = (
         report_dir
-        / "model_loading_performance.csv"
+        / (
+            "model_loading_performance_"
+            f"v{expected_registry_version}.csv"
+        )
     )
 
     summary.to_csv(

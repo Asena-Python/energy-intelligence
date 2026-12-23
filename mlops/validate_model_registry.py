@@ -119,10 +119,18 @@ def prepare_registry_validation_data():
     return inputs, actual
 
 
+from mlops.legacy_guard import ensure_legacy_v1_workflow
+
+
 def validate_model_registry():
     """Validate registry identity and prediction consistency."""
 
     client = configure_mlflow()
+
+    ensure_legacy_v1_workflow(
+        client,
+        "validate_model_registry",
+    )
     run = initialize_run()
 
     registered = client.get_registered_model(

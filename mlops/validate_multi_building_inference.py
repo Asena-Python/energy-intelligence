@@ -8,7 +8,11 @@ from src.forecasting import EnergyForecaster
 
 from mlops.registry_inference import RegistryForecaster
 
-from mlops.mlflow_config import PROJECT_ROOT
+from mlops.mlflow_config import (
+    PROJECT_ROOT,
+    configure_mlflow,
+    REGISTERED_MODEL_NAME,
+)
 
 
 MAX_BUILDINGS_PER_SITE = 5
@@ -22,7 +26,20 @@ def validate_multi_building_inference():
     """Compare original and registered models across the portfolio."""
 
     original = EnergyForecaster()
+    client = configure_mlflow()
+
+    expected_registry_version = str(
+        client.get_model_version_by_alias(
+            REGISTERED_MODEL_NAME,
+            "champion",
+        ).version
+    )
+
     registry = RegistryForecaster()
+
+    assert str(registry.registry_version) == (
+        expected_registry_version
+    )
 
     feature_order = registry.feature_order
 
@@ -376,7 +393,14 @@ def validate_multi_building_inference():
         ),
 
         "Registry version preserved": (
-            registry.registry_version == "1"
+            str(registry.registry_version)
+            == expected_registry_version
+            and str(
+                client.get_model_version_by_alias(
+                    REGISTERED_MODEL_NAME,
+                    "champion",
+                ).version
+            ) == expected_registry_version
         ),
 
         "Application version preserved": (
@@ -392,6 +416,7 @@ def validate_multi_building_inference():
         print(f"{'PASS' if passed else 'FAIL'} | {name}")
 
     print("\nMULTI-BUILDING VALIDATION SUMMARY")
+    print("Registry version:", expected_registry_version)
     print(f"Sites: {summary['site_id'].nunique()}")
     print(f"Buildings: {portfolio['building_id'].nunique()}")
     print(
@@ -436,7 +461,10 @@ def validate_multi_building_inference():
 
     report_path = (
         report_dir
-        / "multi_building_inference_validation.csv"
+        / (
+            "multi_building_inference_validation_"
+            f"v{expected_registry_version}.csv"
+        )
     )
 
     summary.to_csv(report_path, index=False)

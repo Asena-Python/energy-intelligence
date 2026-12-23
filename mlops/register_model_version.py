@@ -42,10 +42,18 @@ def collect_package_checksums(directory):
     }
 
 
+from mlops.legacy_guard import ensure_legacy_v1_workflow
+
+
 def register_model_version():
     """Register or retrieve the validated model version."""
 
     client = configure_mlflow()
+
+    ensure_legacy_v1_workflow(
+        client,
+        "register_model_version",
+    )
 
     run = initialize_run()
     registered_model = initialize_registered_model()
