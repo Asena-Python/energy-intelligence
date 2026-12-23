@@ -1,4 +1,5 @@
 # Automated testing dependencies
 pytest==9.2.0
 pytest-cov==7.1.0
-coverage==7.18.0\nhttpx==0.29.0\n
+coverage==7.18.0
+httpx==0.29.0

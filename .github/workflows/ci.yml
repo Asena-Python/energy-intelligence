@@ -1,0 +1,142 @@
+name: Energy Intelligence CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  automated-tests:
+    name: Automated Tests and Coverage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.9"
+          cache: pip
+          cache-dependency-path: |
+            requirements_docker.txt
+            requirements_test.txt
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgomp1
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install -r requirements_docker.txt -r requirements_test.txt
+          python -m pip check
+
+      - name: Verify independent test environment
+        run: |
+          python --version
+          test ! -d data/processed/engineered_features
+          test ! -f mlflow_storage/mlflow.db
+          mkdir -p ci-artifacts
+
+      - name: Execute independent tests
+        run: |
+          python -m pytest             -m "not requires_data and not requires_mlflow and not slow"             --cov=pipeline             --cov=api             --cov-branch             --cov-report=term-missing             --cov-report=xml:ci-artifacts/coverage.xml             --cov-report=json:ci-artifacts/coverage.json             --cov-fail-under=99             --junitxml=ci-artifacts/pytest-results.xml
+
+      - name: Verify test execution accounting
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          root = ET.parse(
+              "ci-artifacts/pytest-results.xml"
+          ).getroot()
+
+          suites = (
+              [root] if root.tag == "testsuite"
+              else root.findall("testsuite")
+          )
+
+          totals = {
+              key: sum(
+                  int(suite.get(key, "0"))
+                  for suite in suites
+              )
+              for key in [
+                  "tests", "failures", "errors", "skipped"
+              ]
+          }
+
+          print(totals)
+
+          assert totals["tests"] >= 1506
+          assert totals["failures"] == 0
+          assert totals["errors"] == 0
+          assert totals["skipped"] == 0
+
+          print("TEST ACCOUNTING PASSED")
+          PY
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: automated-test-reports
+          path: ci-artifacts/
+          retention-days: 14
+
+  docker-build:
+    name: Docker Build Validation
+    runs-on: ubuntu-24.04
+    needs: automated-tests
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose
+        run: docker compose config --quiet
+
+      - name: Build runtime image
+        run: docker compose build mlflow
+
+      - name: Validate runtime dependencies
+        run: |
+          docker run --rm energy-intelligence:1.0.0             python -m pip check
+
+      - name: Validate runtime imports
+        run: |
+          docker run --rm energy-intelligence:1.0.0             python -c "import lightgbm, mlflow, fastapi, streamlit, pandas, pyarrow; print('Runtime imports passed')"
+
+      - name: Validate non-root execution
+        run: |
+          docker run --rm energy-intelligence:1.0.0             python -c "import os; assert os.getuid() != 0; print('Non-root execution passed')"
+
+      - name: Validate excluded resources
+        run: |
+          docker run --rm energy-intelligence:1.0.0             python -c "from pathlib import Path; assert not any(Path('/workspace', p).exists() for p in ['data', 'models', 'mlflow_storage', '.venv', '.git']); print('Resource exclusion passed')"
+
+      - name: Inspect image
+        run: docker image inspect energy-intelligence:1.0.0
+
+      - name: CI completion
+        run: echo "DOCKER BUILD VALIDATION PASSED"
