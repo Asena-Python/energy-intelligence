@@ -1,0 +1,100 @@
+category,test_name,validation_passed,detail
+Invalid Request,Null request rejected,True,TypeError
+Invalid Request,Dictionary request rejected,True,TypeError
+Invalid Request,Empty site rejected,True,ValueError
+Invalid Request,Empty building rejected,True,ValueError
+Invalid Request,Whitespace site rejected,True,ValueError
+Invalid Request,Whitespace building rejected,True,ValueError
+Invalid Request,Numeric site rejected,True,TypeError
+Invalid Request,Numeric building rejected,True,TypeError
+Invalid Request,Unsafe site path rejected,True,ValueError
+Invalid Request,Unsafe building path rejected,True,ValueError
+Invalid Request,Unknown site rejected,True,ValueError
+Invalid Request,Unknown building rejected,True,ValueError
+Invalid Request,Building site mismatch rejected,True,ValueError
+Invalid Request,Reversed dates rejected,True,ValueError
+Invalid Request,Pre-test date rejected,True,ValueError
+Invalid Request,Post-test date rejected,True,ValueError
+Invalid Request,String start date rejected,True,TypeError
+Invalid Request,String end date rejected,True,TypeError
+Invalid Request,Datetime start rejected,True,TypeError
+Invalid Request,Missing start date rejected,True,TypeError
+Date Boundary,First test day | Record count,True,
+Date Boundary,First test day | Start boundary,True,
+Date Boundary,First test day | End boundary,True,
+Date Boundary,First test day | Unique chronological timestamps,True,
+Date Boundary,First test day | Automatic validation,True,
+Date Boundary,Last test day | Record count,True,
+Date Boundary,Last test day | Start boundary,True,
+Date Boundary,Last test day | End boundary,True,
+Date Boundary,Last test day | Unique chronological timestamps,True,
+Date Boundary,Last test day | Automatic validation,True,
+Date Boundary,Month boundary | Record count,True,
+Date Boundary,Month boundary | Start boundary,True,
+Date Boundary,Month boundary | End boundary,True,
+Date Boundary,Month boundary | Unique chronological timestamps,True,
+Date Boundary,Month boundary | Automatic validation,True,
+Date Boundary,Complete test window | Record count,True,
+Date Boundary,Complete test window | Start boundary,True,
+Date Boundary,Complete test window | End boundary,True,
+Date Boundary,Complete test window | Unique chronological timestamps,True,
+Date Boundary,Complete test window | Automatic validation,True,
+Missing Actual Data,Missing actual records retained,True,
+Missing Actual Data,All actual records unavailable,True,
+Missing Actual Data,Unavailable actual values masked,True,
+Missing Actual Data,Unavailable residuals masked,True,
+Missing Actual Data,Forecasts still generated,True,
+Missing Actual Data,No forecast evaluation without actuals,True,
+Missing Actual Data,MAE unavailable without actuals,True,
+Missing Actual Data,RMSE unavailable without actuals,True,
+Missing Actual Data,No anomaly evaluation without actuals,True,
+Missing Actual Data,Unevaluated severity remains missing,True,
+Missing Actual Data,Unevaluated anomaly flag remains missing,True,
+Missing Actual Data,No unsupported anomaly events,True,
+Missing Actual Data,Missing actual values serialized as null,True,
+Missing Actual Data,Missing anomaly flags serialized as null,True,
+Missing Actual Data,Missing-data result remains strict JSON,True,
+Controlled Failure,Historical data loading failure | Failure propagated,True,
+Controlled Failure,Historical data loading failure | Component invoked,True,
+Controlled Failure,Historical data loading failure | Pipeline recovery,True,
+Controlled Failure,Data quality assessment failure | Failure propagated,True,
+Controlled Failure,Data quality assessment failure | Component invoked,True,
+Controlled Failure,Data quality assessment failure | Pipeline recovery,True,
+Controlled Failure,Forecast generation failure | Failure propagated,True,
+Controlled Failure,Forecast generation failure | Component invoked,True,
+Controlled Failure,Forecast generation failure | Pipeline recovery,True,
+Controlled Failure,Forecast output assembly failure | Failure propagated,True,
+Controlled Failure,Forecast output assembly failure | Component invoked,True,
+Controlled Failure,Forecast output assembly failure | Pipeline recovery,True,
+Controlled Failure,Forecast evaluation failure | Failure propagated,True,
+Controlled Failure,Forecast evaluation failure | Component invoked,True,
+Controlled Failure,Forecast evaluation failure | Pipeline recovery,True,
+Controlled Failure,Anomaly detection failure | Failure propagated,True,
+Controlled Failure,Anomaly detection failure | Component invoked,True,
+Controlled Failure,Anomaly detection failure | Pipeline recovery,True,
+Controlled Failure,Historical risk integration failure | Failure propagated,True,
+Controlled Failure,Historical risk integration failure | Component invoked,True,
+Controlled Failure,Historical risk integration failure | Pipeline recovery,True,
+Controlled Failure,Final result validation failure | Failure propagated,True,
+Controlled Failure,Final result validation failure | Component invoked,True,
+Controlled Failure,Final result validation failure | Pipeline recovery,True,
+Initialization Failure,initialize_forecaster | Failure propagated,True,
+Initialization Failure,initialize_forecaster | Component invoked,True,
+Initialization Failure,initialize_threshold_registry | Failure propagated,True,
+Initialization Failure,initialize_threshold_registry | Component invoked,True,
+Initialization Failure,initialize_risk_resources | Failure propagated,True,
+Initialization Failure,initialize_risk_resources | Component invoked,True,
+State Integrity,Repeated forecasts deterministic,True,
+State Integrity,Repeated anomalies deterministic,True,
+State Integrity,Repeated events deterministic,True,
+State Integrity,Repeated historical risk deterministic,True,
+State Integrity,Repeated recommendations deterministic,True,
+State Integrity,Risk inventory unchanged,True,
+State Integrity,Threshold registry unchanged,True,
+State Integrity,Inspection plan unchanged,True,
+State Integrity,Data quality plan unchanged,True,
+State Integrity,Model instance unchanged,True,
+State Integrity,Pipeline operational after failure tests,True,
+State Integrity,Final result validation passed,True,
+Serialization Failure,Corrupted record accounting rejected,True,
+Serialization Failure,Nonfinite metadata rejected,True,

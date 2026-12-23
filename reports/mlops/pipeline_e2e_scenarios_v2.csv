@@ -1,0 +1,101 @@
+scenario_id,building_id,site_id,primaryspaceusage,risk_assessment_status,inspection_priority,selection_reason,start_date,end_date,expected_hourly_records,scenario_type
+E2E_0001,Bear_assembly_Angel,Bear,Entertainment/public assembly,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0002,Bear_education_Alfredo,Bear,Education,Complete Assessment,Critical,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0003,Bear_lodging_Dannie,Bear,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0004,Bear_parking_Bridget,Bear,Parking,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0005,Bear_public_Arlean,Bear,Public services,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0006,Bear_utility_Sidney,Bear,Utility,Partial Assessment,Low,Additional Coverage: primaryspaceusage,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0007,Bobcat_assembly_Adam,Bobcat,Entertainment/public assembly,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0008,Bobcat_education_Alissa,Bobcat,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0009,Bobcat_education_Barbra,Bobcat,Education,Insufficient Data,Insufficient Data,Unavailable Actual Consumption,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0010,Bobcat_lodging_Darin,Bobcat,Lodging/residential,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0011,Bobcat_office_Alma,Bobcat,Office,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0012,Bobcat_other_Howard,Bobcat,Other,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0013,Bull_assembly_Amalia,Bull,Entertainment/public assembly,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0014,Bull_education_Annette,Bull,Education,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0015,Bull_lodging_Abby,Bull,Lodging/residential,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0016,Bull_office_Anne,Bull,Office,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0017,Bull_public_Hyun,Bull,Public services,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0018,Bull_services_Jeanmarie,Bull,Services,Partial Assessment,Moderate,Additional Coverage: primaryspaceusage,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0019,Cockatoo_assembly_Britt,Cockatoo,Entertainment/public assembly,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0020,Cockatoo_education_Amira,Cockatoo,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0021,Cockatoo_industrial_Nathaniel,Cockatoo,Manufacturing/industrial,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0022,Cockatoo_lodging_Aimee,Cockatoo,Lodging/residential,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0023,Cockatoo_office_Ada,Cockatoo,Office,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0024,Cockatoo_religion_Diedre,Cockatoo,Religious worship,Insufficient Data,Insufficient Data,Additional Coverage: primaryspaceusage,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0025,Crow_education_Kate,Crow,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0026,Crow_education_Keisha,Crow,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0027,Crow_education_Marlin,Crow,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0028,Crow_education_Omer,Crow,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0029,Crow_education_Winston,Crow,Education,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0030,Eagle_assembly_Benny,Eagle,Entertainment/public assembly,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0031,Eagle_education_Alberto,Eagle,Education,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0032,Eagle_food_Jennifer,Eagle,Food sales and service,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0033,Eagle_health_Amy,Eagle,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0034,Eagle_lodging_Andy,Eagle,Lodging/residential,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0035,Fox_assembly_Adrianne,Fox,Entertainment/public assembly,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0036,Fox_education_Andre,Fox,Education,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0037,Fox_food_Francesco,Fox,Food sales and service,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0038,Fox_health_Lorena,Fox,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0039,Fox_lodging_Alana,Fox,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0040,Gator_assembly_Alexa,Gator,Entertainment/public assembly,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0041,Gator_office_August,Gator,Office,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0042,Gator_other_Cassandra,Gator,Other,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0043,Gator_public_Alexandra,Gator,Public services,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0044,Gator_warehouse_Constance,Gator,Warehouse/storage,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0045,Hog_assembly_Annemarie,Hog,Entertainment/public assembly,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0046,Hog_education_Beth,Hog,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0047,Hog_food_Morgan,Hog,Food sales and service,Partial Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0048,Hog_health_Hisako,Hog,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0049,Hog_industrial_Jay,Hog,Manufacturing/industrial,Partial Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0050,Lamb_assembly_Alden,Lamb,Entertainment/public assembly,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0051,Lamb_assembly_Tasha,Lamb,Entertainment/public assembly,Complete Assessment,Critical,Critical Risk and Event Scenarios,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0052,Lamb_education_Aldo,Lamb,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0053,Lamb_food_Sylvia,Lamb,Food sales and service,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0054,Lamb_health_Ken,Lamb,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0055,Lamb_industrial_Carla,Lamb,Manufacturing/industrial,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0056,Moose_education_Abbie,Moose,Education,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0057,Moose_education_Clark,Moose,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0058,Moose_education_Diane,Moose,Education,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0059,Moose_education_Florence,Moose,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0060,Moose_education_Gladys,Moose,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0061,Mouse_health_Buddy,Mouse,Healthcare,Partial Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0062,Mouse_health_Estela,Mouse,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0063,Mouse_health_Ileana,Mouse,Healthcare,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0064,Mouse_lodging_Vicente,Mouse,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0065,Mouse_science_Micheal,Mouse,Technology/science,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0066,Panther_assembly_Carrol,Panther,Entertainment/public assembly,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0067,Panther_education_Alecia,Panther,Education,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0068,Panther_lodging_Alita,Panther,Lodging/residential,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0069,Panther_office_Antonette,Panther,Office,Complete Assessment,High,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0070,Panther_other_Bethel,Panther,Other,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0071,Peacock_assembly_Dena,Peacock,Entertainment/public assembly,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0072,Peacock_education_Anita,Peacock,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0073,Peacock_lodging_Chloe,Peacock,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0074,Peacock_office_Annie,Peacock,Office,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0075,Peacock_public_Kelvin,Peacock,Public services,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0076,Rat_assembly_Adolfo,Rat,Entertainment/public assembly,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0077,Rat_education_Abigail,Rat,Education,Not Evaluated,Not Evaluated,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0078,Rat_health_Ann,Rat,Healthcare,Not Evaluated,Not Evaluated,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0079,Rat_lodging_Ardell,Rat,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0080,Rat_office_Adele,Rat,Office,Complete Assessment,Moderate,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0081,Robin_assembly_Colleen,Robin,Entertainment/public assembly,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0082,Robin_education_Audrea,Robin,Education,Complete Assessment,Critical,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0083,Robin_lodging_Armand,Robin,Lodging/residential,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0084,Robin_office_Addie,Robin,Office,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0085,Robin_public_Cami,Robin,Public services,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0086,Shrew_office_Doris,Shrew,Office,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0087,Shrew_office_Doug,Shrew,Office,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0088,Shrew_office_Ila,Shrew,Office,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0089,Shrew_office_Katherine,Shrew,Office,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0090,Shrew_office_Kenneth,Shrew,Office,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0091,Swan_unknown_Allison,Swan,Unknown,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0092,Swan_unknown_Andres,Swan,Unknown,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0093,Swan_unknown_Bette,Swan,Unknown,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0094,Swan_unknown_Christoper,Swan,Unknown,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0095,Swan_unknown_Douglas,Swan,Unknown,Insufficient Data,Insufficient Data,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0096,Wolf_assembly_Elaine,Wolf,Entertainment/public assembly,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0097,Wolf_education_Anisa,Wolf,Education,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0098,Wolf_office_Bobbie,Wolf,Office,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0099,Wolf_public_Norma,Wolf,Public services,Complete Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression
+E2E_0100,Wolf_retail_Harriett,Wolf,Retail,Partial Assessment,Low,Multi-Site Regression Sample,2017-10-01,2017-10-07,168,Historical Inference Regression

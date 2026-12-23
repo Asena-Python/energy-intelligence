@@ -1,0 +1,96 @@
+site_id,building_id,primaryspaceusage,identity_validated,registry_version,status,expected_records,loaded_records,valid_actual_records,excluded_actual_records,missing_hourly_records,record_coverage_pct,valid_actual_coverage_pct,schema_valid,chronological_order_valid,unique_timestamps,input_preserved,record_accounting_valid,quality_status_accounting_valid,memory_kib
+Bear,Bear_assembly_Angel,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,37.404296875
+Bear,Bear_education_Alfredo,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,37.404296875
+Bear,Bear_lodging_Dannie,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,37.404296875
+Bear,Bear_parking_Bridget,Parking,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,37.404296875
+Bear,Bear_public_Arlean,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,37.404296875
+Bobcat,Bobcat_assembly_Adam,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.7841796875
+Bobcat,Bobcat_education_Alissa,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.7841796875
+Bobcat,Bobcat_lodging_Darin,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.7841796875
+Bobcat,Bobcat_office_Alma,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.7841796875
+Bobcat,Bobcat_other_Howard,Other,True,2,Validated,168,168,165,3,0,100.0,98.21428571428571,True,True,True,True,True,True,32.7841796875
+Bull,Bull_assembly_Amalia,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.0419921875
+Bull,Bull_education_Annette,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.0419921875
+Bull,Bull_lodging_Abby,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.0419921875
+Bull,Bull_office_Anne,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.0419921875
+Bull,Bull_public_Hyun,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.0419921875
+Cockatoo,Cockatoo_assembly_Britt,Entertainment/public assembly,True,2,Validated,168,168,129,39,0,100.0,76.78571428571429,True,True,True,True,True,True,42.5869140625
+Cockatoo,Cockatoo_education_Amira,Education,True,2,Validated,168,168,167,1,0,100.0,99.40476190476191,True,True,True,True,True,True,42.5869140625
+Cockatoo,Cockatoo_industrial_Nathaniel,Manufacturing/industrial,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.5869140625
+Cockatoo,Cockatoo_lodging_Aimee,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.5869140625
+Cockatoo,Cockatoo_office_Ada,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,42.5869140625
+Crow,Crow_education_Kate,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.5146484375
+Crow,Crow_education_Keisha,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.5146484375
+Crow,Crow_education_Marlin,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.5146484375
+Crow,Crow_education_Omer,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.5146484375
+Crow,Crow_education_Winston,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.5146484375
+Eagle,Eagle_assembly_Benny,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.4755859375
+Eagle,Eagle_education_Alberto,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.4755859375
+Eagle,Eagle_food_Jennifer,Food sales and service,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.4755859375
+Eagle,Eagle_health_Amy,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.4755859375
+Eagle,Eagle_lodging_Andy,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.4755859375
+Fox,Fox_assembly_Adrianne,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,43.9482421875
+Fox,Fox_education_Andre,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,43.9482421875
+Fox,Fox_food_Francesco,Food sales and service,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,43.9482421875
+Fox,Fox_health_Lorena,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,43.9482421875
+Fox,Fox_lodging_Alana,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,43.9482421875
+Gator,Gator_assembly_Alexa,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,36.76171875
+Gator,Gator_office_August,Office,True,2,Validated,168,168,48,120,0,100.0,28.57142857142857,True,True,True,True,True,True,36.76171875
+Gator,Gator_other_Cassandra,Other,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,36.76171875
+Gator,Gator_public_Alexandra,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,36.76171875
+Gator,Gator_warehouse_Constance,Warehouse/storage,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,36.76171875
+Hog,Hog_assembly_Annemarie,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,45.087890625
+Hog,Hog_education_Beth,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,45.087890625
+Hog,Hog_food_Morgan,Food sales and service,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,45.087890625
+Hog,Hog_health_Hisako,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,45.087890625
+Hog,Hog_industrial_Jay,Manufacturing/industrial,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,45.087890625
+Lamb,Lamb_assembly_Alden,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,44.333984375
+Lamb,Lamb_education_Aldo,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,44.333984375
+Lamb,Lamb_food_Sylvia,Food sales and service,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,44.333984375
+Lamb,Lamb_health_Ken,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,44.333984375
+Lamb,Lamb_industrial_Carla,Manufacturing/industrial,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,44.333984375
+Moose,Moose_education_Abbie,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.4560546875
+Moose,Moose_education_Clark,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.4560546875
+Moose,Moose_education_Diane,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.4560546875
+Moose,Moose_education_Florence,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.4560546875
+Moose,Moose_education_Gladys,Education,True,2,Validated,168,168,132,36,0,100.0,78.57142857142857,True,True,True,True,True,True,29.4560546875
+Mouse,Mouse_health_Buddy,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.013671875
+Mouse,Mouse_lodging_Vicente,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.013671875
+Mouse,Mouse_science_Micheal,Technology/science,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.013671875
+Mouse,Mouse_health_Estela,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.013671875
+Mouse,Mouse_health_Ileana,Healthcare,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.013671875
+Panther,Panther_assembly_Carrol,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.5810546875
+Panther,Panther_education_Alecia,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.5810546875
+Panther,Panther_lodging_Alita,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.5810546875
+Panther,Panther_office_Antonette,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.5810546875
+Panther,Panther_other_Bethel,Other,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,40.5810546875
+Peacock,Peacock_assembly_Dena,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,33.2177734375
+Peacock,Peacock_education_Anita,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,33.2177734375
+Peacock,Peacock_lodging_Chloe,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,33.2177734375
+Peacock,Peacock_office_Annie,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,33.2177734375
+Peacock,Peacock_public_Kelvin,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,33.2177734375
+Rat,Rat_assembly_Adolfo,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,59.0146484375
+Rat,Rat_education_Abigail,Education,True,2,Validated,168,168,0,168,0,100.0,0.0,True,True,True,True,True,True,59.0146484375
+Rat,Rat_health_Ann,Healthcare,True,2,Validated,168,168,0,168,0,100.0,0.0,True,True,True,True,True,True,59.0146484375
+Rat,Rat_lodging_Ardell,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,59.0146484375
+Rat,Rat_office_Adele,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,59.0146484375
+Robin,Robin_assembly_Colleen,Entertainment/public assembly,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,34.2744140625
+Robin,Robin_education_Audrea,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,34.2744140625
+Robin,Robin_lodging_Armand,Lodging/residential,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,34.2744140625
+Robin,Robin_office_Addie,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,34.2744140625
+Robin,Robin_public_Cami,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,34.2744140625
+Shrew,Shrew_office_Doris,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.88671875
+Shrew,Shrew_office_Doug,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.88671875
+Shrew,Shrew_office_Ila,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.88671875
+Shrew,Shrew_office_Katherine,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.88671875
+Shrew,Shrew_office_Kenneth,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,28.88671875
+Swan,Swan_unknown_Allison,Unknown,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.802734375
+Swan,Swan_unknown_Andres,Unknown,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.802734375
+Swan,Swan_unknown_Bette,Unknown,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.802734375
+Swan,Swan_unknown_Christoper,Unknown,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.802734375
+Swan,Swan_unknown_Douglas,Unknown,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,29.802734375
+Wolf,Wolf_assembly_Elaine,Entertainment/public assembly,True,2,Validated,168,168,167,1,0,100.0,99.40476190476191,True,True,True,True,True,True,32.388671875
+Wolf,Wolf_education_Anisa,Education,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.388671875
+Wolf,Wolf_office_Bobbie,Office,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.388671875
+Wolf,Wolf_public_Norma,Public services,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.388671875
+Wolf,Wolf_retail_Harriett,Retail,True,2,Validated,168,168,168,0,0,100.0,100.0,True,True,True,True,True,True,32.388671875
