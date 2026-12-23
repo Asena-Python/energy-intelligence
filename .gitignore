@@ -22,3 +22,9 @@ mlflow_storage/
 mlruns/
 mlartifacts/
 .pytest_cache/
+
+# Automated testing artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml

@@ -1,0 +1,54 @@
+{
+  "stage": "8.4 Automated Testing",
+  "status": "Completed",
+  "pipeline_version": "1.0.0",
+  "report_date": "2026-12-23",
+  "tests": {
+    "collected": 1445,
+    "final_passed": 1445,
+    "final_failed": 0,
+    "unit": 1385,
+    "integration": 54,
+    "regression": 6,
+    "independent": 1440,
+    "external": 5,
+    "slow": 1,
+    "test_files": 27
+  },
+  "coverage": {
+    "scope": "pipeline excluding standalone validation scripts",
+    "modules": 18,
+    "statements": 1169,
+    "covered_statements": 1166,
+    "missing_statements": 3,
+    "branches": 606,
+    "covered_branches": 603,
+    "missing_branches": 3,
+    "combined_coverage_pct": 99.662,
+    "minimum_coverage_pct": 99
+  },
+  "isolation": {
+    "passed_tests": 1440,
+    "deselected_tests": 5,
+    "duration_seconds": 26.02,
+    "synthetic_parquet_reads": 18,
+    "synthetic_schema_reads": 36,
+    "blocked_external_file": 0,
+    "blocked_model_loading": 0,
+    "blocked_mlflow_configuration": 0,
+    "blocked_network_connection": 0,
+    "blocked_network_connection_ex": 0,
+    "scope": "Monitored Python-level access points"
+  },
+  "validation": {
+    "architecture_passed": true,
+    "external_tests_passed": 5,
+    "dependency_check_passed": true,
+    "final_execution_passed": true
+  },
+  "evidence": {
+    "collection_and_coverage": "Current measured artifacts",
+    "execution_and_isolation": "Previously observed local runs"
+  },
+  "next_stage": "8.5 FastAPI Development"
+}

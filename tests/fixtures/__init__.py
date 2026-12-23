@@ -1,0 +1,1 @@
+"""Energy Intelligence test package."""

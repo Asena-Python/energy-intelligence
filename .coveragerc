@@ -1,0 +1,14 @@
+[run]
+branch = True
+source =
+    pipeline
+omit =
+    pipeline/validate_*.py
+
+[report]
+show_missing = True
+skip_covered = False
+precision = 2
+
+[html]
+directory = htmlcov
