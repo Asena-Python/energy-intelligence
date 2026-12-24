@@ -292,17 +292,41 @@ def render_building_kpis(detail):
 
     with col2:
 
-        st.metric(
-            "Inspection Priority",
-            format_building_text(
-                kpis["inspection_priority"]
-            ),
-            help=(
-                "Engineering inspection priority derived "
-                "from the historical risk assessment."
-            ),
-            border=True,
+        priority_value = str(
+            kpis.get("inspection_priority", "")
+        ).strip().lower()
+
+        priority_color = {
+            "critical": "#FF5C65",
+            "high": "#F97316",
+            "moderate": "#EAB308",
+            "low": "#34D399",
+            "insufficient data": "#94A3B8",
+            "not evaluated": "#94A3B8"
+        }.get(priority_value, "#94A3B8")
+
+        st.html(
+            "<style>"
+            ".st-key-building_overview_priority_color "
+            "[data-testid='stMetricValue'], "
+            ".st-key-building_overview_priority_color "
+            "[data-testid='stMetricValue'] * "
+            f"{{ color: {priority_color} !important; }}"
+            "</style>"
         )
+
+        with st.container(key="building_overview_priority_color"):
+            st.metric(
+                "Inspection Priority",
+                format_building_text(
+                    kpis["inspection_priority"]
+                ),
+                help=(
+                    "Engineering inspection priority derived "
+                    "from the historical risk assessment."
+                ),
+                border=True,
+            )
 
     with col3:
 
