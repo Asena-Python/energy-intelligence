@@ -135,6 +135,10 @@ def render():
     # BUILDING PERFORMANCE COMPARISONS
     # ========================================================
 
+    _render_overview_panels()
+
+    st.divider()
+
     render_performance_comparisons(
         building_ids=building_ids
     )
@@ -167,7 +171,6 @@ def render():
     # ENERGY PERFORMANCE
     # ========================================================
 
-    _render_overview_panels()
 
 
 # ============================================================

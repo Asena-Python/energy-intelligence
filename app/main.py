@@ -54,11 +54,11 @@ st.set_page_config(
 
 PAGES = {
     "Executive Overview": overview.render,
+    "Inspection Priority": inspection.render,
     "Energy Forecasting": forecasting.render,
     "Anomaly Detection": anomalies.render,
-    "Inspection Priority": inspection.render,
     "Building Details": building_details.render,
-    "Data Quality": data_quality.render
+    "Data Quality": data_quality.render,
 }
 
 
